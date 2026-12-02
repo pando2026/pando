@@ -1,6 +1,330 @@
 {
  "reports": [
   {
+   "id": "2026-12-02-congo-cobalt-halt",
+   "kind": "flash",
+   "date": "2026-12-02",
+   "period": "",
+   "updated": "",
+   "title": "콩고, 코발트 수출 기한 없이 중단…선물값 사흘 만에 33%↑, 한국 배터리 소재사는 내년 봄이 시험대",
+   "hook": "가격이 반토막 났는데 왜 세계 최대 코발트 생산국이 스스로 수출을 막았을까, 그리고 그게 한국 배터리에 언제 닿을까?",
+   "summary": "콩고민주공화국 전략광물시장 규제·통제청(ARECOMS)은 11월 23일 발표한 대로 30일부터 모든 광산의 코발트 수출을 '추가 통보 때까지' 멈췄다. 이유는 올해 코발트값이 크게 떨어져서다. 팔기를 줄여 값을 떠받치겠다는 뜻으로, 규제청은 중단 4개월 뒤 상황을 다시 살펴보겠다고 했지만 재개는 별도 결정이 있어야 한다. 런던금속거래소(LME) 코발트 선물은 발표 직후 사흘 만에 톤당 3만 3,080달러에서 4만 3,855달러로 올랐다. 이미 출발한 화물이 중국에 닿는 2027년 2월까지는 물량이 버티고, 중국 시황업체 SMM(상하이유색금속망)은 3~6월을 원료가 빠듯해질 수 있는 시기로 본다. 한국에서는 양극재(배터리 양극 소재) 업체 엘앤에프가 먼저 대응책을 밝혔다.",
+   "points": [
+    {
+     "h": "11월 30일부터 '기한 없는' 전면 중단",
+     "body": "AP는 규제청 공지를 인용해, 30일부터 산업·준산업·소규모·수공업 광산을 가리지 않고 콩고의 코발트 수출이 중단돼 추가 통보가 있을 때까지 이어진다고 전했다. Ecofin Agency에 따르면 11월 몫은 29일까지 선적해야 하고, 못 보낸 물량은 다음 기간으로 넘어가지 않으며, 2026·2027년 수출 권리를 받았어도 재개 때 같은 물량을 보장하지 않는다. 노던 마이너는 이미 승인받고 못 나간 물량도 막힌다고 적었다. 공지에는 서명자 이름이 나오지 않는다.",
+     "src": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "h": "이유는 '값이 너무 떨어졌다'",
+     "body": "규제청은 올해 코발트값이 '상당하고 지속적으로' 내렸고 그 원인이 소비 감소와 재고 증가라고 밝혔다(AP). Ecofin이 인용한 Trading Economics 값으로 코발트는 올해 1분기 톤당 5만 8,000달러 가까이에서 7월 1일 5만 6,300달러, 11월 20일 3만 3,525달러로 내려갔다. 쿼터 아래서도 올해 1~9월 수출은 6만 1,440톤으로 지난해 한 해(4만 4,338톤)를 넘어섰다(Ecofin). 콩고는 지난해 2월부터 10월까지도 수출을 막았다가 쿼터제로 바꿨는데(노던 마이너), 이번에는 규제청이 중단 동안 수출 상한을 다시 짜겠다고 했다.",
+     "src": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "h": "값은 시행 전에 먼저 뛰었다",
+     "body": "노던 마이너는 BMO 캐피털마켓츠 원자재 분석가 헬렌 에이머스·조지 헤펠을 인용해 LME 코발트 선물이 월요일 톤당 3만 3,080달러에서 4만 3,855달러까지 올랐다고 전했다. 중국 우시 스테인리스강거래소 12월물은 하루 상한(kg당 316위안)에 닿았다. SMM에 따르면 중국 전자거래 정련 코발트는 월요일 약 25만 9,000위안에서 주중 최고 35만 위안까지 올랐다. 다만 SMM은 합금·자석 업체가 11월 초중순에 이미 충분히 사 둬 지켜보는 중이며, 삼원계 양극재 주문은 약하다고 했다.",
+     "src": [
+      2,
+      3
+     ]
+    },
+    {
+     "h": "당장은 물량이 버틴다",
+     "body": "SMM은 이미 출발한 화물이 내년 2월까지 중국 도착을 받치고, 콩고발 화물이 중국에 닿는 데 보통 2~3개월 걸린다고 설명했다. 그래서 '3~6월'이 원료가 더 빠듯해질 수 있는 시기라고 봤다. 코발트염과 삼원계 쪽 재고는 비교적 적다는 것이 SMM의 관찰이다.",
+     "src": [
+      3
+     ]
+    }
+   ],
+   "why": [
+    {
+     "h": "공급이 모자라서가 아니라 값이 떨어져서 막았다",
+     "body": "수출을 막은 직접 원인은 값 하락이다. 규제청은 중단 동안 수요에 맞게 수출 상한을 다시 짜겠다고 했다(AP). 그 아래에는 콩고에 코발트가 쌓이는 구조가 있다. 노던 마이너에 따르면 콩고는 지난해 세계 채굴량 31만 톤 가운데 23만 톤(약 74%)을 캤고(미국 지질조사국 추정), 구리를 캘 때 코발트가 함께 나온다. 규제청이 공식 이유로 든 것은 가격 하락과 재고 증가, 공급 과잉이다(AP·Ecofin).",
+     "src": [
+      0,
+      2
+     ]
+    }
+   ],
+   "korea": [
+    {
+     "h": "한국은 콩고에서 직접 사지 않고 중국을 거친다",
+     "body": "뉴데일리가 유엔 무역통계를 인용한 바로는 2024년 한국의 코발트 산화물·수산화물 수입 7,651만 달러 중 중국산이 5,678만 달러(74.2%), 콩고산 직수입은 91만 달러였다. 콩고 수출이 막히면 한국은 중국 정련 업체가 쓸 원료가 줄어드는 경로로 먼저 영향을 받는다. 이 수치는 코발트 전체가 아니라 산화물·수산화물 기준이고, 연도도 2024년이라는 점을 감안해야 한다.",
+     "src": [
+      5
+     ]
+    },
+    {
+     "h": "양극재 업체는 공급망 자체 확보로 대응",
+     "body": "비즈니스포스트에 따르면 엘앤에프의 허제홍 대표이사 사장은 LS그룹과 만든 공급망으로 대응한다고 밝혔다. LS MnM이 황산코발트를 대고, 합작사 LS-엘앤에프 배터리솔루션(LLBS)이 삼원계(NCM) 전구체를 조달한다. LS MnM 울산 온산 배터리 소재 공장은 11월 10일 준공식을 열었고(헤럴드경제), 황산니켈·황산코발트·황산망간을 만든다. 엘앤에프의 연간 코발트 수요는 4,000~5,000톤으로 추정된다(비즈니스포스트 추정). 폐배터리 재활용으로 코발트를 되찾는 방안과 코발트를 쓰지 않는 양극재 개발도 병행한다. 한국광해광업공단(KOMIS) 값으로 코발트는 지난해 12월 톤당 5만 8,000달러에서 11월 3만 달러대로 내려와 있다.",
+     "src": [
+      4,
+      6
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "헬렌 에이머스·조지 헤펠(BMO 캐피털마켓츠 원자재 분석가)",
+     "kind": "평가",
+     "text": "4개월 뒤 재검토가 금지를 자동으로 풀어 주지는 않으며, 수출은 규제청의 별도 결정이 있어야 재개된다.",
+     "src": [
+      2
+     ]
+    },
+    {
+     "who": "SMM(상하이유색금속망 분석)",
+     "kind": "전망",
+     "text": "이미 출발한 화물이 내년 2월까지 중국 도착을 받치고, 원료가 빠듯해지기 쉬운 시기는 3~6월이다. 삼원계 양극재 주문은 약하다.",
+     "src": [
+      3
+     ]
+    },
+    {
+     "who": "조지 잉걸(Benchmark Mineral Intelligence 코발트 가격 분석가)",
+     "kind": "평가",
+     "text": "올해 코발트값 하락을 콩고 공급 증가와 연결해 봤다(Ecofin 보도).",
+     "src": [
+      1
+     ]
+    }
+   ],
+   "watch": [],
+   "open": [
+    "규제청이 재개 때 쿼터를 어떻게 다시 짤지, 공지에 서명한 사람이 누구인지는 확인한 보도에 없다.",
+    "한국 정부(산업통상부)의 이번 중단에 대한 별도 입장과 삼성SDI·LG에너지솔루션·SK온의 코발트 재고 수준은 확인하지 못했다.",
+    "SMM의 3~6월 긴축 전망은 한 시황업체의 분석이며, 재고 수치 자체는 공개되지 않았다."
+   ],
+   "ripple": [
+    {
+     "track": "chips",
+     "node": "cd_cobalt",
+     "label": "콩고 코발트 수출 쿼터"
+    },
+    {
+     "track": "chips",
+     "node": "cobalt_price",
+     "label": "코발트 가격"
+    },
+    {
+     "track": "chips",
+     "node": "kr_ev",
+     "label": "전기차·배터리"
+    }
+   ],
+   "countries": [
+    "CD",
+    "CN",
+    "KR"
+   ],
+   "method": "콩고 규제청의 공지는 AP·Ecofin Agency의 보도로 대조했고 가격은 노던 마이너(BMO 분석가 인용)와 SMM 시황으로 교차 확인했다. 한국 쪽은 국내 매체의 기업 대응 보도와 유엔 무역통계를 인용한 기사로 확인했으며 규제청 공문과 기업 공시 원문은 열지 못했다.",
+   "figures": [
+    {
+     "id": "price",
+     "kind": "bar",
+     "after": [
+      "points",
+      1
+     ],
+     "title": "코발트값, 반년 만에 반토막 났다가 발표 뒤 반등",
+     "caption": "앞의 두 값은 Trading Economics 기준, 마지막은 LME 선물로 기준이 다르다. 수출 중단 발표(11월 23일) 직전 값은 LME 선물 3만 3,080달러였다.",
+     "unit": "달러/톤",
+     "series": [
+      {
+       "name": "코발트",
+       "points": [
+        [
+         "7월 1일",
+         56300
+        ],
+        [
+         "11월 20일",
+         33525
+        ],
+        [
+         "11월 26일(LME 선물)",
+         43855
+        ]
+       ]
+      }
+     ],
+     "marks": [],
+     "src": [
+      [
+       "Ecofin Agency",
+       "DRC Suspends Cobalt Exports Again (콩고, 코발트 수출 다시 중단) · 2026-11-24",
+       "https://www.ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply",
+       "press"
+      ],
+      [
+       "The Northern Miner",
+       "Cobalt price jumps 33% ahead of Congo export ban (콩고 수출 금지 앞두고 코발트값 33%↑) · 2026-11-26",
+       "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/",
+       "press"
+      ]
+     ]
+    },
+    {
+     "id": "share",
+     "kind": "bar",
+     "after": [
+      "why",
+      0
+     ],
+     "title": "2025년 세계 코발트 채굴량 31만 톤 중 콩고 23만 톤",
+     "caption": "미국 지질조사국(USGS) 추정을 노던 마이너가 전했다. 콩고가 약 74%다.",
+     "unit": "톤",
+     "series": [
+      {
+       "name": "2025년 채굴량",
+       "points": [
+        [
+         "콩고",
+         230000
+        ],
+        [
+         "그 밖의 나라",
+         80000
+        ]
+       ]
+      }
+     ],
+     "marks": [],
+     "src": [
+      [
+       "The Northern Miner",
+       "Cobalt price jumps 33% ahead of Congo export ban (콩고 수출 금지 앞두고 코발트값 33%↑) · 2026-11-26",
+       "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/",
+       "press"
+      ]
+     ]
+    },
+    {
+     "id": "timeline",
+     "kind": "timeline",
+     "after": [
+      "korea",
+      0
+     ],
+     "title": "콩고 코발트 수출 통제 경과",
+     "caption": "2025년 첫 금지는 쿼터제로 바뀌었고, 이번에는 쿼터 없이 기한 없는 중단이다.",
+     "unit": "",
+     "events": [
+      [
+       "2025-02",
+       "첫 코발트 수출 중단(이후 10월까지)"
+      ],
+      [
+       "2025-10",
+       "엄격한 수출 쿼터제로 전환"
+      ],
+      [
+       "2026-11-23",
+       "규제청, 30일부터 전면 중단 발표"
+      ],
+      [
+       "2026-11-30",
+       "중단 시행"
+      ],
+      [
+       "2027-02",
+       "이미 출발한 화물의 중국 도착 시한(SMM)"
+      ],
+      [
+       "2027-03",
+       "중단 4개월 뒤 재검토(자동 재개 아님)"
+      ]
+     ],
+     "src": [
+      [
+       "The Northern Miner",
+       "Cobalt price jumps 33% ahead of Congo export ban (콩고 수출 금지 앞두고 코발트값 33%↑) · 2026-11-26",
+       "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/",
+       "press"
+      ],
+      [
+       "Ecofin Agency",
+       "DRC Suspends Cobalt Exports Again (콩고, 코발트 수출 다시 중단) · 2026-11-24",
+       "https://www.ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply",
+       "press"
+      ],
+      [
+       "SMM(상하이유색금속망)",
+       "Cobalt Market Weekly Review (코발트 주간 리뷰) · 2026-11-26",
+       "https://news.metal.com/newscontent/3DDK37P74I23CZ754F7IJTEH27V3JHLW4DDT3WA-smm-analysis-cobalt-market-weekly-review-drc-suspends-cobalt-exports-again-cobalt-price-rise-moves-from-expectations-to-transaction-verification",
+       "research"
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "AP(KRCG 전재)",
+     "title": "World's biggest producer Congo suspends export of cobalt, used in rechargeable batteries",
+     "titleKo": "세계 최대 생산국 콩고, 충전식 배터리용 코발트 수출 중단",
+     "date": "2026-11-30",
+     "url": "https://krcgtv.com/news/nation-world/worlds-biggest-producer-congo-suspends-export-of-cobalt-used-in-rechargeable-batteries",
+     "tier": "press"
+    },
+    {
+     "outlet": "Ecofin Agency",
+     "title": "DRC Suspends Cobalt Exports Again to Counter Falling Prices and Global Oversupply",
+     "titleKo": "콩고, 가격 하락·공급 과잉 대응해 코발트 수출 다시 중단",
+     "date": "2026-11-24",
+     "url": "https://www.ecofinagency.com/news-industry/2411-61107-drc-suspends-cobalt-exports-again-to-counter-falling-prices-and-global-oversupply",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Northern Miner",
+     "title": "Cobalt price jumps 33% ahead of Congo export ban",
+     "titleKo": "콩고 수출 금지 앞두고 코발트값 33%↑",
+     "date": "2026-11-26",
+     "url": "https://www.northernminer.com/news/cobalt-jumps-33-ahead-of-congo-export-ban/1003898316/",
+     "tier": "press"
+    },
+    {
+     "outlet": "SMM(상하이유색금속망)",
+     "title": "Cobalt Market Weekly Review: DRC Suspends Cobalt Exports Again, Cobalt Price Rise Moves from Expectations to Transaction Verification",
+     "titleKo": "코발트 주간 리뷰: 콩고 수출 재중단, 가격 상승이 기대에서 거래 확인 단계로",
+     "date": "2026-11-26",
+     "url": "https://news.metal.com/newscontent/3DDK37P74I23CZ754F7IJTEH27V3JHLW4DDT3WA-smm-analysis-cobalt-market-weekly-review-drc-suspends-cobalt-exports-again-cobalt-price-rise-moves-from-expectations-to-transaction-verification",
+     "tier": "research"
+    },
+    {
+     "outlet": "비즈니스포스트",
+     "title": "콩고 코발트 수출 중단으로 양극재 업계 비상, 엘앤에프 허제홍 LS그룹과 협력해 코발트 조달 추진",
+     "titleKo": "",
+     "date": "2026-11-30",
+     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453272",
+     "tier": "press"
+    },
+    {
+     "outlet": "뉴데일리",
+     "title": "콩고산 코발트에 우라늄 최대 5000톤, 정부 60일 조사…중국 의존 74.2%인 韓은 최초 추적 어려워",
+     "titleKo": "",
+     "date": "2026-08-10",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/08/10/2026081000090.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "헤럴드경제",
+     "title": "Battery materials factory completed at Onsan, Ulsan",
+     "titleKo": "울산 온산에 배터리 소재 공장 준공",
+     "date": "2026-11-10",
+     "url": "https://biz.heraldcorp.com/article/10931871",
+     "tier": "press"
+    }
+   ]
+  },
+  {
    "id": "2026-12-01-kim-state-visit-beijing",
    "kind": "flash",
    "date": "2026-12-01",
