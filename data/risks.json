@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-02",
- "updatedAt": "2026-12-02T06:30:00Z",
+ "updatedAt": "2026-12-02T08:30:00Z",
  "bands": [
   {
    "k": 1,
@@ -58,17 +58,24 @@
    "until": "2027-02-28",
    "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
    "title_en": "The US or Israel resumes air strikes on Iranian territory",
-   "hook": "합의를 찾지 않겠다는 트럼프의 말과 해협의 기뢰 사건이 겹치면서, 바다에 머물던 충돌이 다시 이란 땅으로 번질 수 있다.",
-   "hook_en": "With Trump saying he is not seeking a deal and mine incidents multiplying in the strait, a confrontation now confined to the sea could move back onto Iranian soil.",
+   "hook": "9월 초 교전 뒤로 충돌은 바다에 머물러 왔지만, 합의를 찾지 않겠다는 트럼프의 말과 해협의 기뢰 사건이 겹치면서 다시 이란 땅으로 번질 수 있다.",
+   "hook_en": "Since the exchange of strikes in early September the confrontation has stayed at sea, but with Trump saying he is not seeking a deal and mine incidents multiplying in the strait, it could move back onto Iranian soil.",
    "like": 3,
-   "likeWhy": "미국은 공격 계획을 이미 세워 두었고 대통령이 합의를 찾지 않겠다고 말한 반면, 충돌을 멈출 장치인 4월·6월 합의는 모두 깨진 상태다. 다만 트럼프는 10월부터 공격을 여러 번 예고하고 미뤘기 때문에 '매우 높음'으로 보지는 않았다.",
-   "likeWhy_en": "Washington has strike plans ready and the president says he is not looking for a deal, while both the April ceasefire and the June memorandum have collapsed. But Trump has announced and postponed strikes several times since October, so this stops short of 'very high'.",
+   "likeWhy": "미국은 공격 계획을 이미 세워 두었고 대통령이 합의를 찾지 않겠다고 말한 반면, 충돌을 멈출 장치인 4월·6월 합의는 모두 깨진 상태다. 7월 합의가 깨진 뒤 다섯 달 동안 큰 교전이 7월과 9월 초 두 번 있었으니, 석 달 안에 또 한 번 일어날 가능성은 절반을 넘는다고 봤다. 다만 트럼프는 10월부터 공격을 여러 번 예고하고 미뤘고 중재도 이어지고 있어 '매우 높음'으로 보지는 않았다.",
+   "likeWhy_en": "Washington has strike plans ready and the president says he is not looking for a deal, while both the April ceasefire and the June memorandum have collapsed. In the five months since the memorandum broke down in July there have been two major exchanges, in July and early September, so another within three months looks more likely than not. But Trump has announced and postponed strikes several times since October and mediation continues, so this stops short of 'very high'.",
    "impact": 3,
-   "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다.",
-   "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 채텀하우스의 아니세 바시리 타브리지 연구위원은 11월 13일 지금을 \"전쟁도 평화도 아닌\" 상태라고 불렀다. 12월 1일 트럼프 대통령은 이란과의 합의를 \"찾고 있지 않다\"고 했고, 같은 날 이란 혁명수비대는 오만 앞바다에서 배 2척이 기뢰에 부딪혔다고 주장했는데 독립 확인은 없다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. Aniseh Bassiri Tabrizi of Chatham House described it on Nov 13 as a state of neither war nor peace. On Dec 1 President Trump said he was not seeking a deal with Iran; the same day the IRGC claimed two ships hit mines off Oman, which has not been independently confirmed.",
+   "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
+   "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 가장 최근의 큰 교전은 9월 초였다. 국제위기그룹 집계로 미군은 9월 1일 이란 군사 표적을 공격했고, 이란은 1~2일 요르단·쿠웨이트·바레인·이라크 쿠르드 지역의 미군 시설에 보복했다. 그 뒤로는 큰 교전 없이 바다에서 충돌이 이어져, 채텀하우스의 아니세 바시리 타브리지 연구위원은 11월 13일 지금을 \"전쟁도 평화도 아닌\" 상태라고 불렀다. 12월 1일 트럼프 대통령은 이란과의 합의를 \"찾고 있지 않다\"고 했고, 같은 날 이란 혁명수비대는 오만 앞바다에서 배 2척이 기뢰에 부딪혔다고 주장했는데 독립 확인은 없다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. The last major exchange was in early September: by the International Crisis Group's account, US forces struck Iranian military targets on Sept 1 and Iran retaliated on Sept 1–2 against US sites in Jordan, Kuwait, Bahrain and Iraq's Kurdistan region. Since then there have been no major exchanges, only clashes at sea; Aniseh Bassiri Tabrizi of Chatham House described it on Nov 13 as a state of neither war nor peace. On Dec 1 President Trump said he was not seeking a deal with Iran; the same day the IRGC claimed two ships hit mines off Oman, which has not been independently confirmed.",
    "drivers": [
+    {
+     "t": "국제위기그룹은 이란이 10월에 호르무즈 해협 안팎에서 공격한 배가 2월 개전 뒤 어느 달보다 많았다고 집계했다. 늘어나는 원유 수송을 막고 유가를 올려 미국의 새 공격을 억제하려는 계산이라고 봤다.",
+     "t_en": "The International Crisis Group counts more Iranian attacks on ships in or around Hormuz in October than in any month since the war began in February, reading it as a bid to counter rising oil shipments and deter another US campaign through higher energy prices.",
+     "s": [
+      5
+     ]
+    },
     {
      "t": "ABC뉴스는 10월 22일 소식통을 인용해 미국과 이스라엘이 미국 중간선거 뒤 이란 공격을 재개할 계획을 짜고 있다고 보도했다.",
      "t_en": "ABC News reported on Oct 22, citing sources, that the US and Israel were drawing up plans to resume attacks on Iran after the US midterms.",
@@ -105,9 +112,28 @@
      "s": [
       1
      ]
+    },
+    {
+     "t": "10월 26일 튀르키예·사우디·파키스탄 고위 인사들이 새 전쟁을 막으려고 테헤란에 모였다. 미국과 이란은 공개적으로 위협을 주고받으면서도 중재국을 통해 전쟁을 끝낼 제안을 계속 교환해 왔다.",
+     "t_en": "Senior officials from Türkiye, Saudi Arabia and Pakistan met in Tehran on Oct 26 to avert a new war, and Washington and Tehran, while trading public threats, have kept exchanging proposals to end the war through mediators.",
+     "s": [
+      5
+     ]
     }
    ],
    "views": [
+    {
+     "who": "국제위기그룹(International Crisis Group)",
+     "who_en": "International Crisis Group",
+     "kind": "월간 분쟁 추적 보고서의 11월 '분쟁 위험 경보'",
+     "kind_en": "Conflict Risk Alert for November, monthly conflict tracker",
+     "date": "2026-10-30",
+     "t": "외교 돌파구가 보이지 않고 이란의 해협 공격이 거세지는 만큼, 미국이 11월 3일 중간선거 뒤 이스라엘의 지원을 받아 이란을 다시 크게 공격하거나 기습을 두려워한 이란이 먼저 공격할 수 있다고 경고했다. 이란이 걸프 국가들을 폭격하는 일까지 포함해 전쟁이 다시 지역 전체로 번질 수 있다고 봤다.",
+     "t_en": "Warned that, with a breakthrough elusive and Iran's maritime attacks intensifying, the US might launch another major offensive with Israeli support after the Nov 3 midterms, or Tehran, fearing a surprise attack, might strike first; renewed conflict could again engulf the region, including Iranian bombardment of Gulf states.",
+     "s": [
+      5
+     ]
+    },
     {
      "who": "아니세 바시리 타브리지(채텀하우스 연구위원)",
      "who_en": "Aniseh Bassiri Tabrizi (Chatham House)",
@@ -118,6 +144,18 @@
      "t_en": "Saw no large-scale strikes in the coming days, but said that could change within weeks.",
      "s": [
       2
+     ]
+    },
+    {
+     "who": "국제위기그룹(International Crisis Group)",
+     "who_en": "International Crisis Group",
+     "kind": "조기경보 보고서(앞으로 3~6개월)",
+     "kind_en": "Early-warning report (next three to six months)",
+     "date": "2026-12-01",
+     "t": "트럼프 대통령이 중간선거에서 소속 정당이 진 뒤 추가 공격을 삼가고 외교를 앞세운다면 휴전으로 돌아갈 전망이 나아진다고 봤다. 그러나 외교 돌파구가 없으면 호르무즈 해협 통제권을 둘러싼 대치가 새 확전을 부를 수 있다고 했다.",
+     "t_en": "Said prospects for a return to a ceasefire will improve if Trump refrains from further strikes after his party's midterm defeat and prioritises diplomacy; but without a diplomatic breakthrough, continued confrontation over control of the Strait of Hormuz could trigger a new escalation.",
+     "s": [
+      7
      ]
     }
    ],
@@ -186,6 +224,38 @@
      "title": "Iran's two-day proposal to open Strait of Hormuz on table, Araghchi says",
      "titleKo": "이란, \"이틀 안에 호르무즈 재개방\" 제안 유효…아락치",
      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10-30",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10",
+     "title": "CrisisWatch: September Trends and October Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 9월 동향과 10월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/september-trends-and-october-alerts-2026"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-12-01",
+     "title": "On the Horizon: December 2026-May 2027",
+     "titleKo": "다가오는 위험: 2026년 12월~2027년 5월",
+     "url": "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제통화기금(IMF)",
+     "date": "2026-10-13",
+     "title": "Press Briefing Transcript: World Economic Outlook, Annual Meetings 2026",
+     "titleKo": "기자회견 녹취록: 세계경제전망, 2026년 연차총회",
+     "url": "https://www.imf.org/en/news/articles/2026/10/13/tr-101326-press-briefing-transcript-world-economic-outlook-annual-meetings-2026"
     }
    ]
   },
@@ -442,14 +512,21 @@
    "hook": "10월부터 포위된 도시에 60만 명 넘게 갇혀 있고, 조기경보 기관은 포위가 길어지면 내년 2~5월 기근이 올 수 있다고 경고했다.",
    "hook_en": "More than 600,000 people have been enclosed in the city since October, and the early-warning network says famine could set in between February and May if the siege drags on.",
    "like": 2,
-   "likeWhy": "기근 조기경보 체계 FEWS NET은 기근을 '가장 가능성 높은 전개'가 아니라 포위가 길어지고 더 조여질 때의 위험으로 제시했다. 그런데 포위는 이미 두 달째이고 예멘 정부는 후티를 격파할 때까지 작전을 잇겠다고 해, 그 조건 쪽으로 가고 있다.",
-   "likeWhy_en": "FEWS NET presents famine as a risk if the siege is prolonged and tightened, not as its most likely scenario. But the siege is already in its second month and Yemen's government says it will fight until the Houthis are defeated, which moves events towards that condition.",
+   "likeWhy": "기근 조기경보 체계 FEWS NET은 기근을 '가장 가능성 높은 전개'가 아니라 포위가 길어지고 더 조여질 때의 위험으로 제시했다. 그런데 포위는 이미 두 달째이고 예멘 정부는 후티를 격파할 때까지 작전을 잇겠다고 해, 그 조건 쪽으로 가고 있다. 한 가지 변수는 판정 기관이다. 세계에 둘뿐인 기근 감시 기구 가운데 하나인 FEWS NET이 예산 문제로 보고를 멈추면, 상황이 나빠져도 공식 분류가 늦어질 수 있다.",
+   "likeWhy_en": "FEWS NET presents famine as a risk if the siege is prolonged and tightened, not as its most likely scenario. But the siege is already in its second month and Yemen's government says it will fight until the Houthis are defeated, which moves events towards that condition. One further variable is the judge itself: if FEWS NET, one of only two global hunger monitors, stops reporting for lack of funds, a formal classification could come late even if conditions worsen.",
    "impact": 2,
    "impactWhy": "수십만 명의 목숨이 걸린 인도적 재난이다. 한국 경제에 닿는 영향은 작지만 홍해·사우디 전선과 맞물려 있다.",
    "impactWhy_en": "A humanitarian disaster with hundreds of thousands of lives at stake. The direct effect on Korea's economy is small, but it is tied to the Red Sea and Saudi fronts.",
-   "now": "FEWS NET은 11월 17일 경보에서, 포위가 길어지고 더 조여지면 2027년 2~5월 타이즈 시에 기근(식량위기 5단계 가운데 가장 심한 단계)이 시작될 '믿을 만한 위험'이 있다고 평가했다. 7월부터 예멘 전쟁이 여러 전선에서 격해졌고, 10월 4일 사나 당국(후티)이 타이즈 시와 정부 통제 지역을 잇는 마지막 큰 길을 장악하면서 도시가 사실상 포위됐다. 도시에는 60만~75만 명이 있고 지금은 '비상'(4단계)이며 가장 어려운 가구 일부가 '재앙'(5단계)에 들어섰다.",
-   "now_en": "In a Nov 17 alert FEWS NET assessed a 'credible risk' of Famine (IPC Phase 5, the worst of five food-crisis phases) in Ta'izz City starting in February–May 2027 if the siege is prolonged and tightened. Yemen's war has intensified on several fronts since July, and on Oct 4 the Sana'a-based authorities (the Houthis) took the last major road linking the city to government-held areas, leaving it under a de facto siege. An estimated 600,000–750,000 people are in the city; outcomes are now Emergency (Phase 4), with a growing share of the worst-off households in Catastrophe (Phase 5).",
+   "now": "FEWS NET은 11월 17일 경보에서, 포위가 길어지고 더 조여지면 2027년 2~5월 타이즈 시에 기근(식량위기 5단계 가운데 가장 심한 단계)이 시작될 '믿을 만한 위험'이 있다고 평가했다. 7월부터 예멘 전쟁이 여러 전선에서 격해졌고, 10월 4일 사나 당국(후티)이 타이즈 시와 정부 통제 지역을 잇는 마지막 큰 길을 장악하면서 도시가 사실상 포위됐다. 도시에는 60만~75만 명이 있고 지금은 '비상'(4단계)이며 가장 어려운 가구 일부가 '재앙'(5단계)에 들어섰다. 한편 FEWS NET은 미 국무부가 10월에 시작된 회계연도 예산을 확정하지 않아 12월 갱신 보고서를 내지 못한다고 구호 관계자들에게 알렸다(로이터가 본 11월 24일 이메일). 국무부 대변인은 FEWS NET을 닫을 뜻이 없고 2027년 4월까지 예산이 잡혀 있다고 로이터에 말했다.",
+   "now_en": "In a Nov 17 alert FEWS NET assessed a 'credible risk' of Famine (IPC Phase 5, the worst of five food-crisis phases) in Ta'izz City starting in February–May 2027 if the siege is prolonged and tightened. Yemen's war has intensified on several fronts since July, and on Oct 4 the Sana'a-based authorities (the Houthis) took the last major road linking the city to government-held areas, leaving it under a de facto siege. An estimated 600,000–750,000 people are in the city; outcomes are now Emergency (Phase 4), with a growing share of the worst-off households in Catastrophe (Phase 5). Separately, FEWS NET has told aid officials it cannot publish its December update because the US State Department has not confirmed funding for the fiscal year that began in October (a Nov 24 email seen by Reuters). A State Department spokesperson told Reuters there was no intention to close FEWS NET and that its deliverables are funded through April 2027.",
    "drivers": [
+    {
+     "t": "국제위기그룹 집계로 후티는 10월 초 타이즈주 서부와 남부에서 대공세를 벌여 타이즈 시를 거의 에워쌌다(정부군은 시 중심부와 일부 군사 거점을 지켰다). 세계식량계획은 10월 13일 전투 탓에 50만 명 넘는 사람에게 닿지 못했다고 밝혔다.",
+     "t_en": "By the International Crisis Group's account, the Houthis launched a major offensive across western and southern Taiz governorate in early October, almost completing the encirclement of Taiz city (government forces kept the city centre and some military positions). The World Food Programme reported on Oct 13 that fighting had prevented it from reaching over 500,000 people.",
+     "s": [
+      4
+     ]
+    },
     {
      "t": "알알리미 대통령지도위원회 의장은 후티를 격파할 때까지 군사 작전을 이어 가겠다고 했다. 전투가 길어질수록 포위도 길어진다.",
      "t_en": "Presidential Leadership Council chairman Rashad al-Alimi says military operations will continue until the Houthis are defeated; the longer the fighting, the longer the siege.",
@@ -486,17 +563,29 @@
      "s": [
       0
      ]
+    },
+    {
+     "who": "국제위기그룹(International Crisis Group)",
+     "who_en": "International Crisis Group",
+     "kind": "월간 분쟁 추적 보고서의 11월 '분쟁 위험 경보'",
+     "kind_en": "Conflict Risk Alert for November, monthly conflict tracker",
+     "date": "2026-10-30",
+     "t": "후티는 사우디 공격을 넓혀 사우디를 전쟁에서 밀어내려 하지만, 오히려 사우디가 예멘 정부군 지원을 늘리게 만들 수 있다고 봤다.",
+     "t_en": "Judged that the Houthis hope their widening attacks will push Riyadh out of the war, but that the strategy could backfire by prompting Riyadh to step up support for Yemeni government forces.",
+     "s": [
+      4
+     ]
     }
    ],
    "signals": [
     "타이즈 시로 들어가는 길이 다시 열리거나 구호 통로가 합의되는지",
     "시내 식량 가격과 급성 영양실조 조사 결과",
-    "FEWS NET과 통합식량안보단계분류(IPC)의 다음 분석이 예정대로 나오는지"
+    "FEWS NET의 예산이 확정돼 보고가 다시 나오는지, 통합식량안보단계분류(IPC)의 다음 분석이 예정대로 나오는지"
    ],
    "signals_en": [
     "Whether a road into Ta'izz City reopens or a humanitarian corridor is agreed",
     "Food prices in the city and acute-malnutrition survey results",
-    "Whether the next FEWS NET and IPC analyses are published on schedule"
+    "Whether FEWS NET's funding is confirmed and its reporting resumes, and whether the next IPC analysis is published on schedule"
    ],
    "korea": "한국 경제에 직접 닿는 길은 좁다. 다만 예멘 전쟁은 사우디 석유 시설·홍해 항로 공격과 한 묶음이어서, 전쟁이 길어질수록 '파급경로'의 홍해·걸프 노드가 함께 나빠진다.",
    "korea_en": "The direct path to Korea's economy is narrow. But the Yemen war comes bundled with attacks on Saudi oil facilities and Red Sea shipping, so the longer it lasts the worse the Red Sea and Gulf nodes in Ripple effects become.",
@@ -535,6 +624,149 @@
      "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
      "titleKo": "후티, 사우디 주유소 공격…예멘 전투로 37만 명 피란",
      "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+    },
+    {
+     "tier": "press",
+     "outlet": "로이터",
+     "date": "2026-11-25",
+     "title": "US famine monitor to halt reporting as funding shortfall hits staff, sources say",
+     "titleKo": "미 기근 감시 기구, 자금 부족으로 보고 중단…소식통",
+     "url": "https://www.reuters.com/markets/us/us-famine-monitor-halt-reporting-funding-shortfall-hits-staff-sources-say-2026-11-25/"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10-30",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
+    }
+   ]
+  },
+  {
+   "id": "pk-af-escalation",
+   "cat": "war",
+   "region": "남아시아",
+   "codes": [
+    "PK",
+    "AF"
+   ],
+   "added": "2026-12-02",
+   "asOf": "2026-12-02",
+   "until": "2027-05-31",
+   "title": "파키스탄과 아프가니스탄의 교전이 다시 크게 번진다",
+   "title_en": "Fighting between Pakistan and Afghanistan escalates again",
+   "hook": "파키스탄의 월경 공습과 탈레반의 국경 교전이 9월 말부터 이어지고 있고, 분쟁 감시 기관은 다음 충돌이 큰 도시로 번질 수 있다고 경고했다.",
+   "hook_en": "Pakistani cross-border air strikes and Taliban border clashes have continued since late September, and a conflict monitor warns the next round could spread to major cities.",
+   "like": 2,
+   "likeWhy": "교전은 9월 말부터 이어지고 있지만 국제위기그룹은 10월 상황을 '변동 없음'으로 분류했다. '악화'로 분류되려면 지금 수준을 넘는 새 충돌이 있어야 하는데, 9월의 충돌은 파키스탄이 석 달 만에 다시 공습하면서 시작됐다. 같은 기관이 확전 가능성을 경고하면서도 이란 전쟁이 당분간 두 나라를 붙잡아 둔다고 본 점을 함께 고려해 '보통'으로 봤다.",
+   "likeWhy_en": "Fighting has continued since late September, but the International Crisis Group classified October as 'unchanged'. A 'deteriorated' rating needs a new round beyond the current level, and September's began when Pakistan resumed air strikes after a three-month gap. Weighing the same group's warning of escalation against its view that the Iran war restrains both sides for now, the rating is 'moderate'.",
+   "impact": 2,
+   "impactWhy": "파키스탄은 핵무기를 가진 나라이고, 교전이 큰 도시로 번지면 피란민과 주변국 불안으로 이어진다. 한국 경제에 직접 닿는 영향은 작다.",
+   "impactWhy_en": "Pakistan is a nuclear-armed state, and fighting that reaches major cities would mean displacement and instability for its neighbours. The direct effect on Korea's economy is small.",
+   "now": "파키스탄과 아프가니스탄 탈레반 정부는 9월 말부터 다시 교전 중이다. 9월에 파키스탄이 석 달 만에 아프가니스탄 안의 무장세력 은신처를 공습하면서 새 충돌이 시작됐다. 10월 1일에는 쿠나르·헬만드주에서 파키스탄 탈레반(TTP, 파키스탄 정부를 상대로 싸우는 무장조직)과 발루치 무장세력의 캠프라고 지목한 곳을 공습해 22명을 사살했다고 주장했고, 유엔은 같은 날 민간인이 적어도 10명 숨졌다고 확인했다. 그 뒤로도 국경에서 총격전이 이어져 탈레반은 10월 17일 쿠람 지역에서 파키스탄 군인 13명을 사살했다고 주장했다. 국제위기그룹은 두 나라 상황을 9월에는 '악화', 10월에는 '변동 없음'으로 분류하면서 충돌이 11월에도 이어질 것으로 봤다.",
+   "now_en": "Pakistan and Afghanistan's Taliban government have been fighting again since late September. The new round began in September when Pakistan struck alleged militant hideouts inside Afghanistan for the first time in three months. On Oct 1 it bombed what it called camps of the Pakistani Taliban (TTP, an armed group fighting the Pakistani state) and Baloch militants in Kunar and Helmand, claiming 22 militants killed; the UN confirmed at least ten civilian deaths the same day. Border firefights followed, and the Taliban claimed to have killed 13 Pakistani soldiers in Kurram on Oct 17. The International Crisis Group rated both countries 'deteriorated' in September and 'unchanged' in October, expecting clashes to continue in November.",
+   "drivers": [
+    {
+     "t": "국제위기그룹은 12월 1일, 파키스탄이 아프간 탈레반에게 TTP를 단속하라고 압박하려고 월경 공습을 늘릴 수 있고, 탈레반은 분쟁 국경에서 지상 공격으로 보복해 주고받는 공격이 회를 거듭할수록 민간인을 포함해 더 많은 사람을 죽일 수 있다고 봤다.",
+     "t_en": "The International Crisis Group said on Dec 1 that Pakistan may intensify cross-border strikes to force the Afghan Taliban to act against the TTP, and that the Taliban may retaliate with ground assaults along the disputed border, in a tit-for-tat that grows deadlier, including for civilians, with each round.",
+     "s": [
+      0
+     ]
+    },
+    {
+     "t": "파키스탄의 한 연구기관은 3분기에 무장세력 공격으로 숨진 군경과 민간인이 54% 늘었다고 집계했다. 대부분 TTP의 공격이다.",
+     "t_en": "A Pakistani think tank reports that deaths of security personnel and civilians in militant attacks, mostly by the TTP, rose 54% in the third quarter.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "t": "두 나라는 서로 상대가 대리전을 벌인다고 주장한다. 파키스탄은 탈레반이 TTP를 돕는다고, 탈레반은 파키스탄이 반탈레반 무장세력을 돕는다고 하며, 둘 다 부인한다.",
+     "t_en": "Each side accuses the other of waging a proxy war: Islamabad says Kabul backs the TTP, Kabul says Pakistan backs anti-Taliban armed groups, and both deny it.",
+     "s": [
+      0,
+      1
+     ]
+    }
+   ],
+   "brakes": [
+    {
+     "t": "국제위기그룹은 이란 전쟁이 당분간 두 나라를 붙잡아 둘 수 있다고 봤다. 파키스탄은 미국과 이란 사이의 중재를 맡고 있고, 탈레반은 아프가니스탄이 크게 기대는 이란 항구가 미국의 봉쇄로 막혀 경제 압박을 받고 있기 때문이다.",
+     "t_en": "The International Crisis Group says the Iran war may restrain both sides for now, given Pakistan's mediating role and the economic pressure on the Taliban from the US blockade of Iranian ports, on which Afghanistan heavily depends.",
+     "s": [
+      0
+     ]
+    },
+    {
+     "t": "파키스탄은 중동의 외교와 방위에도 깊이 들어가 있다. 10월 5일 3자 방위 협정에 따라 사우디에 병력을 급파하기로 했고, 아심 무니르 육군참모총장은 10월 20일과 26일 테헤란을 찾았다(4월 이후 다섯 번째 방문).",
+     "t_en": "Pakistan is also deeply engaged in Middle East diplomacy and defence: on Oct 5 it agreed to a rapid deployment of forces to Saudi Arabia under a trilateral defence pact, and army chief Asim Munir visited Tehran on Oct 20 and 26, his fifth visit since April.",
+     "s": [
+      1
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "국제위기그룹(International Crisis Group)",
+     "who_en": "International Crisis Group",
+     "kind": "조기경보 보고서(앞으로 3~6개월)",
+     "kind_en": "Early-warning report (next three to six months)",
+     "date": "2026-12-01",
+     "t": "다음 교전은 큰 인구 밀집지로 빠르게 번질 수 있고, 민간인이 많이 죽거나 정치·군 고위 인사가 숨지는 공격이 나오면 통제할 수 없는 확전 위험이 크게 높아진다고 봤다.",
+     "t_en": "Warned that future bouts of fighting may quickly spread to major population centres, and that attacks causing high civilian casualties or killing senior political or military leaders would dramatically raise the risk of uncontrollable escalation.",
+     "s": [
+      0
+     ]
+    }
+   ],
+   "signals": [
+    "파키스탄이 카불이나 칸다하르 같은 큰 도시를 공습하는지",
+    "탈레반이 국경 초소 교전을 넘어 지상 공격에 나서는지",
+    "닫힌 두 나라 국경이 다시 열리는지",
+    "제3국이 중재하는 휴전 회담이 열리는지"
+   ],
+   "signals_en": [
+    "Whether Pakistan strikes major cities such as Kabul or Kandahar",
+    "Whether the Taliban move beyond border-post clashes to ground assaults",
+    "Whether the closed border between the two countries reopens",
+    "Whether third-party-mediated ceasefire talks take place"
+   ],
+   "korea": "한국 경제에 직접 닿는 영향은 작다. 다만 파키스탄은 미국과 이란 사이를 중재하는 나라여서, 서쪽 국경의 전쟁이 커지면 그 중재가 약해질 수 있다. 그 영향은 호르무즈 해협을 거쳐 한국의 에너지 수입으로 이어진다.",
+   "korea_en": "The direct effect on Korea's economy is small. But Pakistan mediates between the US and Iran, so a bigger war on its western border could weaken that mediation, with knock-on effects for Korea's energy imports through the Strait of Hormuz.",
+   "resolve": {
+    "q": "2027년 5월 말까지 국제위기그룹의 월간 분쟁 추적 보고서(CrisisWatch)가 아프가니스탄이나 파키스탄을 '악화된 상황'으로 분류하고, 그 이유로 두 나라 사이의 교전을 드는가?",
+    "q_en": "By the end of May 2027, will the International Crisis Group's monthly tracker CrisisWatch rate Afghanistan or Pakistan a 'Deteriorated Situation' because of fighting between the two?",
+    "yes": "2026년 12월부터 2027년 4월까지를 다룬 CrisisWatch 다섯 판 가운데 하나라도 아프가니스탄 또는 파키스탄을 '악화된 상황(Deteriorated Situation)'으로 분류하고 그 설명에 두 나라 사이의 공습·교전이 들어 있으면 '일어남'. 무장세력의 국내 공격이나 정치 불안만으로 '악화'가 된 경우는 세지 않는다. 같은 이유로 두 나라를 '악화'로 분류한 2026년 9월 판이 기준이 되는 선례다.",
+    "yes_en": "Counts as 'happened' if any of the five CrisisWatch editions covering December 2026 to April 2027 rates Afghanistan or Pakistan a 'Deteriorated Situation' and its explanation cites air strikes or fighting between the two countries. A rating driven only by militant attacks inside a country or by political unrest does not count. The September 2026 edition, which rated both 'deteriorated' on those grounds, is the benchmark."
+   },
+   "links": {
+    "country": "PK"
+   },
+   "sources": [
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-12-01",
+     "title": "On the Horizon: December 2026-May 2027",
+     "titleKo": "다가오는 위험: 2026년 12월~2027년 5월",
+     "url": "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10-30",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10",
+     "title": "CrisisWatch: September Trends and October Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 9월 동향과 10월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/september-trends-and-october-alerts-2026"
     }
    ]
   },
@@ -554,14 +786,21 @@
    "hook": "지방선거에서 민진당이 선전한 직후 중국 해경이 대만 동쪽 순찰에 나섰지만, 대만군은 아직 큰 훈련의 조짐이 없다고 본다.",
    "hook_en": "China's coast guard began patrols east of Taiwan right after the DPP's gains in local elections, but Taiwan's military sees no sign yet of a major exercise.",
    "like": 2,
-   "likeWhy": "선거 뒤 해경 순찰과 민간 선박을 쓴 상륙 훈련이 이어졌지만, 대만 국방부는 12월 1일 대규모 훈련 준비 징후가 없다고 밝혔다. 중국군이 과거에 이런 훈련을 얼마나 자주 했는지는 이번에 원문으로 다시 확인하지 못해, 이 판정은 근거가 얇다.",
-   "likeWhy_en": "Coast-guard patrols and a landing drill using civilian ships followed the vote, but Taiwan's defence ministry said on Dec 1 it saw no signs of preparation for a major exercise. Pando has not yet re-checked from primary sources how often such drills were held in the past, so this rating rests on thin evidence.",
+   "likeWhy": "중국군은 2022년 8월 이후 대만 주변에서 큰 군사 행동을 일곱 번 벌였고, 2023·2024·2025년에는 해마다 두 번이었다(차이나데일리). 이 가운데 12월~3월에 벌어진 것은 2025년 12월 말 '정의의 사명 2025' 한 번이다. 미국기업연구소와 전쟁연구소는 11월 6일 보고서에서도 이 훈련을 가장 최근의 대만 주변 훈련으로 꼽았고, 대신 중국이 11월 초 발표 없이 대만을 에워싸는 큰 훈련을 벌이고 있을 수 있다고 봤다. 대만 국방부는 12월 1일 큰 훈련을 준비하는 징후가 없다고 했다. 그래서 '보통'으로 봤다. 중국이 공표 없이 훈련하는 쪽으로 바꿨다면 이 기준으로는 '일어나지 않음'이 된다.",
+   "likeWhy_en": "The PLA has staged seven large-scale military actions around Taiwan since August 2022, two in each of 2023, 2024 and 2025 (China Daily). Only one of them, Justice Mission 2025 in late December 2025, fell between December and March. In a Nov 6 report AEI and ISW still described that exercise as the most recent one around Taiwan, and said China might instead be running a major unannounced exercise simulating the encirclement of Taiwan. Taiwan's defence ministry said on Dec 1 it saw no signs of preparation for a major exercise. Hence 'moderate'. If China has shifted to exercising without announcing it, the outcome under this test would be 'did not happen'.",
    "impact": 3,
    "impactWhy": "훈련이 봉쇄 연습으로 번지면 대만해협 항로와 반도체 공급이 흔들린다. 한국 수출입 화물의 큰 몫도 이 바다를 지난다.",
    "impactWhy_en": "If a drill turns into a blockade rehearsal, shipping through the Taiwan Strait and chip supply are shaken; a large share of Korea's trade passes through these waters.",
    "now": "11월 28일 대만 지방선거에서 집권 민진당은 22곳 가운데 10곳을 얻어 2022년의 두 배가 됐다. 29일 중국 대만사무판공실은 대만 정치 지형이 어떻게 바뀌어도 '통일' 추진은 달라지지 않는다고 했고, 30일 중국 해경은 대만 동쪽 바다에서 새 '법 집행 순찰'을 시작했다. 12월 1일 대만 국방부 정보 담당 판쥔광 대령은 중국군의 움직임에 \"이상 징후는 없다\"고 했고, 푸젠성에서 민간 선박을 동원해 벌어진 상륙 훈련은 평가 중이라고 했다.",
    "now_en": "In Taiwan's Nov 28 local elections the ruling DPP won 10 of 22 posts, double its 2022 tally. On Nov 29 China's Taiwan Affairs Office said no change in Taiwan's politics would alter the push for 'reunification', and on Nov 30 China's coast guard began a new round of 'law enforcement patrols' east of Taiwan. On Dec 1 Col. Pan Chun-kuang, an intelligence official at Taiwan's defence ministry, said “no unusual signs” of PLA activity had been detected and that a landing exercise in Fujian involving civilian vessels was being assessed.",
    "drivers": [
+    {
+     "t": "미국기업연구소·전쟁연구소는 11월 6일, 중국이 대만을 에워싸고 고립시키는 상황을 가정한 큰 훈련을 발표 없이 벌이고 있을 수 있다고 분석했다. 동부·북부·남부 전구(중국군의 지역별 통합 사령부) 병력이 함께 움직여 2025년 12월 훈련보다 규모가 크다는 것이다. 우자오셰 대만 국가안전회의 비서장은 서태평양에 중국 해군·해경 함정이 100척 넘게 있다고 밝혔다.",
+     "t_en": "AEI and ISW assessed on Nov 6 that China might be conducting a major, unannounced exercise simulating the surrounding and isolation of Taiwan, drawing on the Eastern, Northern and Southern Theater Commands and larger than the December 2025 exercise. Taiwan's National Security Council secretary-general Joseph Wu reported more than 100 PLA Navy and coast-guard vessels in the western Pacific.",
+     "s": [
+      5
+     ]
+    },
     {
      "t": "중국 해경은 선거 이틀 뒤 대만 동쪽 바다에서 새 순찰을 시작했다. 이런 순찰은 6월에 처음 시작됐다.",
      "t_en": "China's coast guard began new patrols east of Taiwan two days after the vote; such patrols first started in June.",
@@ -591,9 +830,28 @@
      "s": [
       2
      ]
+    },
+    {
+     "t": "중국은 큰 훈련을 보통 이름을 붙여 발표해 왔고 최근 네 번이 그랬는데, 11월 초의 움직임에는 발표가 없었다(미국기업연구소·전쟁연구소). 올해 들어 이름 붙인 훈련 없이 압박을 이어 가는 방식이 자리 잡았다면 이 예측은 빗나간다.",
+     "t_en": "China has normally announced and named its major exercises, as it did for the last four, but made no announcement about the early-November activity (AEI and ISW). If pressure without a named exercise has become the pattern this year, this forecast will miss.",
+     "s": [
+      5
+     ]
     }
    ],
    "views": [
+    {
+     "who": "미국 당국자들(언론 보도, 국제위기그룹 정리)",
+     "who_en": "US officials (media reports, as summarised by the International Crisis Group)",
+     "kind": "당국 평가 보도",
+     "kind_en": "Reported official assessment",
+     "date": "2026-10",
+     "t": "10월 초 보도에 따르면 미국은 중국이 2027년에 대만을 침공할 가능성이 낮다고 평가한다. 중국군 내부의 반부패 숙청과, 2028년 대만 총통 선거에서 대화에 우호적인 정부가 나올 수 있다는 베이징의 기대가 이유로 꼽혔다. 이는 침공에 대한 평가이지 훈련에 대한 평가는 아니다.",
+     "t_en": "Media reports in early October said Washington assesses China is unlikely to invade Taiwan in 2027, citing anti-corruption purges in the Chinese military and Beijing's possible hope that Taiwan's 2028 presidential election could produce a pro-engagement government. This is an assessment about invasion, not about exercises.",
+     "s": [
+      6
+     ]
+    },
     {
      "who": "리베카 리스너·미라 랩후퍼(포린어페어스 기고)",
      "who_en": "Rebecca Lissner and Mira Rapp-Hooper (Foreign Affairs)",
@@ -662,6 +920,30 @@
      "title": "A Recipe for Disaster in Taiwan: Why the Risk of a Crisis Is Growing",
      "titleKo": "대만, 재앙의 조리법: 위기 위험이 커지는 이유",
      "url": "https://www.foreignaffairs.com/taiwan/recipe-disaster-taiwan-lissner-rapp-hooper"
+    },
+    {
+     "tier": "official",
+     "outlet": "차이나데일리(China Daily HK)",
+     "date": "2026-01-28",
+     "title": "PLA drills demonstrate resolve to reunify",
+     "titleKo": "중국군 훈련, 통일 의지 보여 줘",
+     "url": "https://www.chinadailyhk.com/hk/article/627931"
+    },
+    {
+     "tier": "research",
+     "outlet": "미국기업연구소·전쟁연구소(AEI·ISW)",
+     "date": "2026-11-06",
+     "title": "China & Taiwan Update, November 6, 2026",
+     "titleKo": "중국·대만 동향, 2026년 11월 6일",
+     "url": "https://www.aei.org/commentary/china-taiwan-update-november-6-2026/"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10-30",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
     }
    ]
   },
@@ -730,6 +1012,18 @@
    ],
    "views": [
     {
+     "who": "실바나 텐레이로(IMF 수석이코노미스트)",
+     "who_en": "Silvana Tenreyro (IMF Economic Counsellor and chief economist)",
+     "kind": "국제기구 기자회견",
+     "kind_en": "International-organisation press briefing",
+     "date": "2026-10-13",
+     "t": "AI 붐이 세계 성장을 끌어 왔지만 공급망이 몇몇 나라·부문·기업에 몰려 있어 병목이 될 수 있고, 시장 가치 조정이 성장을 누르고 금융안정 위험을 더할 수 있다고 했다. IMF는 AI의 수익성이 다시 평가돼 수요가 꺾이는 경우를 따로 계산했는데, 텐레이로는 이를 지금의 붐이 되감기는 경우라고 설명했다.",
+     "t_en": "Said the AI boom has driven global growth but its supply chains are concentrated in a few countries, sectors and firms, creating potential chokepoints, and that a market value correction could weigh on growth and add financial-stability risks. The IMF modelled a scenario in which a reassessment of AI profitability cuts demand, which Tenreyro described as an unwinding of the current boom.",
+     "s": [
+      4
+     ]
+    },
+    {
      "who": "캐서린 브래딕(영란은행 부총재)",
      "who_en": "Katharine Braddick (Deputy Governor, Bank of England)",
      "kind": "당국 발언(로이터)",
@@ -766,8 +1060,8 @@
     "Whether defaults or failed refinancings appear in AI data-centre bonds and private credit",
     "Whether growth in Korea's monthly chip exports slows sharply"
    ],
-   "korea": "KIEP는 AI 투자가 꺾이면 반도체 등 기술제품 수출이 둔화하고, 위험자산 회피로 환율과 자본 유출입이 함께 흔들릴 수 있다고 봤다. 한국 수출 호조가 반도체 한 품목에 크게 기대고 있다는 점이 약한 고리다.",
-   "korea_en": "KIEP says a downturn in AI investment would slow exports of chips and other tech goods, and risk aversion could unsettle the exchange rate and capital flows together. The weak link is how heavily Korea's export boom leans on a single product, semiconductors.",
+   "korea": "국제통화기금(IMF)은 한국을 싱가포르·베트남·말레이시아와 함께 AI 공급망에 깊이 들어가 있어 성장 전망이 크게 올라간 나라로 꼽았다. KIEP는 그 반대 경우를 경고한다. AI 투자가 꺾이면 반도체 등 기술제품 수출이 둔화하고, 위험자산 회피로 환율과 자본 유출입이 함께 흔들릴 수 있다는 것이다. 한국 수출 호조가 반도체 한 품목에 크게 기대고 있다는 점이 약한 고리다.",
+   "korea_en": "The IMF names Korea, along with Singapore, Vietnam and Malaysia, as an economy so well integrated into the AI supply chain that its growth forecast has been revised up significantly. KIEP warns of the reverse case: a downturn in AI investment would slow exports of chips and other tech goods, and risk aversion could unsettle the exchange rate and capital flows together. The weak link is how heavily Korea's export boom leans on a single product, semiconductors.",
    "resolve": {
     "q": "2027년 6월 30일까지 나스닥100 지수가 종가로 22,019 아래로 내려가는가?",
     "q_en": "Will the Nasdaq-100 close below 22,019 by Jun 30, 2027?",
@@ -810,6 +1104,14 @@
      "title": "Market Activity: NASDAQ-100 (NDX)",
      "titleKo": "시장 현황: 나스닥100 지수",
      "url": "https://www.nasdaq.com/market-activity"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제통화기금(IMF)",
+     "date": "2026-10-13",
+     "title": "Press Briefing Transcript: World Economic Outlook, Annual Meetings 2026",
+     "titleKo": "기자회견 녹취록: 세계경제전망, 2026년 연차총회",
+     "url": "https://www.imf.org/en/news/articles/2026/10/13/tr-101326-press-briefing-transcript-world-economic-outlook-annual-meetings-2026"
     }
    ]
   },
@@ -857,6 +1159,13 @@
      "s": [
       0
      ]
+    },
+    {
+     "t": "10월에는 루마니아와 불가리아 앞바다에서 상선이 적어도 7척 드론에 맞았다. 국제위기그룹은 러시아가 나토 국경 가까운 흑해에서 선박 공격을 늘렸다고 정리했다.",
+     "t_en": "In October drones struck at least seven merchant ships off the coasts of Romania and Bulgaria; the International Crisis Group notes that Russia stepped up attacks on Black Sea shipping near NATO's borders.",
+     "s": [
+      2
+     ]
     }
    ],
    "brakes": [
@@ -872,6 +1181,13 @@
      "t_en": "An Estonian navy commander told Reuters in April that it would avoid detaining Russian 'shadow fleet' tankers because of the risk of military confrontation; Estonia, too, is trying to avoid a clash.",
      "s": [
       0
+     ]
+    },
+    {
+     "t": "핀란드와 노르웨이 정상은 10월 26일 푸틴 대통령과 통화했다. 유럽 안에는 러시아와 대화 통로를 유지하려는 나라들도 있다.",
+     "t_en": "The leaders of Finland and Norway held a call with President Putin on Oct 26; some European countries want to keep channels to Moscow open.",
+     "s": [
+      2
      ]
     }
    ],
@@ -929,6 +1245,14 @@
      "title": "Estonia prepares to close Russian border crossings, deepening rift",
      "titleKo": "에스토니아, 러시아 국경 통과소 폐쇄 준비…'새 철의 장막' 비난",
      "url": "https://www.aljazeera.com/news/2026/11/30/estonia-prepares-to-close-russian-border-crossings-deepening-rift"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10-30",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
     }
    ]
   },
