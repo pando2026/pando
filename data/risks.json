@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-23",
- "updatedAt": "2026-12-23T10:30:00Z",
+ "asOf": "2026-12-24",
+ "updatedAt": "2026-12-24T10:30:00Z",
  "bands": [
   {
    "k": 1,
@@ -54,7 +54,7 @@
     "IL"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2027-02-28",
    "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
    "title_en": "The US or Israel resumes air strikes on Iranian territory",
@@ -66,8 +66,8 @@
    "impact": 3,
    "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
    "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days.",
    "drivers": [
     {
      "t": "12월 21일 이라크 드론 공격에 이란이 \"고통스러운 보복\"을 다짐했고, 22일 혁명수비대가 쿠웨이트의 미군 시설을 공격했다고 주장했다. 충돌이 바다를 벗어나 미군 기지로 번지고 있다.",
@@ -75,6 +75,14 @@
      "s": [
       10,
       11
+     ]
+    },
+    {
+     "t": "카타르는 12월 23일 이란이 LNG 운반선 알샤말호를 공격했다고 규탄하며 \"모든 필요한 조치\"를 할 권리가 있다고 했다. 공격이 에너지 수출국의 배로 번지면 미국이 군사 대응에 나설 명분이 커진다.",
+     "t_en": "On Dec 23 Qatar condemned what it said was an Iranian attack on the LNG carrier Al Shamal and reserved the right to take “all necessary measures”. Attacks on energy exporters' ships strengthen the case for a US military response.",
+     "s": [
+      14,
+      12
      ]
     },
     {
@@ -108,10 +116,11 @@
    ],
    "brakes": [
     {
-     "t": "트럼프 대통령은 12월 22일 이란에 \"당장의 계획은 없다\"고 했다. 이스라엘의 새 총리 아이젠코트도 전임자와 달리 정권 교체를 군사 목표로 삼지 않는다.",
-     "t_en": "President Trump said on Dec 22 there was \"no immediate plan\" on Iran. Israel's new prime minister, Eisenkot, unlike his predecessor, does not make regime change a military goal.",
+     "t": "트럼프 대통령은 12월 22일 이란에 \"당장의 계획은 없다\"고 했다. 이튿날 경고 수위를 높였지만 공격을 예고하지는 않았다. 이스라엘의 새 총리 아이젠코트도 전임자와 달리 정권 교체를 군사 목표로 삼지 않는다.",
+     "t_en": "President Trump said on Dec 22 there was \"no immediate plan\" on Iran; his sharper warning the next day set out no plan either. Israel's new prime minister, Eisenkot, unlike his predecessor, does not make regime change a military goal.",
      "s": [
-      9
+      9,
+      13
      ]
     },
     {
@@ -295,6 +304,30 @@
      "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
      "titleKo": "이라크 남부 정체불명 드론 공격에 이라크인 1명·이란인 3명 사망: 무엇이 알려졌나",
      "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    },
+    {
+     "tier": "press",
+     "outlet": "The Express Tribune",
+     "date": "2026-12-24",
+     "title": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
+     "titleKo": "이란 \"호르무즈 인근서 유조선 4척 또 기뢰에 걸려 화재\"",
+     "url": "https://tribune.com.pk/story/2647201/iran-says-4-more-oil-tankers-caught-fire-after-striking-sea-mines-near-strait-of-hormuz"
+    },
+    {
+     "tier": "press",
+     "outlet": "Anadolu",
+     "date": "2026-12-24",
+     "title": "Morning Briefing: Dec. 24, 2026",
+     "titleKo": "아침 브리핑: 12월 24일",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
+    },
+    {
+     "tier": "press",
+     "outlet": "Anadolu",
+     "date": "2026-12-23",
+     "title": "Qatar accuses Iran of attacking LNG tanker in Gulf",
+     "titleKo": "카타르, 이란이 걸프에서 LNG 운반선 공격했다고 비난",
+     "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
     }
    ]
   },
@@ -691,7 +724,7 @@
     "AF"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "until": "2027-05-31",
    "title": "파키스탄과 아프가니스탄의 교전이 다시 크게 번진다",
    "title_en": "Fighting between Pakistan and Afghanistan escalates again",
@@ -703,15 +736,16 @@
    "impact": 2,
    "impactWhy": "파키스탄은 핵무기를 가진 나라이고, 교전이 큰 도시로 번지면 피란민과 주변국 불안으로 이어진다. 한국 경제에 직접 닿는 영향은 작다.",
    "impactWhy_en": "Pakistan is a nuclear-armed state, and fighting that reaches major cities would mean displacement and instability for its neighbours. The direct effect on Korea's economy is small.",
-   "now": "두 나라의 교전은 12월에 다시 커졌다. 4~5일 무장세력이 파키스탄 발루치스탄의 레코디크 구리·금 광산을 습격하자 파키스탄은 8일 아프가니스탄 님로즈주를 공습해 36명을 사살했다고 했고, 아프간은 드론으로 보복했다고 주장했다. 23일 새벽에는 파크티카주도 공습했다. 파키스탄은 무장단체 조직원 19명을 사살했다고 했지만, 탈레반 정부는 어린이와 여성을 포함해 12명이 숨졌다고 했다. 앞서 9월 말에 시작된 충돌에서는 10월 1일 쿠나르·헬만드 공습으로 민간인이 적어도 10명 숨졌다고 유엔이 확인했다. 국제위기그룹은 두 나라 상황을 9월에는 '악화', 10월에는 '변동 없음'으로 분류했다.",
-   "now_en": "Fighting between the two countries flared again in December. After militants raided the Reko Diq copper and gold mine in Pakistan's Balochistan on Dec 4–5, Pakistan struck Afghanistan's Nimroz province on Dec 8, claiming 36 killed, and Afghanistan said it retaliated with drones. Before dawn on Dec 23 Pakistan also struck Paktika province. It said 19 militants were killed; the Taliban government said 12 people died, including women and children. In the round that began in late September, the UN confirmed at least ten civilian deaths in strikes on Kunar and Helmand on Oct 1. The International Crisis Group rated both countries 'deteriorated' in September and 'unchanged' in October.",
+   "now": "두 나라의 교전은 12월에 다시 커졌다. 4~5일 무장세력이 파키스탄 발루치스탄의 레코디크 구리·금 광산을 습격하자 파키스탄은 8일 아프가니스탄 님로즈주를 공습해 36명을 사살했다고 했고, 아프간은 드론으로 보복했다고 주장했다. 23일 새벽에는 파크티카주도 공습했다. 파키스탄은 무장단체 조직원 19명을 사살했다고 했지만, 탈레반 정부는 어린이와 여성을 포함해 12명이 숨졌다고 했고, 유엔은 민간인이 최소 8명 숨졌다고 했다. 아프간은 같은 날 파키스탄 북와지리스탄을 보복 공습했다고 주장했지만 파키스탄은 부인했다. 앞서 9월 말에 시작된 충돌에서는 10월 1일 쿠나르·헬만드 공습으로 민간인이 적어도 10명 숨졌다고 유엔이 확인했다. 국제위기그룹은 두 나라 상황을 9월에는 '악화', 10월에는 '변동 없음'으로 분류했다.",
+   "now_en": "Fighting between the two countries flared again in December. After militants raided the Reko Diq copper and gold mine in Pakistan's Balochistan on Dec 4–5, Pakistan struck Afghanistan's Nimroz province on Dec 8, claiming 36 killed, and Afghanistan said it retaliated with drones. Before dawn on Dec 23 Pakistan also struck Paktika province. It said 19 militants were killed; the Taliban government said 12 people died, including women and children, and the UN put civilian deaths at no fewer than eight. Afghanistan claimed a retaliatory air strike on Pakistan's North Waziristan the same day, which Pakistan denied. In the round that began in late September, the UN confirmed at least ten civilian deaths in strikes on Kunar and Helmand on Oct 1. The International Crisis Group rated both countries 'deteriorated' in September and 'unchanged' in October.",
    "drivers": [
     {
-     "t": "파키스탄이 12월에만 8일과 23일 두 차례 아프간 영토를 공습했고, 탈레반 정부는 두 번째 공습 뒤 \"책임을 져야 한다\"고 했다. 공습과 보복이 되풀이되고 있다.",
-     "t_en": "Pakistan struck Afghan territory twice in December alone, on the 8th and the 23rd; after the second strike the Taliban government said the perpetrators would be held accountable. Strikes and reprisals are repeating.",
+     "t": "파키스탄이 12월에만 8일과 23일 두 차례 아프간 영토를 공습했고, 탈레반 정부는 두 번째 공습 뒤 \"책임을 져야 한다\"고 했다. 아프간은 북와지리스탄을 보복 공습했다고 주장했다. 공습과 보복이 되풀이되고 있다.",
+     "t_en": "Pakistan struck Afghan territory twice in December alone, on the 8th and the 23rd; after the second strike the Taliban government said the perpetrators would be held accountable. Afghanistan then claimed an air strike on North Waziristan. Strikes and reprisals are repeating.",
      "s": [
       3,
-      4
+      4,
+      6
      ]
     },
     {
@@ -750,6 +784,13 @@
      "t_en": "Pakistan is also deeply engaged in Middle East diplomacy and defence: on Oct 5 it agreed to a rapid deployment of forces to Saudi Arabia under a trilateral defence pact, and army chief Asim Munir visited Tehran on Oct 20 and 26, his fifth visit since April.",
      "s": [
       1
+     ]
+    },
+    {
+     "t": "파키스탄은 12월 24일 아프간의 보복 공습 주장을 \"지어낸 말\"이라며 인정하지 않았고, 같은 날 카이베르 장례식 폭탄 공격도 아프간과 연결 짓지 않았다. 바로 재보복할 명분을 만들지 않은 셈이다(판도 해석).",
+     "t_en": "On Dec 24 Pakistan dismissed Afghanistan's claimed retaliation as fabricated, and officials did not link that day's bombing of a funeral in Khyber to Afghanistan. PANDO reads this as avoiding a pretext for immediate reprisals.",
+     "s": [
+      5
      ]
     }
    ],
@@ -830,6 +871,22 @@
      "title": "아프간 \"파키스탄 공습으로 12명 사망…대부분 어린이·여성\"",
      "titleKo": "아프간 \"파키스탄 공습으로 12명 사망…대부분 어린이·여성\"",
      "url": "https://www.yna.co.kr/view/AKR20261223161400104"
+    },
+    {
+     "tier": "press",
+     "outlet": "Dawn",
+     "date": "2026-12-24",
+     "title": "Pakistan shrugs off Afghan Taliban's 'hilarious' claims of airstrikes in North Waziristan",
+     "titleKo": "파키스탄, 북와지리스탄 공습했다는 아프간 탈레반 주장 일축",
+     "url": "https://www.dawn.com/news/2053453/pakistan-shrugs-off-afghan-talibans-hilarious-claims-of-strikes-in-north-waziristan"
+    },
+    {
+     "tier": "press",
+     "outlet": "AFP(쿠웨이트타임스 전재)",
+     "date": "2026-12-24",
+     "title": "Pakistani strikes kill civilians in Afghanistan's Paktika, Kabul retaliates",
+     "titleKo": "파키스탄 공습에 아프간 파크티카 민간인 사망, 카불은 보복",
+     "url": "https://kuwaittimes.com/article/56102/world/pakistani-strikes-kill-civilians-in-afghanistans-paktika-kabul-retaliates/"
     }
    ],
    "trail": [
@@ -851,7 +908,7 @@
     "CN"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-24",
    "until": "2027-03-31",
    "title": "중국군이 대만을 에워싸는 대규모 훈련을 선포한다",
    "title_en": "China's military announces a large-scale drill encircling Taiwan",
@@ -863,14 +920,21 @@
    "impact": 3,
    "impactWhy": "훈련이 봉쇄 연습으로 번지면 대만해협 항로와 반도체 공급이 흔들린다. 한국 수출입 화물의 큰 몫도 이 바다를 지난다.",
    "impactWhy_en": "If a drill turns into a blockade rehearsal, shipping through the Taiwan Strait and chip supply are shaken; a large share of Korea's trade passes through these waters.",
-   "now": "11월 28일 대만 지방선거에서 집권 민진당은 22곳 가운데 10곳을 얻어 2022년의 두 배가 됐다. 29일 중국 대만사무판공실은 대만 정치 지형이 어떻게 바뀌어도 '통일' 추진은 달라지지 않는다고 했고, 30일 중국 해경은 대만 동쪽 바다에서 새 '법 집행 순찰'을 시작했다. 12월 1일 대만 국방부 정보 담당 판쥔광 대령은 중국군의 움직임에 \"이상 징후는 없다\"고 했고, 푸젠성에서 민간 선박을 동원해 벌어진 상륙 훈련은 평가 중이라고 했다.",
-   "now_en": "In Taiwan's Nov 28 local elections the ruling DPP won 10 of 22 posts, double its 2022 tally. On Nov 29 China's Taiwan Affairs Office said no change in Taiwan's politics would alter the push for 'reunification', and on Nov 30 China's coast guard began a new round of 'law enforcement patrols' east of Taiwan. On Dec 1 Col. Pan Chun-kuang, an intelligence official at Taiwan's defence ministry, said “no unusual signs” of PLA activity had been detected and that a landing exercise in Fujian involving civilian vessels was being assessed.",
+   "now": "11월 28일 대만 지방선거에서 집권 민진당은 22곳 가운데 10곳을 얻어 2022년의 두 배가 됐다. 29일 중국 대만사무판공실은 대만 정치 지형이 어떻게 바뀌어도 '통일' 추진은 달라지지 않는다고 했고, 30일 중국 해경은 대만 동쪽 바다에서 새 '법 집행 순찰'을 시작했다. 12월 1일 대만 국방부 정보 담당 판쥔광 대령은 중국군의 움직임에 \"이상 징후는 없다\"고 했고, 푸젠성에서 민간 선박을 동원해 벌어진 상륙 훈련은 평가 중이라고 했다. 12월 23일에는 중국 교통운수부가 대만 동쪽 바다에서 두 번째 선박 특별 단속을 벌였고, 대만 해순서는 함정 5척을 보내 감시했다.",
+   "now_en": "In Taiwan's Nov 28 local elections the ruling DPP won 10 of 22 posts, double its 2022 tally. On Nov 29 China's Taiwan Affairs Office said no change in Taiwan's politics would alter the push for 'reunification', and on Nov 30 China's coast guard began a new round of 'law enforcement patrols' east of Taiwan. On Dec 1 Col. Pan Chun-kuang, an intelligence official at Taiwan's defence ministry, said “no unusual signs” of PLA activity had been detected and that a landing exercise in Fujian involving civilian vessels was being assessed. On Dec 23 China's transport ministry ran its second special vessel-enforcement operation east of Taiwan, and Taiwan's coast guard sent five ships to shadow it.",
    "drivers": [
     {
      "t": "미국기업연구소·전쟁연구소는 11월 6일, 중국이 대만을 에워싸고 고립시키는 상황을 가정한 큰 훈련을 발표 없이 벌이고 있을 수 있다고 분석했다. 동부·북부·남부 전구(중국군의 지역별 통합 사령부) 병력이 함께 움직여 2025년 12월 훈련보다 규모가 크다는 것이다. 우자오셰 대만 국가안전회의 비서장은 서태평양에 중국 해군·해경 함정이 100척 넘게 있다고 밝혔다.",
      "t_en": "AEI and ISW assessed on Nov 6 that China might be conducting a major, unannounced exercise simulating the surrounding and isolation of Taiwan, drawing on the Eastern, Northern and Southern Theater Commands and larger than the December 2025 exercise. Taiwan's National Security Council secretary-general Joseph Wu reported more than 100 PLA Navy and coast-guard vessels in the western Pacific.",
      "s": [
       5
+     ]
+    },
+    {
+     "t": "중국은 6월에 이어 12월 23일에도 대만 동쪽 바다에서 교통 당국의 선박 단속을 벌였다. 대만 해순서는 관할권이 있다는 인상을 만들려는 회색지대 압박이라고 봤다. 이름 붙인 군사 훈련은 아니어서 판정에는 세지 않는다.",
+     "t_en": "After a first operation in June, China's transport authorities again policed shipping east of Taiwan on Dec 23. Taiwan's coast guard called it grey-zone pressure meant to create an impression of jurisdiction. It is not a named military exercise, so it does not count towards the ruling.",
+     "s": [
+      7
      ]
     },
     {
@@ -1016,6 +1080,14 @@
      "title": "CrisisWatch: October Trends and November Alerts 2026",
      "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
      "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
+    },
+    {
+     "tier": "press",
+     "outlet": "중앙통신(CNA)",
+     "date": "2026-12-24",
+     "title": "海巡署指中國稱對台灣東部海域執法 違反國際法且背離事實",
+     "titleKo": "대만 해순서 \"중국의 대만 동부 해역 법 집행은 국제법 위반\"",
+     "url": "https://www.cna.com.tw/news/asoc/202612240124.aspx"
     }
    ]
   },
@@ -1196,7 +1268,7 @@
     "RU"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-02",
+   "asOf": "2026-12-24",
    "until": "2027-05-31",
    "title": "러시아군과 나토 회원국 군이 직접 충돌해 사상자가 난다",
    "title_en": "Russian and NATO-member forces clash directly, with casualties",
@@ -1208,14 +1280,21 @@
    "impact": 3,
    "impactWhy": "나토 회원국이 공격받으면 집단방위 조항(한 나라에 대한 공격을 모두에 대한 공격으로 보는 북대서양조약 5조)이 걸린다. 유럽 전쟁이 세계 전쟁으로 넓어지는 문턱이다.",
    "impactWhy_en": "An attack on a NATO member engages the collective-defence clause (Article 5 of the North Atlantic Treaty, under which an attack on one is an attack on all): the threshold at which a European war becomes a wider one.",
-   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다.",
-   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed.",
+   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 무인 비행 물체를 격추했다. 누가 띄웠는지는 확인되지 않았고 다친 사람은 없다.",
+   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an uncrewed object that had crossed the border from the Russian side. Who launched it is unconfirmed, and no one was hurt.",
    "drivers": [
     {
      "t": "러시아 외무부는 국경 폐쇄 말고도 에스토니아가 우크라이나 드론에 영공을 내주고 발트해에서 러시아 화물선을 붙잡으려 한다고 주장한다. 에스토니아는 영공 제공을 부인한다.",
      "t_en": "Beyond the border closure, Russia's foreign ministry accuses Estonia of letting Ukrainian drones use its airspace and of trying to seize Russian cargo ships in the Baltic; Estonia denies the airspace claim.",
      "s": [
       0
+     ]
+    },
+    {
+     "t": "핀란드 공군이 12월 23일 동쪽 국경을 넘어온 무인 비행 물체를 격추했다. 자국 영토의 표적에 발포한 것은 2차 세계대전 뒤 처음으로 보인다. 나토 동부에서 무기를 쓰는 일이 늘면 오판의 위험도 커진다.",
+     "t_en": "On Dec 23 Finland's air force shot down an uncrewed object that crossed its eastern border, believed to be the first time it has fired on a target over its own territory since World War II. More live fire on NATO's eastern flank raises the risk of miscalculation.",
+     "s": [
+      4
      ]
     },
     {
@@ -1241,6 +1320,14 @@
     }
    ],
    "brakes": [
+    {
+     "t": "핀란드 당국은 군사적 위협은 없다고 했고 러시아 국경 당국과 바로 연락했다. 3월에 떨어진 드론들은 길을 잃은 우크라이나 것으로 밝혀졌으며, 이번에도 어느 쪽 소행인지 단정하지 않는다.",
+     "t_en": "Finnish authorities said there was no military threat and contacted Russian border officials at once. Drones that came down in March turned out to be stray Ukrainian ones, and Helsinki has again declined to assign blame.",
+     "s": [
+      3,
+      4
+     ]
+    },
     {
      "t": "뤼터 사무총장은 10월에 \"나토 영토에 대한 임박한 위협은 없다\"고 했다.",
      "t_en": "Rutte said in October there was “no imminent threat against NATO territory”.",
@@ -1325,6 +1412,22 @@
      "title": "CrisisWatch: October Trends and November Alerts 2026",
      "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
      "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
+    },
+    {
+     "tier": "press",
+     "outlet": "Yle",
+     "date": "2026-12-23",
+     "title": "Tämän tiedämme nyt Pyhäjärvellä alas ammutusta droonista tai ohjuksesta",
+     "titleKo": "핀란드에서 격추된 드론 또는 미사일, 지금까지 알려진 것",
+     "url": "https://yle.fi/a/74-20263933"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-24",
+     "title": "Finland shoots down flying object, probes suspected airspace violation",
+     "titleKo": "핀란드, 비행 물체 격추하고 영공 침범 의심 조사",
+     "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
     }
    ]
   },
