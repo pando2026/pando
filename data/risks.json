@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-25",
- "updatedAt": "2026-12-24T22:30:00Z",
+ "asOf": "2026-12-26",
+ "updatedAt": "2026-12-25T22:20:00Z",
  "bands": [
   {
    "k": 1,
@@ -54,7 +54,7 @@
     "IL"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-26",
    "until": "2027-02-28",
    "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
    "title_en": "The US or Israel resumes air strikes on Iranian territory",
@@ -66,9 +66,17 @@
    "impact": 3,
    "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
    "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire.",
    "drivers": [
+    {
+     "t": "미국 당국자는 12월 21일 이라크에서 쿠드스군 지휘관들을 숨지게 한 공격을 미국이 했다고 확인했고, 카타이브 헤즈볼라는 24일 쿠웨이트의 미군 기지를 공격했다고 스스로 밝혔다. 보복이 보복을 부르는 흐름이 뚜렷해졌다.",
+     "t_en": "A US official confirmed that Washington carried out the Dec 21 strike in Iraq that killed Quds Force commanders, and Kataib Hezbollah has claimed a Dec 24 attack on a US base in Kuwait. A cycle of retaliation is taking shape.",
+     "s": [
+      17,
+      18
+     ]
+    },
     {
      "t": "12월 21일 이라크 드론 공격에 이란이 \"고통스러운 보복\"을 다짐했고, 22일 혁명수비대가 쿠웨이트의 미군 시설을 공격했다고 주장했다. 충돌이 바다를 벗어나 미군 기지로 번지고 있다.",
      "t_en": "Iran vowed \"painful revenge\" for the Dec 21 drone attack in Iraq, and on Dec 22 the Revolutionary Guards claimed to have hit US facilities in Kuwait. The clashes are moving beyond the sea to US bases.",
@@ -180,6 +188,18 @@
      "t_en": "Said prospects for a return to a ceasefire will improve if Trump refrains from further strikes after his party's midterm defeat and prioritises diplomacy; but without a diplomatic breakthrough, continued confrontation over control of the Strait of Hormuz could trigger a new escalation.",
      "s": [
       7
+     ]
+    },
+    {
+     "who": "알람 살레(호주국립대 교수)",
+     "who_en": "Alam Saleh (Australian National University)",
+     "kind": "언론 인용(알자지라)",
+     "kind_en": "Quoted by Al Jazeera",
+     "date": "2026-12-25",
+     "t": "교착이 양쪽 모두에게 비싸기 때문에 2027년 2월 28일까지 같은 상황이 이어지면 놀라울 것이라며, 외교 돌파구가 열릴 가능성이 높다고 봤다.",
+     "t_en": "Said a continued stalemate is costly for both sides, that he would be surprised if the situation were unchanged by Feb 28, and that a diplomatic breakthrough is likely.",
+     "s": [
+      19
      ]
     }
    ],
@@ -344,6 +364,30 @@
      "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
      "titleKo": "이라크 옛 카타이브 헤즈볼라 거점서 차량 폭발",
      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+    },
+    {
+     "tier": "press",
+     "outlet": "Anadolu",
+     "date": "2026-12-25",
+     "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
+     "titleKo": "이라크 카타이브 헤즈볼라 \"24일 쿠웨이트 미군 기지 공격\"",
+     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+    },
+    {
+     "tier": "press",
+     "outlet": "The Jerusalem Post",
+     "date": "2026-12-24",
+     "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
+     "titleKo": "이라크 공격에 5명 사망·쿠웨이트로 드론·오만 앞 유조선 피격",
+     "url": "https://jpost.com/middle-east/article-919326"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-25",
+     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+     "titleKo": "트럼프가 다시 이란을 위협…2027년 전쟁의 앞날은",
+     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
     }
    ]
   },
@@ -1292,7 +1336,7 @@
     "RU"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-26",
    "until": "2027-05-31",
    "title": "러시아군과 나토 회원국 군이 직접 충돌해 사상자가 난다",
    "title_en": "Russian and NATO-member forces clash directly, with casualties",
@@ -1304,9 +1348,17 @@
    "impact": 3,
    "impactWhy": "나토 회원국이 공격받으면 집단방위 조항(한 나라에 대한 공격을 모두에 대한 공격으로 보는 북대서양조약 5조)이 걸린다. 유럽 전쟁이 세계 전쟁으로 넓어지는 문턱이다.",
    "impactWhy_en": "An attack on a NATO member engages the collective-defence clause (Article 5 of the North Atlantic Treaty, under which an attack on one is an attack on all): the threshold at which a European war becomes a wider one.",
-   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 무인 비행 물체를 격추했다. 누가 띄웠는지는 확인되지 않았고 다친 사람은 없다.",
-   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an uncrewed object that had crossed the border from the Russian side. Who launched it is unconfirmed, and no one was hurt.",
+   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 물체를 격추했다. 이틀 뒤 스투브 대통령은 폭발물을 실은 러시아 Kh-101 순항미사일일 가능성이 매우 높다고 밝혔다. 다친 사람은 없고, 핀란드는 고의로 볼 이유가 아직 없다고 했다.",
+   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an object that had crossed the border from the Russian side. Two days later President Stubb said it was “highly likely” a Russian Kh-101 cruise missile carrying explosives. No one was hurt, and Finland said it had no reason so far to believe the act was deliberate.",
    "drivers": [
+    {
+     "t": "핀란드가 격추한 러시아 순항미사일 추정체는 탄약고 쪽으로 곧장 날아왔다. 스투브 대통령은 뜻하지 않은 확전의 위험이 실제로 있다고 했다. 사고라도 사상자가 났다면 나토와 러시아가 맞서는 상황이 될 수 있었다.",
+     "t_en": "The suspected Russian cruise missile Finland shot down had flown straight towards an ammunition depot. President Stubb said the risk of unintended escalation is real. Even as an accident, casualties could have brought NATO and Russia into confrontation.",
+     "s": [
+      5,
+      6
+     ]
+    },
     {
      "t": "러시아 외무부는 국경 폐쇄 말고도 에스토니아가 우크라이나 드론에 영공을 내주고 발트해에서 러시아 화물선을 붙잡으려 한다고 주장한다. 에스토니아는 영공 제공을 부인한다.",
      "t_en": "Beyond the border closure, Russia's foreign ministry accuses Estonia of letting Ukrainian drones use its airspace and of trying to seize Russian cargo ships in the Baltic; Estonia denies the airspace claim.",
@@ -1344,6 +1396,14 @@
     }
    ],
    "brakes": [
+    {
+     "t": "핀란드는 이번 일을 공격으로 부르지 않았고 직접적인 군사 위협도 없다고 했다. 러시아 관제 당국은 물체가 다가온다고 미리 알렸고, 러시아 국경 당국도 25일 핀란드의 문의에 첫 답을 보냈다.",
+     "t_en": "Finland has not called the incident an attack and says it faces no direct military threat. Russian air traffic control warned that the object was approaching, and Russia's border service sent a first reply to Finland's queries on Dec 25.",
+     "s": [
+      5,
+      6
+     ]
+    },
     {
      "t": "핀란드 당국은 군사적 위협은 없다고 했고 러시아 국경 당국과 바로 연락했다. 3월에 떨어진 드론들은 길을 잃은 우크라이나 것으로 밝혀졌으며, 이번에도 어느 쪽 소행인지 단정하지 않는다.",
      "t_en": "Finnish authorities said there was no military threat and contacted Russian border officials at once. Drones that came down in March turned out to be stray Ukrainian ones, and Helsinki has again declined to assign blame.",
@@ -1452,6 +1512,22 @@
      "title": "Finland shoots down flying object, probes suspected airspace violation",
      "titleKo": "핀란드, 비행 물체 격추하고 영공 침범 의심 조사",
      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+     "tier": "press",
+     "outlet": "ABC News(AP)",
+     "date": "2026-12-25",
+     "title": "Finnish president says downed object was likely a Russian cruise missile",
+     "titleKo": "핀란드 대통령 \"격추 물체, 러시아 순항미사일일 가능성\"",
+     "url": "https://abcnews.com/International/wireStory/finnish-president-downed-object-russian-cruise-missile-139178340"
+    },
+    {
+     "tier": "press",
+     "outlet": "Yle",
+     "date": "2026-12-25",
+     "title": "Pyhäjärvellä alas ammuttu venäläinen risteilyohjus on raivattu onnistuneesti",
+     "titleKo": "퓌해예르비에서 격추된 러시아 순항미사일, 폭파 처리 완료",
+     "url": "https://yle.fi/a/74-20263911"
     }
    ]
   },
