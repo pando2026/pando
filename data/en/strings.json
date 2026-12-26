@@ -65445,7 +65445,7 @@
 "리투아니아 {0}%": "Lithuania {0}%",
 "조사 전": "Not yet researched",
 "원 = 방산 매출(SIPRI {0}대 기업 본사 나라, {1})": "Circle = arms sales (home country of SIPRI Top {0} companies, {1})",
-"색은 판도 분류(국산 비중 숫자·정부 백서·SIPRI 설명 근거), 나라를 누르면 오른쪽에 국산 비중·주력 국산 무기·수입 의존 품목이 나옵니다. 여러 나라 합작사(에어버스·MBDA·KNDS, {0}억 달러)는 지도에 넣지 않았습니다.": "Colours are PANDO's classification (based on domestic-share figures, government white papers and SIPRI descriptions); tap a country to see its domestic share, main home-built weapons and import-dependent items on the right. Multinational companies (Airbus, MBDA, KNDS; US${0:eok}) are not shown on the map.",
+"색은 판도 분류(국산 비중 숫자·정부 백서·SIPRI 설명 근거), 나라를 누르면 아래에 국산 비중·주력 국산 무기·수입 의존 품목이 나옵니다. 여러 나라 합작사(에어버스·MBDA·KNDS, {0}억 달러)는 지도에 넣지 않았습니다.": "Colours are PANDO's classification (based on domestic-share figures, government white papers and SIPRI descriptions); tap a country to see its domestic share, main home-built weapons and import-dependent items below. Multinational companies (Airbus, MBDA, KNDS; US${0:eok}) are not shown on the map.",
 "나라별 무기 자체 생산 지도": "Arms self-production by country",
 "세계 {0}위 / {1}곳 · 세계 수출의 {2}% · 주로 장갑차(병력 수송)(차드, {3}년 계약)": "#{0} of {1} worldwide · {2}% of global exports · mainly armoured personnel carriers (Chad, {3} contract)",
 "막대 = 나토(NATO)이(가) 받은 주요 무기 가운데 그 나라 몫 · 오른쪽 = 양(TIV)과 가장 큰 품목(SIPRI 계약 목록), 밑줄 = 전시 지원·비공식 공급 조사에 있는 종류. 포탄·소총·탄약은 SIPRI 집계에 없습니다.": "Bar = that country's share of the major arms NATO received · right = volume (TIV) and the largest items (SIPRI trade register), underline = a kind found in the wartime/informal supply research. Shells, rifles and ammunition are not counted by SIPRI.",
