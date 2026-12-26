@@ -1,6 +1,6 @@
 {
  "active": true,
- "asOf": "2026-12-26",
+ "asOf": "2026-12-27",
  "items": [
   {
    "id": "cuba",
@@ -13,8 +13,8 @@
    "status_en": "Attack warning",
    "title": "미국, 쿠바 공격하나",
    "title_en": "Will the US attack Cuba?",
-   "line": "미 군함이 쿠바 앞 12km까지 다가갔고, 트럼프 대통령은 군사행동이 필요한지 몇 주 안에 정하겠다고 했다.",
-   "line_en": "A US warship has come within 12 km of Cuba, and Trump says he will decide within weeks whether military action is needed.",
+   "line": "미 공중급유기 최소 16대가 플로리다에 모였고, 트럼프 대통령은 군사행동이 필요한지 몇 주 안에 정하겠다고 했다.",
+   "line_en": "At least 16 US aerial refuelling tankers have gathered in Florida, and Trump says he will decide within weeks whether military action is needed.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -65,11 +65,12 @@
       2,
       7
      ],
-     "mil": "쿠바에 러시아의 가장 큰 해외 도청 시설이 있고 중국과도 정보 협력을 한다고 주장한다. 러시아·이란제 드론 300대 이상이 관타나모 미군 기지를 위협할 수 있다는 정보도 내세운다.",
-     "mil_en": "Says Cuba hosts Russia's largest overseas eavesdropping site and shares intelligence with China. It also points to intelligence that Cuba has more than 300 Russian and Iranian drones that could threaten the Guantanamo base.",
+     "mil": "쿠바에 러시아의 가장 큰 해외 도청 시설이 있고 중국과도 정보 협력을 한다고 주장한다. 러시아·이란제 드론 300대 이상이 관타나모 미군 기지를 위협할 수 있다는 정보도 내세운다. 25~26일에는 공중급유기 최소 16대를 플로리다에 모았다.",
+     "mil_en": "Says Cuba hosts Russia's largest overseas eavesdropping site and shares intelligence with China. It also points to intelligence that Cuba has more than 300 Russian and Iranian drones that could threaten the Guantanamo base. On Dec 25–26 it gathered at least 16 refuelling tankers in Florida.",
      "milSrc": [
       8,
-      9
+      9,
+      13
      ]
     },
     {
@@ -217,6 +218,14 @@
      "date": "2026-12-22",
      "url": "https://www.irishtimes.com/world/2026/12/22/what-exactly-is-trump-demanding-from-cuba/",
      "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "US Air Force tankers land in Florida as tensions rise over Cuba",
+     "titleKo": "쿠바 긴장 속 미 공군 급유기 플로리다 도착",
+     "date": "2026-12-26",
+     "url": "https://www.aa.com.tr/en/americas/us-air-force-tankers-land-in-florida-as-tensions-rise-over-cuba/4172064",
+     "tier": "press"
     }
    ]
   },
@@ -231,8 +240,8 @@
    "status_en": "Fighting",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "호르무즈 해협에서 유조선 화재가 잇따르고, 충돌이 이라크와 쿠웨이트로 번졌다. 멈추게 할 협상은 없다.",
-   "line_en": "Tankers keep catching fire around the Strait of Hormuz and clashes have spread to Iraq and Kuwait. No talks are under way to stop them.",
+   "line": "충돌이 이라크로 번졌다. 친이란 무장단체가 바그다드 미국 대사관을 위협했고, 이라크는 전국 경계를 가장 높은 단계로 올렸다. 멈추게 할 협상은 없다.",
+   "line_en": "The clash has spread to Iraq: a pro-Iran militia has threatened the US embassy in Baghdad and the country is on its highest alert. No talks are under way to stop it.",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
@@ -257,11 +266,12 @@
     {
      "h": "보복이 보복을 부른다",
      "h_en": "Retaliation breeds retaliation",
-     "t": "21일 이라크에서 이란군 지휘관들이 드론 공격으로 숨졌고, 미국 당국자는 미국이 한 일이라고 확인했다. 24일에는 친이란 무장단체가 쿠웨이트의 미군 기지를 공격했다고 스스로 밝혔다.",
-     "t_en": "A Dec 21 drone strike in Iraq killed Iranian commanders, and a US official confirmed it was American. On Dec 24 a pro-Iran militia attacked a US base in Kuwait and claimed it openly.",
+     "t": "21일 이라크에서 이란군 지휘관들이 드론 공격으로 숨졌고, 미국 당국자는 미국이 한 일이라고 확인했다. 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔고, 26일에는 바그다드 미국 대사관 주변 주민에게 떨어지라고 경고했다.",
+     "t_en": "A Dec 21 drone strike in Iraq killed Iranian commanders, and a US official confirmed it was American. A pro-Iran militia says it attacked a US base in Kuwait on Dec 24, and on Dec 26 it told people near the US embassy in Baghdad to move away.",
      "src": [
       4,
-      5
+      5,
+      10
      ]
     }
    ],
@@ -404,6 +414,14 @@
      "date": "2026-12-25",
      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
      "tier": "press"
+    },
+    {
+     "outlet": "로이터(CNA 전재)",
+     "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+     "titleKo": "이라크, 민병대 위협에 전국 보안군 최고 경계",
+     "date": "2026-12-26",
+     "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
+     "tier": "press"
     }
    ]
   },
@@ -418,8 +436,8 @@
    "status_en": "War risk",
    "title": "수단과 에티오피아, 전쟁으로 가나",
    "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "수단이 에티오피아를 향해 \"전쟁 선포\"라는 말을 꺼냈다. 에티오피아는 부인하고, 유엔 안보리가 28일 긴급회의를 연다.",
-   "line_en": "Sudan has accused Ethiopia of a \"declaration of war\". Ethiopia denies it, and the UN Security Council holds an emergency meeting on Dec 28.",
+   "line": "수단은 에티오피아가 \"전쟁 선포\"를 했다고 하고, 수단 편인 이집트도 에티오피아를 비난했다. 에티오피아는 부인하고, 유엔 안보리가 28일 긴급회의를 연다.",
+   "line_en": "Sudan accuses Ethiopia of a \"declaration of war\", and Egypt, Sudan's ally, has now condemned Ethiopia too. Ethiopia denies it, and the UN Security Council holds an emergency meeting on Dec 28.",
    "why": [
     {
      "h": "내전이 국경까지 왔다",
@@ -457,11 +475,12 @@
      "name": "수단 정부군",
      "name_en": "Sudan's army government",
      "code": "SD",
-     "pol": "내전을 '외국의 침략'으로 규정하면 유엔과 이웃 나라의 지지를 얻기 쉽다. 이것은 판도의 해석이다. 나일강 물 문제로 에티오피아와 맞선 이집트가 수단군을 편든다.",
-     "pol_en": "Casting the civil war as foreign aggression helps win support at the UN and among neighbours; that is Pando's reading. Egypt, at odds with Ethiopia over the Nile, backs the army.",
+     "pol": "내전을 '외국의 침략'으로 규정하면 유엔과 이웃 나라의 지지를 얻기 쉽다. 이것은 판도의 해석이다. 나일강 물 문제로 에티오피아와 맞선 이집트가 수단군을 편들며, 26일에는 에티오피아가 침략을 꾸몄다고 비난했다.",
+     "pol_en": "Casting the civil war as foreign aggression helps win support at the UN and among neighbours; that is Pando's reading. Egypt, at odds with Ethiopia over the Nile, backs the army and on Dec 26 accused Ethiopia of plotting the aggression.",
      "polSrc": [
       3,
-      0
+      0,
+      6
      ],
      "eco": "국경의 기름진 땅 알파샤가를 쥐고 있어야 한다. 이곳에서 나는 참깨가 수단군의 전쟁 자금으로 이어진다고 채텀하우스는 분석했다. 옆의 가다리프는 주식인 수수의 주요 산지다.",
      "eco_en": "It needs to hold al-Fashaga, a fertile border area whose sesame helps finance the army's war, according to Chatham House. Neighbouring Gedaref is a main source of sorghum, a staple food.",
@@ -554,6 +573,14 @@
      "date": "2026-12-24",
      "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
      "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "Egypt accuses Ethiopia of plotting 'aggression' against Sudan",
+     "titleKo": "이집트 \"에티오피아가 수단 침략 음모\"",
+     "date": "2026-12-26",
+     "url": "https://www.aa.com.tr/en/africa/egypt-accuses-ethiopia-of-plotting-aggression-against-sudan/4172000",
+     "tier": "press"
     }
    ]
   },
@@ -568,8 +595,8 @@
    "status_en": "At war",
    "title": "휴전 끝난 우크라이나, 왜 못 멈추나",
    "title_en": "Ukraine's truce is over. Why can't it last?",
-   "line": "이틀짜리 성탄 휴전이 끝나고 한 시간쯤 뒤 러시아가 키이우를 다시 공습했다. 다음 휴전은 30일 밤에 시작된다.",
-   "line_en": "Russia struck Kyiv again about an hour after the two-day Christmas truce ended. The next truce begins on the night of Dec 30.",
+   "line": "성탄 휴전이 끝난 뒤 하루 종일 이어진 공습으로 4명이 숨졌다. 젤렌스키 대통령은 새해 전 더 큰 공격을 경고했고, 다음 휴전은 30일 밤에 시작된다.",
+   "line_en": "A day of strikes after the Christmas truce ended killed four people. Zelensky warns of a bigger attack before New Year; the next truce begins on the night of Dec 30.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
@@ -615,11 +642,12 @@
      "ecoSrc": [
       4
      ],
-     "mil": "아직 차지하지 못한 도네츠크를 포함해 우크라이나 네 지역 전체를 요구한다. 전선에서 계속 압박해야 협상에서 유리하다고 본다.",
-     "mil_en": "Demands all of four Ukrainian regions, including the part of Donetsk it has not taken, and sees pressure at the front as leverage in talks.",
+     "mil": "아직 차지하지 못한 도네츠크를 포함해 우크라이나 네 지역 전체를 요구한다. 전선에서 계속 압박해야 협상에서 유리하다고 본다. 우크라이나는 러시아가 새해 전 대규모 공습에 쓸 미사일을 모은다고 본다.",
+     "mil_en": "Demands all of four Ukrainian regions, including the part of Donetsk it has not taken, and sees pressure at the front as leverage in talks. Ukraine says it is stockpiling missiles for a mass strike before New Year.",
      "milSrc": [
       2,
-      3
+      3,
+      7
      ]
     },
     {
@@ -712,6 +740,14 @@
      "titleKo": "IMF, 우크라이나에 16억 달러 집행…부채는 '지속 불가능' 경고",
      "date": "2026-12-23",
      "url": "https://www.dw.com/en/ukraine-imf-releases-16-billion-warns-debt-remains-unsustainable/a-80283025",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+     "titleKo": "우크라이나 \"러시아, 북한 미사일로 키이우 발전소 공격\"",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
      "tier": "press"
     }
    ]
