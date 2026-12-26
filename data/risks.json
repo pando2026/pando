@@ -1669,6 +1669,265 @@
      "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
     }
    ]
+  },
+  {
+   "id": "cu-us-strike",
+   "cat": "war",
+   "region": "미주",
+   "codes": [
+    "CU",
+    "US"
+   ],
+   "added": "2026-12-26",
+   "asOf": "2026-12-26",
+   "until": "2027-03-31",
+   "title": "미국이 쿠바 땅을 군사 공격한다",
+   "title_en": "The US carries out a military attack on Cuban soil",
+   "hook": "트럼프 대통령은 몇 주 안에 군사행동 여부를 정하겠다고 했다. 말과 계획은 베네수엘라·이란 직전과 닮았지만 모인 전력은 훨씬 작다.",
+   "hook_en": "Trump says he will decide on military action within weeks. The language and planning resemble the run-up to Venezuela and Iran, but the assembled force is far smaller.",
+   "like": 2,
+   "likeWhy": "판도는 약 30%로 본다. 트럼프 정부는 올해 베네수엘라와 이란에서 군사 위협을 실제 공격으로 옮겼고, 쿠바 작전 계획도 고위급에서 논의되고 있다. 그래서 '낮음'으로 두지 않았다. 반면 카리브해에는 항공모함도 상륙함 전단도 없고, 루비오 국무장관 등 참모들이 출구 전략이 없다며 말리고 있어 '높음'으로도 보지 않았다.",
+   "likeWhy_en": "Pando puts it at about 30%. This year the Trump administration turned military threats into attacks on both Venezuela and Iran, and a Cuba operation is being planned at a high level, so 'low' would be wrong. But there is no carrier or amphibious group in the Caribbean, and advisers including Secretary of State Rubio are urging caution over the lack of an exit strategy, so it is not 'high' either.",
+   "impact": 2,
+   "impactWhy": "쿠바 안의 인명 피해와 대규모 난민, 미국과 중남미 관계의 악화로 이어질 수 있다. 다만 쿠바는 석유를 수입하는 나라라 이란 때처럼 세계 원유 공급이 직접 막히지는 않는다.",
+   "impactWhy_en": "It could bring casualties and mass migration from Cuba and damage US relations across Latin America. But Cuba imports its oil, so world crude supply would not be cut directly as it was with Iran.",
+   "now": "미국은 1월부터 쿠바의 석유 공급을 막고 제재를 늘려 왔다. 12월 들어 국방부 고위급이 쿠바 작전 계획을 점검했고, 관타나모 기지에 해병대 중심으로 수백 명을 더 보내기로 했다. 24일에는 미 해군 원정해상기지함이 쿠바 북동쪽 앞바다에서 포착됐다. 같은 날 트럼프 대통령은 앞으로 몇 주에 걸쳐 군사행동이 필요한지 알아내겠다고 했다. 쿠바는 맞설 준비가 됐다면서도 동등한 대화에는 응하겠다고 한다.",
+   "now_en": "Since January the US has cut off Cuba's oil supply and tightened sanctions. In December senior Pentagon officials reviewed plans for a Cuba operation, and several hundred more troops, mainly Marines, are being sent to Guantanamo Bay. On Dec 24 a US Navy expeditionary sea base was spotted off north-eastern Cuba. The same day Trump said the coming weeks would show whether military action was necessary. Havana says it is ready to resist but open to dialogue on equal terms.",
+   "drivers": [
+    {
+     "t": "트럼프 대통령은 24일 NBC에 군사행동이 필요한지 \"앞으로 몇 주에 걸쳐 알아낼 것\"이라고 했다. 지난주에 말한 '2년'보다 시한이 크게 줄었다.",
+     "t_en": "Trump told NBC on Dec 24 that \"over the next couple of weeks we'll figure it out\", far sooner than the \"two years\" he mentioned a week earlier.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "t": "국방장관 비서실장이 남부사령관·합동특수전사령관과 쿠바 작전 계획을 논의했고, 지도부 사살·생포와 드론 시설 타격이 선택지에 들어 있다.",
+     "t_en": "The defense secretary's chief of staff reviewed Cuba plans with the heads of Southern Command and Joint Special Operations Command. Options include killing or capturing leaders and hitting drones.",
+     "s": [
+      4,
+      0
+     ]
+    },
+    {
+     "t": "앞선 두 공격은 협상 도중이나 협상 제안 직후에 시작됐다. 마두로 생포는 협상 의사를 밝힌 지 이틀 뒤, 이란 공격은 제네바 회담 이틀 뒤였다.",
+     "t_en": "Both earlier attacks came during talks or right after an offer: Maduro was seized two days after saying he was open to negotiating, and Iran was hit two days after a round in Geneva.",
+     "s": [
+      7,
+      6
+     ]
+    },
+    {
+     "t": "민주당이 다수인 새 의회가 1월 3일 열리면 군사비 제한 시도가 예상돼, 그 전에 움직일 동기가 생긴다.",
+     "t_en": "A Democratic-majority Congress convenes on Jan 3 and is expected to try to limit funding, which creates an incentive to act first.",
+     "s": [
+      8,
+      10
+     ]
+    }
+   ],
+   "brakes": [
+    {
+     "t": "21일 미 해군연구소 집계에서 출동한 항공모함 전단과 상륙함 전단은 중동과 아시아에 있었다.",
+     "t_en": "The US Naval Institute's Dec 21 tracker placed the deployed carrier and amphibious groups in the Middle East and Asia.",
+     "s": [
+      3
+     ]
+    },
+    {
+     "t": "루비오 국무장관을 비롯한 군·민간 참모 다수가 목표와 출구 전략이 없다며 회의적이다.",
+     "t_en": "Many senior military and civilian advisers, Rubio included, are sceptical because there is no defined objective or exit strategy.",
+     "s": [
+      0
+     ]
+    },
+    {
+     "t": "미국 여론은 군사력으로 쿠바를 장악하는 데 반대 58%, 찬성 17%였다(8월 유고브).",
+     "t_en": "Americans opposed using force to take control of Cuba by 58% to 17% in an August YouGov poll.",
+     "s": [
+      12
+     ]
+    },
+    {
+     "t": "미국 당국자는 관타나모 훈련이 꼭 쿠바 작전과 관련된 것은 아니라고 했고, 국방부 회의도 곧 행동한다는 신호가 아니라고 했다.",
+     "t_en": "US officials say the Guantanamo drills are not necessarily tied to a Cuba operation and that the Pentagon meeting was not a sign of imminent action.",
+     "s": [
+      5
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "미국 전략국제문제연구소(CSIS)",
+     "who_en": "CSIS",
+     "kind": "평가",
+     "kind_en": "Assessment",
+     "date": "2026-06-03",
+     "t": "전면 침공은 최소 10만 명이 필요해 가장 가능성이 낮고, 지도부를 노린다면 지상 급습보다 폭격이 더 그럴듯하다고 봤다.",
+     "t_en": "A full invasion would need at least 100,000 personnel and is the least likely scenario; against the leadership a strike is more likely than a ground raid.",
+     "s": [
+      9
+     ]
+    },
+    {
+     "who": "마이클 슈브리지(국제관계 분석가)",
+     "who_en": "Michael Shoebridge (international relations analyst)",
+     "kind": "전망",
+     "kind_en": "Forecast",
+     "date": "2026-12-25",
+     "t": "위협은 믿을 만하지만 실제 작전은 예상하지 않는다고 했다.",
+     "t_en": "He finds the threat credible but does not expect an operation.",
+     "s": [
+      10
+     ]
+    }
+   ],
+   "signals": [
+    "미 해군연구소 주간 함대 추적에 카리브해의 항공모함·상륙함 전단이 나타나는지",
+    "미 연방항공청이 쿠바 주변 비행 금지나 경고를 내는지",
+    "미국이 아바나 대사관 인력을 철수시키거나 여행경보를 올리는지",
+    "미국 정부가 쿠바의 공격용 무기에 관한 기밀을 공개하는지"
+   ],
+   "signals_en": [
+    "Whether a carrier or amphibious group shows up in the Caribbean on the US Naval Institute's weekly tracker",
+    "Whether the US aviation regulator bans or warns against flights around Cuba",
+    "Whether Washington pulls staff from its Havana embassy or raises its travel advisory",
+    "Whether the US government declassifies claims about offensive weapons in Cuba"
+   ],
+   "korea": "쿠바에는 5월부터 외교부의 특별여행주의보가 내려져 있다. 공격이 벌어지면 체류 국민의 안전이 가장 먼저 걸리고, 유가보다는 미군 전력이 이란과 카리브해로 나뉘는 영향이 한국에 더 중요할 수 있다.",
+   "korea_en": "A South Korean special travel advisory for Cuba has been in force since May. In an attack the safety of Koreans there would be the first concern, and the splitting of US forces between Iran and the Caribbean may matter more to Seoul than oil prices.",
+   "resolve": {
+    "q": "2027년 3월 31일까지 미군이나 미국 정보기관이 쿠바 영토(영해·영공 제외)에서 폭격·미사일·드론 공격이나 병력 투입 작전을 하는가?",
+    "q_en": "By March 31, 2027, will the US military or a US intelligence agency carry out an air, missile or drone strike or a troop operation on Cuban territory (excluding territorial waters and airspace)?",
+    "yes": "미국 정부가 공식 확인하거나 통신사 두 곳 이상이 미국의 행위로 보도하면 '일어남'으로 친다. 관타나모 기지 안의 훈련, 선박 나포·검문, 정찰 비행, 사이버 공격, 제재는 세지 않는다.",
+    "yes_en": "Counts as having happened if the US government confirms it or at least two news agencies attribute it to the US. Drills inside the Guantanamo base, ship seizures or inspections, reconnaissance flights, cyberattacks and sanctions do not count."
+   },
+   "links": {
+    "story": "cu-invasion-warning-1220",
+    "country": "CU"
+   },
+   "sources": [
+    {
+     "tier": "press",
+     "outlet": "WSJ(토비마 전재)",
+     "date": "2026-12-24",
+     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+     "titleKo": "트럼프, 쿠바 군사 공격 저울질…참모들은 신중론",
+     "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution"
+    },
+    {
+     "tier": "press",
+     "outlet": "WLRN",
+     "date": "2026-12-24",
+     "title": "President Trump tells NBC News he will review Cuba military action within weeks",
+     "titleKo": "트럼프, NBC에 \"몇 주 안에 쿠바 군사행동 검토\"",
+     "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+    },
+    {
+     "tier": "press",
+     "outlet": "로이터(스포크스먼리뷰 전재)",
+     "date": "2026-12-25",
+     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+     "titleKo": "공습 우려 커지는 가운데 쿠바 앞바다에서 미 군함 포착",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/"
+    },
+    {
+     "tier": "research",
+     "outlet": "USNI News",
+     "date": "2026-12-21",
+     "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+     "titleKo": "미 함대·해병대 위치 추적(12월 21일)",
+     "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026"
+    },
+    {
+     "tier": "press",
+     "outlet": "CNN(KEYT 전재)",
+     "date": "2026-12-17",
+     "title": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+     "titleKo": "소식통 \"쿠바 작전 고위급 군사 계획 진행 중\"",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/12/17/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/"
+    },
+    {
+     "tier": "press",
+     "outlet": "ABC News",
+     "date": "2026-12-22",
+     "title": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba",
+     "titleKo": "대쿠바 압박 속 관타나모에 훈련 명목 해병대 파견",
+     "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-02-28",
+     "title": "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks",
+     "titleKo": "미·이스라엘 이란 폭격: 공격까지의 협상과 위협 일지",
+     "url": "https://www.aljazeera.com/news/2026/2/28/us-israel-bomb-iran-a-timeline-of-talks-and-threats-leading-up-to-attacks"
+    },
+    {
+     "tier": "press",
+     "outlet": "AP(ABC7 전재)",
+     "date": "2026-01-03",
+     "title": "A timeline of the US military's buildup and strikes against Venezuela leading to Maduro's capture",
+     "titleKo": "마두로 생포까지 미군 증강과 공격 일지",
+     "url": "https://abc7.com/post/nicolas-maduro-venezuela-news-timeline-us-military-buildup-strikes-leading-capture-donald-trump/18347527/"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-23",
+     "title": "Is Trump planning to invade Cuba? What we know",
+     "titleKo": "트럼프는 쿠바 침공을 계획하나? 지금까지 알려진 것",
+     "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"
+    },
+    {
+     "tier": "research",
+     "outlet": "CSIS",
+     "date": "2026-06-03",
+     "title": "The Next Caribbean Crisis? Assessing U.S. Military Options Toward Cuba",
+     "titleKo": "다음 카리브 위기? 미국의 대쿠바 군사 선택지",
+     "url": "https://www.csis.org/analysis/next-caribbean-crisis-assessing-us-military-options-toward-cuba"
+    },
+    {
+     "tier": "press",
+     "outlet": "ABC(호주)",
+     "date": "2026-12-25",
+     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+     "titleKo": "트럼프의 '쿠바 접수' 위협 몇 달 뒤 미군 훈련 시작",
+     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
+    },
+    {
+     "tier": "press",
+     "outlet": "뉴스핌",
+     "date": "2026-05-19",
+     "title": "외교부, 전력난 길어지는 쿠바에 '특별여행주의보' 발령",
+     "titleKo": "외교부, 전력난 길어지는 쿠바에 '특별여행주의보' 발령",
+     "url": "https://www.newspim.com/news/view/20260519001366"
+    },
+    {
+     "tier": "research",
+     "outlet": "YouGov",
+     "date": "2026-08-18",
+     "title": "Republicans are divided on whether to use the military to take over Cuba and the Panama Canal",
+     "titleKo": "쿠바·파나마운하 군사 장악에 공화당 지지층도 갈려",
+     "url": "https://yougov.com/en-us/articles/55392-republicans-divided-whether-use-military-to-take-over-cuba-and-panama-canal-august-14-17-2026-economist-yougov-poll"
+    },
+    {
+     "tier": "press",
+     "outlet": "EFE(스위스인포 전재)",
+     "date": "2026-12-23",
+     "title": "Moscú alerta a Washington contra \"medidas precipitadas\" contra Cuba",
+     "titleKo": "모스크바, 쿠바 겨냥 '성급한 조치' 워싱턴에 경고",
+     "url": "https://www.swissinfo.ch/spa/mosc%C3%BA-alerta-a-washington-contra-%22medidas-precipitadas%22-contra-cuba/92589080"
+    },
+    {
+     "tier": "press",
+     "outlet": "Clash Report",
+     "date": "2026-12-26",
+     "title": "Up to 19 U.S. Air Force Tankers Tracked to Florida as Cuba Tensions Rise",
+     "titleKo": "쿠바 긴장 속 미 공군 급유기 최대 19대 플로리다행 추적",
+     "url": "https://clashreport.com/defense/articles/up-to-19-u-s-air-force-tankers-tracked-to-florida-as-cuba-tensions-rise-j3ykvvkt8uk"
+    }
+   ]
   }
  ],
  "record": []

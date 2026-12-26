@@ -1,6 +1,2014 @@
 {
  "reports": [
   {
+   "id": "2026-12-26-cuba-war-signs",
+   "kind": "special",
+   "date": "2026-12-26",
+   "period": "",
+   "updated": "",
+   "title": "쿠바, 다음 차례인가…전쟁 징후를 베네수엘라·이란 직전과 맞대 보니",
+   "title_en": "Is Cuba next? The warning signs, set against Venezuela and Iran on the eve of attack",
+   "hook": "미 군함이 쿠바 앞 12km까지 다가갔고 트럼프는 \"몇 주 안에\" 정하겠다고 했다. 그런데 베네수엘라와 이란을 치기 직전에 있었던 항공모함이 이번에는 없다. 이 차이는 무엇을 뜻할까?",
+   "hook_en": "A US warship has come within 12 km of Cuba and Trump says he will decide \"over the next couple of weeks\". Yet the aircraft carriers that were in place before the attacks on Venezuela and Iran are missing. What does that tell us?",
+   "summary": "판도는 2027년 3월 말까지 미국이 쿠바 땅을 군사 공격할 가능성을 약 30%로 본다. 대통령의 말과 작전 계획은 베네수엘라·이란 직전 수준까지 올라왔지만, 실제로 모인 전력은 두 경우에 훨씬 못 미친다. 그래서 전면 침공보다는 드론 시설 폭격이나 지도부를 노린 짧은 급습이 현실적인 위험이다. 앞선 두 공격은 협상이 진행 중이거나 협상 제안이 나온 직후에 시작됐기 때문에, 대화 소식만으로 안심할 수는 없다.",
+   "summary_en": "Pando puts the chance of a US military attack on Cuban soil by the end of March 2027 at about 30%. The president's language and the planning have reached the level seen before Venezuela and Iran, but the forces actually assembled fall far short of either case. The realistic danger is therefore a strike on drone sites or a brief raid on the leadership, not a full invasion. Both earlier attacks came while talks were under way or just after an offer to negotiate, so news of dialogue is not in itself reassuring.",
+   "points": [
+    {
+     "h": "무기와 병력: 움직임은 뚜렷하지만 규모는 작다",
+     "h_en": "Weapons and troops: clear movement, small scale",
+     "body": "눈에 보이는 전력은 늘고 있다. 로이터는 24일 유람선 승객이 찍은 영상을 확인해, 헬기를 실은 미 해군 원정해상기지함 '허셜 우디 윌리엄스'가 쿠바 북동쪽 플라야 코바루비아스에서 약 12km 떨어진 바다를 지났다고 전했다. 원정해상기지함은 특수부대와 헬기가 바다 위에서 출발하도록 돕는 배다. 약 3,000명이 주둔한 관타나모 기지에는 해병대를 중심으로 수백 명이 더 간다(ABC). 이 기지에 내리는 군 수송기도 2주에 한 번꼴에서 일주일에 두 번으로 늘었다(CNN). 25~26일에는 민간 항공 추적자들이 플로리다로 향하거나 출발을 준비하는 공중급유기를 최대 19대까지 셌다. 다만 급유기의 임무는 공개되지 않았고 미군도 쿠바와 연결 짓지 않았다. 반면 미 해군연구소의 21일 집계에서 항공모함 전단과 상륙함 전단은 모두 중동과 아시아에 있었다.",
+     "body_en": "The visible force is growing. Reuters verified footage shot by a cruise passenger on Dec 24 showing the USS Hershel \"Woody\" Williams, an expeditionary sea base with helicopters aboard, about 12 km off Playa Covarrubias in north-eastern Cuba. Such ships let special forces and helicopters operate from the sea. Several hundred more troops, mainly Marines, are going to Guantanamo Bay, where about 3,000 military personnel are stationed (ABC). Military cargo flights into the base have risen from about one every two weeks to two a week (CNN). On Dec 25–26 civilian flight trackers counted up to 19 aerial refuelling tankers flying to Florida or preparing to. Their mission has not been disclosed and the US military has not linked them to Cuba. By contrast, the US Naval Institute's Dec 21 tracker placed the deployed carrier strike groups and amphibious ready groups in the Middle East and Asia.",
+     "src": [
+      2,
+      4,
+      6,
+      7,
+      5
+     ]
+    },
+    {
+     "h": "트럼프의 말: 시한이 '2년'에서 '몇 주'로 줄었다",
+     "h_en": "Trump's words: the horizon shrank from \"two years\" to \"weeks\"",
+     "body": "트럼프 대통령은 지난주만 해도 \"2년 안에\" 쿠바에 무슨 일이 생길 것이라고 했다. 22일에는 쿠바가 무기를 만든다는 증거가 없다면 군사행동이 필요한 \"급한 상황\"은 아니라고 했다(폴리티코, 호주 ABC 인용). 그러나 24일 NBC 전화 인터뷰에서는 \"앞으로 몇 주에 걸쳐 알아낼 것\"이라며 결정 시기를 앞당겼다. 같은 인터뷰에서 쿠바는 \"일정상 조금 이르다\"고도 했다. 말이 하루 이틀 사이에 오락가락하는 셈이다. 월스트리트저널에는 쿠바에 석유가 없다는 점을 거듭 말하며, 정권이 빨리 무너질 수도 있고 보아뱀이 조이듯 오래 걸릴 수도 있다고 했다.",
+     "body_en": "Only last week Trump was saying something would happen with Cuba \"over the next two years\". On Dec 22 he said there was no \"immediate situation\" requiring military action unless Cuba proved to be making weapons (Politico, cited by Australia's ABC). By Dec 24 he had brought the decision forward, telling NBC by phone that \"over the next couple of weeks we'll figure it out\". In the same interview he said Cuba was \"a little bit early on the schedule\". The message shifts from one day to the next. He told the Wall Street Journal more than once that Cuba has no oil, and said the government could fall quickly or be squeezed slowly, as if by a boa constrictor.",
+     "src": [
+      1,
+      10,
+      0
+     ]
+    },
+    {
+     "h": "워싱턴 안: 계획은 구체적이고 참모들은 말린다",
+     "h_en": "Inside Washington: detailed plans, reluctant advisers",
+     "body": "국방장관 비서실장 리키 부리아가 남부사령관 프랭크 도너번, 합동특수전사령관 조너선 브라가와 함께 쿠바 작전 회의를 열었다(CNN·ABC). 남부사령부는 중남미를 맡는 사령부이고, 합동특수전사령부는 마두로 생포 같은 급습을 맡는 조직이다. 월스트리트저널이 전한 방안은 쿠바 드론을 겨눈 '경고 타격'부터 지도부 사살·생포까지 걸쳐 있다. 하지만 루비오 국무장관을 비롯한 군·민간 참모 다수는 목표와 출구 전략이 없다며 회의적이다. ABC에 말한 미국 당국자도 회의가 곧 행동한다는 신호는 아니라고 했다.",
+     "body_en": "Ricky Buria, the defense secretary's chief of staff, chaired a meeting on a Cuba operation with Gen. Frank Donovan of Southern Command and Lt. Gen. Jonathan Braga of Joint Special Operations Command (CNN, ABC). Southern Command covers Latin America; JSOC handles raids of the kind that seized Maduro. The options reported by the Wall Street Journal run from a \"warning shot\" at Cuba's drones to killing or capturing its leaders. But many senior military and civilian advisers, Secretary of State Marco Rubio among them, are sceptical because there is no defined objective or exit strategy. A US official also told ABC the meeting was not a sign of imminent action.",
+     "src": [
+      6,
+      4,
+      0
+     ]
+    },
+    {
+     "h": "쿠바 안: 약해졌지만 물러설 뜻은 없다",
+     "h_en": "Inside Cuba: weakened, but not backing down",
+     "body": "쿠바는 1월부터 석유 공급이 거의 끊겨 전기와 식량, 약이 모두 모자란다. 정부는 올해 경제가 12% 줄어든다고 보고, 병력은 옛 소련 시절 20만 명 이상에서 약 4만 5,000명으로 줄었다(한국경제). 그래도 지도부가 갈라졌다는 확인된 신호는 없다. 미겔 디아스카넬 대통령은 19일 의회에서 침략자는 \"지상의 지옥\"을 맞을 것이라고 했다. 로베르토 레그라 소톨롱고 쿠바군 총참모장은 2월부터 미군 정찰기 비행이 늘었다며 올해 11월까지 방어 훈련을 1,762번 했다고 밝혔다(AFP). 동시에 에르네스토 소베론 구스만 유엔 대사는 동등한 대화라면 응하겠다고 했다(CBS).",
+     "body_en": "Cuba has been largely cut off from oil since January and is short of power, food and medicine. The government expects the economy to shrink 12% this year, and the armed forces have dwindled from more than 200,000 in the Soviet era to about 45,000 (Korea Economic Daily). Even so, there is no confirmed sign of a split at the top. President Miguel Díaz-Canel told the National Assembly on Dec 19 that an invader would face \"hell on earth\". Gen. Roberto Legra Sotolongo, chief of the general staff, said US reconnaissance flights had intensified since February and that Cuba had held 1,762 territorial defence exercises through November (AFP). At the same time UN ambassador Ernesto Soberón Guzmán said Havana would accept dialogue on equal terms (CBS).",
+     "src": [
+      17,
+      11,
+      8,
+      12
+     ]
+    },
+    {
+     "h": "각국 반응: 이웃 나라부터 갈라섰다",
+     "h_en": "Reactions: the neighbours split first",
+     "body": "콜롬비아는 14일 쿠바와 외교 관계를 끊었고, 트리니다드토바고는 24일 관계를 낮추고 외교관을 철수시켰다. 반대로 셰인바움 멕시코 대통령은 중재를 제안했다. 궈자쿤 중국 외교부 대변인은 25일 무력 위협을 멈추라고 했고, 랴브코프 러시아 외무차관은 \"성급한 조치\"를 경고했다. 두 나라 모두 쿠바에 군대를 보내겠다고 하지는 않았다. 라브로프 러시아 외무장관은 12월 중순, 무력으로 쿠바 정부를 바꾸려는 것이 아니라는 말을 루비오에게서 들었다고 밝혔다(EFE).",
+     "body_en": "Colombia severed ties with Cuba on Dec 14, and Trinidad and Tobago downgraded relations on Dec 24 and withdrew its diplomats. Mexico's President Claudia Sheinbaum, by contrast, offered to mediate. Chinese foreign ministry spokesman Guo Jiakun called on Dec 25 for an end to threats of force, and Russian Deputy Foreign Minister Sergei Ryabkov warned against \"hasty measures\". Neither country has said it would send troops. Russian Foreign Minister Sergei Lavrov said in mid-December that Rubio had assured him Washington was not seeking to replace Cuba's government by force (EFE).",
+     "src": [
+      16,
+      15,
+      11,
+      14,
+      13
+     ]
+    }
+   ],
+   "why": [
+    {
+     "h": "닮은 점: 말, 계획, 법적 명분",
+     "h_en": "What is similar: language, planning, legal pretext",
+     "body": "베네수엘라 때처럼 미국은 상대 지도자를 형사 피고인으로 만들었다. 마두로는 마약 테러 혐의로, 라울 카스트로 전 대통령은 올해 5월 살인 혐의로 기소됐다. 이렇게 하면 군사 급습을 '범죄자 체포'로 설명할 수 있다. 존 랫클리프 중앙정보국(CIA) 국장은 마두로를 붙잡은 팀이 이제 \"쿠바 문제에 집중하고 있다\"고 했다(호주 ABC). 협상이 있다고 안전한 것도 아니었다. 마두로가 협상할 뜻을 밝힌 지 이틀 뒤에 생포 작전이 벌어졌고, 이란은 중재국 오만이 \"상당한 진전\"을 말한 지 이틀 뒤에 공격받았다.",
+     "body_en": "As with Venezuela, Washington has turned an adversary's leader into a criminal defendant: Maduro on narco-terrorism charges, former president Raúl Castro on murder charges this May. That allows a military raid to be presented as an arrest. CIA Director John Ratcliffe said the team that seized Maduro is now \"focused on the Cuba problem\" (ABC Australia). Nor did negotiations offer protection. The operation against Maduro came two days after he said he was open to talks, and Iran was attacked two days after mediator Oman reported \"significant progress\".",
+     "src": [
+      10,
+      20,
+      23
+     ]
+    },
+    {
+     "h": "다른 점: 전력, 앞선 무력 사용, 얻을 것",
+     "h_en": "What is different: forces, prior use of force, the prize",
+     "body": "베네수엘라 앞바다에는 항공모함 제럴드 포드함과 1만 2,000명이 있었고, 미군은 이미 넉 달 동안 배를 폭격하고 있었다. 이란 주변에는 항공모함 두 척을 포함해 함정 16척 이상과 전투기 100대 이상이 모였다. 쿠바 주변에는 그런 전력이 없고, 올해 미군이 쿠바 땅을 공격했다는 보도도 찾지 못했다. 다만 이 차이를 과신하면 안 된다. 쿠바는 플로리다에서 약 150km 거리라 본토에서 바로 비행기를 띄울 수 있고, 전직 당국자 두 명은 지도부 급습에는 베네수엘라 때만큼의 병력이 필요하지 않다고 CNN에 말했다. 얻을 것도 다르다. 쿠바에는 석유가 없고, 정권이 무너지면 먹을 것과 물 공급까지 미국 책임이 될 수 있다고 루비오는 경고했다(월스트리트저널).",
+     "body_en": "Off Venezuela the US had the carrier Gerald R. Ford and 12,000 troops, and had already been striking boats for four months. Around Iran it assembled at least 16 ships, including two carriers, and more than 100 fighter jets. There is no such force around Cuba, and we found no report of the US attacking Cuban territory this year. That gap should not be over-read. Cuba is about 150 km from Florida, so aircraft can fly straight from the mainland, and two former officials told CNN a raid on the leadership would not need the presence used for Venezuela. The prize differs too. Cuba has no oil, and Rubio has warned that if the government falls the US could end up responsible for food and water (Wall Street Journal).",
+     "src": [
+      20,
+      22,
+      8,
+      6,
+      0
+     ]
+    },
+    {
+     "h": "1월 3일이라는 시계",
+     "h_en": "The January 3 clock",
+     "body": "새 의회가 1월 3일 문을 열면 민주당이 다수가 된다. 하원 외교위원장을 맡을 그레고리 믹스 의원은 쿠바 전쟁에 연방 예산을 쓰지 못하게 하는 법안을 내겠다고 했고, 상원 군사위원장을 맡을 잭 리드 의원은 의회 승인이 먼저라고 했다. 그래서 그 전에 움직일 수 있다는 관측이 나온다. 지금 상원은 4월에 쿠바 군사행동을 막는 결의안을 51 대 47로 저지한 바 있다. 여론은 부정적이다. 8월 유고브 조사에서 군사력으로 쿠바를 장악하는 데 찬성은 17%, 반대는 58%였다.",
+     "body_en": "When the new Congress convenes on Jan 3, Democrats will hold the majority. Rep. Gregory Meeks, the incoming House Foreign Affairs chair, says Democrats will introduce legislation barring federal funds for a war on Cuba, and Sen. Jack Reed, the incoming Senate Armed Services chair, says congressional authorization must come first. That feeds speculation that Trump could move before then. The current Senate blocked a resolution against military action in Cuba by 51 to 47 in April. Public opinion is hostile: in an August YouGov poll 17% supported using force to take control of Cuba and 58% opposed it.",
+     "src": [
+      17,
+      11,
+      18,
+      19
+     ]
+    },
+    {
+     "h": "왜 30%인가",
+     "h_en": "Why 30%",
+     "body": "출발점은 기록이다. 트럼프 정부는 올해 두 번, 군사 위협을 실제 공격으로 옮겼다. 그래서 '말뿐'이라고 볼 수 없다. 반면 지금 쿠바 주변 전력은 두 경우보다 훨씬 작고, 루비오를 비롯한 참모들이 말리며, 대통령 스스로 일정이 이르다고 했다. 이 근거로 절반보다는 분명히 낮게, 그러나 다섯 번에 한 번보다는 높게 잡았다. 예측 거래소 폴리마켓의 25일 값은 '12월 31일까지 공격'이 약 14%였다. 이 거래는 드론·미사일·폭격만 세고 지상 급습은 빼며, 일주일짜리 확률이므로 석 달을 보는 판도의 30%와 바로 견줄 수는 없다. 시장도 틀린다. 마두로 축출에는 작전 전날 6%, 2월 28일까지 이란 공격에는 몇 시간 전 10~20%의 값이 매겨져 있었다. 판도의 숫자는 계산식이 아니라 판단이며, 아래 지표가 바뀌면 고친다.",
+     "body_en": "The starting point is the record. Twice this year the Trump administration has turned military threats into attacks, so this cannot be dismissed as talk. Against that, the force around Cuba is far smaller than in either case, Rubio and other advisers are urging restraint, and the president himself says it is early on the schedule. On that basis we set the figure clearly below one half but above one in five. On the prediction market Polymarket, a strike by Dec 31 was priced at about 14% on Dec 25. It counts only drone, missile and air strikes, not ground raids, and covers one week, so it cannot be compared directly with our 30% over three months. Markets also miss: Maduro's removal was priced at 6% the day before the operation, and a strike on Iran by Feb 28 at 10–20% hours before it began. Our figure is a judgement, not a formula, and will change as the indicators below change.",
+     "src": [
+      20,
+      23,
+      0,
+      1,
+      26,
+      27,
+      28
+     ]
+    }
+   ],
+   "korea": [
+    {
+     "h": "체류 국민의 안전이 먼저 걸린다",
+     "h_en": "The first concern is the safety of Koreans there",
+     "body": "외교부는 5월 19일 쿠바에 특별여행주의보를 내렸다. 급한 위험이 있을 때 쓰는 단계로, 여행자제(2단계)와 출국권고(3단계) 사이에 해당한다. 당시 이유는 전쟁이 아니라 전력난이었고, 외교부는 상황이 나빠지면 경보를 더 올리는 방안을 검토할 수 있다고 했다. 이번 긴장 뒤에 단계를 올렸다는 발표는 찾지 못했다.",
+     "body_en": "South Korea's foreign ministry issued a special travel advisory for Cuba on May 19. It is used for urgent risks and sits between level 2 (refrain from travel) and level 3 (leave). The reason then was the power crisis, not war, and the ministry said it could go higher if conditions worsened. We found no announcement of an increase since the latest tension.",
+     "src": [
+      31
+     ]
+    },
+    {
+     "h": "유가 충격은 이란 때보다 작을 가능성이 크다",
+     "h_en": "The oil shock would probably be smaller than Iran's",
+     "body": "이란 공격 뒤 첫 거래일인 3월 2일 브렌트유는 6.7% 뛰었다. 이란은 큰 산유국이고 호르무즈 해협을 끼고 있기 때문이다. 쿠바는 반대로 석유를 들여오는 나라여서, 공격이 나더라도 세계 원유 공급이 직접 줄지는 않는다. 한국에 더 큰 변수는 미군 전력이 이란과 카리브해로 나뉘면서 이란 쪽 긴장이 어떻게 바뀌느냐다. 이 부분은 판도의 해석이다.",
+     "body_en": "Brent crude jumped 6.7% on March 2, the first trading day after the attack on Iran, a major producer that sits on the Strait of Hormuz. Cuba is an oil importer, so an attack there would not directly cut world supply. The bigger variable for South Korea is how tension with Iran changes if US forces are split between the Gulf and the Caribbean. This is Pando's own reading.",
+     "src": [
+      32,
+      11,
+      5
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "크리스토퍼 에르난데스로이·마크 캔시언·헨리 지머(미국 전략국제문제연구소 CSIS)",
+     "who_en": "Christopher Hernandez-Roy, Mark F. Cancian and Henry Ziemer (CSIS)",
+     "kind": "평가",
+     "kind_en": "Assessment",
+     "text": "다섯 시나리오 가운데 전면 침공을 가장 가능성 낮게 봤다. 최소 10만 명이 필요하고 몇 달 전부터 눈에 띈다는 이유다. 지도부를 노린다면 병력을 넣어 붙잡기보다 폭격이 더 그럴듯하고, 공습만으로 정권이 무너지기는 어렵다고 했다.",
+     "text_en": "Of five scenarios they rate a full invasion the least likely: it would need at least 100,000 personnel and be visible months ahead. Against the leadership, a strike is more likely than a ground seizure, and air strikes alone are unlikely to topple the government.",
+     "src": [
+      29
+     ]
+    },
+    {
+     "who": "마리아 페르난다 보스모스키(애틀랜틱카운슬 중남미센터)",
+     "who_en": "María Fernanda Bozmoski (Atlantic Council, Latin America Center)",
+     "kind": "평가",
+     "kind_en": "Assessment",
+     "text": "베네수엘라 방식은 통하기 어렵다고 본다. 쿠바에는 복구 비용을 댈 석유가 없고, 미국 법(헬름스버턴법)이 카스트로를 뺀 과도정부를 요구해 기존 정권 일부와 타협할 여지도 좁다.",
+     "text_en": "She argues the Venezuela model will not transfer. Cuba has no oil to pay for recovery, and US law (the Helms-Burton Act) requires a transition government without the Castros, leaving little room to deal with part of the existing regime.",
+     "src": [
+      30
+     ]
+    },
+    {
+     "who": "로드리고 아쿠냐(중남미 정치 연구자)",
+     "who_en": "Rodrigo Acuña (Latin American politics researcher)",
+     "kind": "전망",
+     "kind_en": "Forecast",
+     "text": "새 의회가 열리는 1월 3일 전에 미국이 작전에 나설 가능성이 매우 크다고 본다. 디아스카넬 대통령이나 라울 카스트로가 표적이 될 수 있다고 했다.",
+     "text_en": "He believes a US operation before the new Congress sits on Jan 3 is very possible, with President Díaz-Canel or Raúl Castro as potential targets.",
+     "src": [
+      10
+     ]
+    },
+    {
+     "who": "마이클 슈브리지(국제관계 분석가)",
+     "who_en": "Michael Shoebridge (international relations analyst)",
+     "kind": "전망",
+     "kind_en": "Forecast",
+     "text": "위협은 믿을 만하지만 실제 작전은 예상하지 않는다. 쿠바 정권은 베네수엘라보다 단단해 같은 작전을 되풀이해도 통하지 않는다고 했다.",
+     "text_en": "He finds the threat credible but does not expect an operation. Cuba's government is tougher than Venezuela's, he says, and a copy of that raid would not work.",
+     "src": [
+      10
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "date": "2027-01-03",
+     "text": "미국 새 의회 개회. 민주당이 군사비 제한 법안과 전쟁권한 결의안을 실제로 내는지",
+     "text_en": "The new US Congress convenes. Watch whether Democrats table funding limits and a war powers resolution"
+    },
+    {
+     "date": "2027-01-07",
+     "text": "트럼프가 24일 말한 \"몇 주\" 가운데 첫 두 주가 지나는 때",
+     "text_en": "Two weeks since Trump said on Dec 24 he would decide \"over the next couple of weeks\""
+    }
+   ],
+   "open": [
+    "공중급유기가 왜 플로리다로 갔는지, 허셜 우디 윌리엄스함의 임무가 무엇인지 미군은 설명하지 않았다.",
+    "쿠바가 공격용 드론을 얼마나 가졌고 미국 본토나 관타나모를 노릴 뜻이 있는지에 대해, 월스트리트저널은 분명한 정보가 없다고 전했다.",
+    "루비오가 쿠바의 누구와 무엇을 논의하는지, 지도부 망명 제안에 실제 협상이 있었는지는 확인되지 않았다."
+   ],
+   "open_en": [
+    "The US military has not explained why the tankers flew to Florida or what the USS Hershel \"Woody\" Williams is there to do.",
+    "How many attack drones Cuba has, and whether it intends to use them against the US mainland or Guantanamo, is unknown; the Wall Street Journal reports no clear intelligence of such a plan.",
+    "It is not confirmed whom in Cuba Rubio is speaking to or about what, or whether the reported exile offer led to real negotiations."
+   ],
+   "ripple": [],
+   "countries": [
+    "CU",
+    "US",
+    "VE",
+    "IR"
+   ],
+   "method": "미군 움직임은 로이터·ABC·CNN 보도와 미 해군연구소 함대 추적으로 대조했다. 베네수엘라와 이란은 공격 직전 시점의 보도로 되돌아가 같은 항목을 비교했다. 민간 항공 추적 자료는 군의 확인이 없어 '미확인'으로 표시했고, 확률은 판도의 판단이다.",
+   "method_en": "US movements were cross-checked between Reuters, ABC and CNN reporting and the US Naval Institute fleet tracker. For Venezuela and Iran we went back to reporting from just before each attack and compared the same items. Civilian flight-tracking data is marked unconfirmed because the military has not verified it. The probabilities are Pando's judgement.",
+   "figures": [
+    {
+     "id": "odds",
+     "kind": "odds",
+     "title": "2027년 3월 31일까지 가장 그럴듯한 전개",
+     "title_en": "Most likely outcomes by March 31, 2027",
+     "caption": "판도의 판단이며 합계는 100%다. 위에서 둘째와 넷째를 더한 30%가 '쿠바 땅에 대한 군사 공격' 확률이다.",
+     "caption_en": "Pando's judgement; figures add up to 100%. The second and fourth rows together give the 30% chance of a military attack on Cuban soil.",
+     "items": [
+      {
+       "p": 60,
+       "label": "압박만 이어짐",
+       "label_en": "Pressure without attack",
+       "note": "제재·석유 차단·훈련은 계속되지만 쿠바 땅은 공격하지 않는다",
+       "note_en": "Sanctions, the oil cutoff and drills continue, but Cuban soil is not attacked"
+      },
+      {
+       "p": 27,
+       "hot": true,
+       "label": "제한 타격이나 지도부 급습",
+       "label_en": "Limited strike or leadership raid",
+       "note": "드론·방공 시설 폭격, 또는 마두로 때와 같은 생포 작전",
+       "note_en": "Bombing of drone or air-defence sites, or a Maduro-style capture"
+      },
+      {
+       "p": 10,
+       "label": "협상 돌파구",
+       "label_en": "Negotiated breakthrough",
+       "note": "지도부 일부 퇴진이나 정치범 석방·개방에 합의",
+       "note_en": "A deal on leaders stepping down, or on prisoners and opening up"
+      },
+      {
+       "p": 3,
+       "hot": true,
+       "label": "전면 침공",
+       "label_en": "Full invasion",
+       "note": "지상군이 쿠바 영토를 장악하려는 작전",
+       "note_en": "Ground forces move to take control of Cuban territory"
+      }
+     ],
+     "src": []
+    },
+    {
+     "id": "compare",
+     "kind": "table",
+     "after": [
+      "why",
+      1
+     ],
+     "title": "공격 직전의 베네수엘라·이란, 그리고 지금의 쿠바",
+     "title_en": "Venezuela and Iran on the eve of attack, and Cuba now",
+     "caption": "베네수엘라는 2026년 1월 3일, 이란은 2월 28일 공격 직전 상황이다. 마지막 칸은 쿠바에서 그 징후가 켜졌는지를 판도가 판정한 것이다.",
+     "caption_en": "Venezuela just before Jan 3, 2026 and Iran just before Feb 28. The last column is Pando's call on whether the sign is present for Cuba.",
+     "cols": [
+      "징후",
+      "베네수엘라",
+      "이란",
+      "쿠바(12월 26일)",
+      "켜졌나"
+     ],
+     "cols_en": [
+      "Sign",
+      "Venezuela",
+      "Iran",
+      "Cuba (Dec 26)",
+      "Present?"
+     ],
+     "rows": [
+      [
+       "항공모함",
+       "1척(포드함)",
+       "2척(링컨함·포드함)",
+       "없음. 원정해상기지함 1척 확인",
+       "아니오"
+      ],
+      [
+       "병력·함정",
+       "약 1만 2,000명, 함정 10여 척",
+       "함정 16척 이상",
+       "관타나모 약 3,000명 + 수백 명 증원",
+       "일부"
+      ],
+      [
+       "항공 전력",
+       "F-35를 푸에르토리코에 배치",
+       "전투기·급유기 각 100대 이상",
+       "급유기 최대 19대 플로리다행(미확인)",
+       "일부"
+      ],
+      [
+       "앞선 무력 사용",
+       "9월부터 선박 폭격, 12월 말 부두 드론 공격",
+       "2025년 6월 핵시설 공습",
+       "쿠바 땅 공격 없음. 석유 공급 차단",
+       "아니오"
+      ],
+      [
+       "사전 경보",
+       "11월 29일 \"영공 닫힌 것으로 보라\"",
+       "2월 23일 베이루트 대사관 비필수 인력 철수",
+       "미 여행경보 2단계 그대로, 철수 명령 없음",
+       "아니오"
+      ],
+      [
+       "대통령의 말",
+       "지상 작전 검토 공개 언급",
+       "\"모든 선택지\"",
+       "\"몇 주에 걸쳐 알아낼 것\"",
+       "예"
+      ],
+      [
+       "법적 명분",
+       "마두로 마약 테러 혐의 기소",
+       "핵 개발",
+       "라울 카스트로 기소, 드론 위협 주장",
+       "예"
+      ],
+      [
+       "직전 협상",
+       "이틀 전 마두로 \"협상 열려 있다\"",
+       "이틀 전 제네바 회담 \"상당한 진전\"",
+       "협상 정체, 루비오 접촉은 이어짐",
+       "일부"
+      ],
+      [
+       "예측 시장",
+       "전날 약 6%",
+       "몇 시간 전 약 10~20%",
+       "연말까지 약 14%(25일)",
+       "참고"
+      ]
+     ],
+     "rows_en": [
+      [
+       "Aircraft carriers",
+       "1 (Ford)",
+       "2 (Lincoln, Ford)",
+       "None. One expeditionary sea base confirmed",
+       "No"
+      ],
+      [
+       "Troops and ships",
+       "About 12,000 troops, nearly a dozen ships",
+       "At least 16 ships",
+       "About 3,000 at Guantanamo plus several hundred more",
+       "Partly"
+      ],
+      [
+       "Air power",
+       "F-35s sent to Puerto Rico",
+       "100+ fighters and 100+ tankers",
+       "Up to 19 tankers to Florida (unconfirmed)",
+       "Partly"
+      ],
+      [
+       "Earlier use of force",
+       "Boat strikes from September, dock hit by drone in late December",
+       "Nuclear sites bombed in June 2025",
+       "No attack on Cuban soil; oil supply cut off",
+       "No"
+      ],
+      [
+       "Advance warnings",
+       "Nov 29: treat airspace as \"closed\"",
+       "Feb 23: non-emergency staff leave Beirut embassy",
+       "US travel advisory still level 2, no departure order",
+       "No"
+      ],
+      [
+       "President's words",
+       "Openly weighing land operations",
+       "\"All options\"",
+       "\"Over the next couple of weeks we'll figure it out\"",
+       "Yes"
+      ],
+      [
+       "Legal pretext",
+       "Maduro indicted for narco-terrorism",
+       "Nuclear programme",
+       "Raúl Castro indicted; drone threat alleged",
+       "Yes"
+      ],
+      [
+       "Talks just before",
+       "Two days earlier Maduro \"open\" to negotiating",
+       "Two days earlier \"significant progress\" in Geneva",
+       "Talks stalled; Rubio contacts continue",
+       "Partly"
+      ],
+      [
+       "Prediction markets",
+       "About 6% the day before",
+       "About 10–20% hours before",
+       "About 14% by year-end (Dec 25)",
+       "For reference"
+      ]
+     ],
+     "src": [
+      [
+       "AP(ABC7 전재)",
+       "A timeline of the US military's buildup and strikes against Venezuela leading to Maduro's capture (마두로 생포까지 미군 증강과 공격 일지) · 2026-01-03",
+       "https://abc7.com/post/nicolas-maduro-venezuela-news-timeline-us-military-buildup-strikes-leading-capture-donald-trump/18347527/",
+       "press"
+      ],
+      [
+       "Military Times",
+       "US military assembles largest force of warships, aircraft in Middle East in decades (미군, 중동에 수십 년 만의 최대 함정·항공기 집결) · 2026-02-26",
+       "https://www.militarytimes.com/news/your-military/2026/02/26/us-military-assembles-largest-force-of-warships-aircraft-in-middle-east-in-decades/",
+       "press"
+      ],
+      [
+       "Al Jazeera",
+       "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks (미·이스라엘 이란 폭격: 공격까지의 협상과 위협 일지) · 2026-02-28",
+       "https://www.aljazeera.com/news/2026/2/28/us-israel-bomb-iran-a-timeline-of-talks-and-threats-leading-up-to-attacks",
+       "press"
+      ],
+      [
+       "AP(News4JAX 전재)",
+       "Trump says Venezuela's airspace should be viewed as closed. It's not clear what that means (트럼프 \"베네수엘라 영공은 닫힌 것으로 보라\") · 2025-11-29",
+       "https://www.news4jax.com/business/2025/11/29/trump-says-venezuelas-airspace-should-be-viewed-as-closed-its-not-clear-what-that-means/",
+       "press"
+      ],
+      [
+       "Al Jazeera",
+       "US orders non-emergency personnel to leave Beirut embassy amid tensions (미국, 베이루트 대사관 비필수 인력 철수 명령) · 2026-02-23",
+       "https://www.aljazeera.com/news/2026/2/23/us-orders-non-emergency-personnel-to-leave-beirut-embassy-amid-tensions",
+       "press"
+      ],
+      [
+       "미 국무부",
+       "Cuba Travel Advisory (쿠바 여행경보(2단계)) · 2025-05-07",
+       "https://travel.state.gov/en/international-travel/travel-advisories/cuba.html",
+       "official"
+      ],
+      [
+       "USNI News",
+       "USNI News Fleet and Marine Tracker: Dec. 21, 2026 (미 함대·해병대 위치 추적(12월 21일)) · 2026-12-21",
+       "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+       "research"
+      ],
+      [
+       "ABC News",
+       "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba (대쿠바 압박 속 관타나모에 훈련 명목 해병대 파견) · 2026-12-22",
+       "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652",
+       "press"
+      ],
+      [
+       "Clash Report",
+       "Up to 19 U.S. Air Force Tankers Tracked to Florida as Cuba Tensions Rise (쿠바 긴장 속 미 공군 급유기 최대 19대 플로리다행 추적) · 2026-12-26",
+       "https://clashreport.com/defense/articles/up-to-19-u-s-air-force-tankers-tracked-to-florida-as-cuba-tensions-rise-j3ykvvkt8uk",
+       "press"
+      ],
+      [
+       "로이터(스포크스먼리뷰 전재)",
+       "U.S. warship spotted off Cuba as fears of military strike mount (공습 우려 커지는 가운데 쿠바 앞바다에서 미 군함 포착) · 2026-12-25",
+       "https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/",
+       "press"
+      ],
+      [
+       "WLRN",
+       "President Trump tells NBC News he will review Cuba military action within weeks (트럼프, NBC에 \"몇 주 안에 쿠바 군사행동 검토\") · 2026-12-24",
+       "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks",
+       "press"
+      ],
+      [
+       "ABC(호주)",
+       "Months after Trump's threat to 'take' Cuba, US starts military exercise (트럼프의 '쿠바 접수' 위협 몇 달 뒤 미군 훈련 시작) · 2026-12-25",
+       "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+       "press"
+      ],
+      [
+       "뉴욕포스트(AOL 전재)",
+       "Mystery Polymarket traders rake in $630K betting on Maduro's fall — just hours before US raid (마두로 몰락에 걸어 63만 달러 번 익명 이용자들) · 2026-01",
+       "https://www.aol.com/news/mystery-polymarket-traders-rake-630k-151223102.html",
+       "press"
+      ],
+      [
+       "The Block",
+       "Fresh accounts netted $1 million on Polymarket hours before US airstrikes on Iran: Bubblemaps (이란 공습 몇 시간 전 새 계정들이 100만 달러 벌어) · 2026-02-28",
+       "https://www.theblock.co/post/391650/fresh-accounts-netted-1-million-on-polymarket",
+       "press"
+      ],
+      [
+       "Polymarket",
+       "US strike on Cuba by...? (미국의 쿠바 공격 시점 예측 거래) · 2026-12-25",
+       "https://polymarket.com/event/us-strike-on-cuba-by",
+       "research"
+      ]
+     ]
+    },
+    {
+     "id": "signals",
+     "kind": "table",
+     "after": [
+      "why",
+      3
+     ],
+     "title": "확률을 올리고 내릴 지표",
+     "title_en": "Indicators that would move the odds",
+     "caption": "독자가 공개 자료로 직접 볼 수 있는 것만 골랐다. 괄호 안은 26일 현재 상태다.",
+     "caption_en": "Only items readers can follow in public sources. Status as of Dec 26 in brackets.",
+     "cols": [
+      "지표",
+      "올라가는 신호",
+      "내려가는 신호"
+     ],
+     "cols_en": [
+      "Indicator",
+      "Raises the odds",
+      "Lowers the odds"
+     ],
+     "rows": [
+      [
+       "항공모함·상륙함",
+       "미 해군연구소 주간 추적에 카리브해 전단 등장(지금 없음)",
+       "훈련이 끝나고 함정이 모항으로 돌아감"
+      ],
+      [
+       "관타나모",
+       "가족·민간인 철수, 전투기·방공 무기 반입",
+       "증원 해병대의 복귀"
+      ],
+      [
+       "하늘길",
+       "미 연방항공청의 쿠바 주변 비행 금지·경고(26일 마이애미 우회는 이유가 '특수 작전'으로만 공개)",
+       "민항기 정상 운항"
+      ],
+      [
+       "대사관·여행경보",
+       "미국이 아바나 대사관 인력 철수를 명령하거나 경보를 4단계로 올림(지금 2단계)",
+       "영사 업무 정상화"
+      ],
+      [
+       "미 정부의 말",
+       "\"쿠바가 공격용 무기를 만들었다\"는 공식 발표나 기밀 공개",
+       "협상 일정과 대표 이름 공개"
+      ],
+      [
+       "의회",
+       "공화당 상원의원들의 지지 선언",
+       "군사비 제한 법안이나 전쟁권한 결의안 통과"
+      ],
+      [
+       "쿠바 내부",
+       "지도부 망명·군 이탈, 대규모 시위",
+       "정치범 추가 석방, 경제 개방 조치"
+      ],
+      [
+       "이란 전선",
+       "휴전으로 항공모함이 풀려남",
+       "교전 재개로 미군이 묶임"
+      ]
+     ],
+     "rows_en": [
+      [
+       "Carriers and amphibious ships",
+       "A group appears in the Caribbean on the Naval Institute's weekly tracker (none now)",
+       "Drills end and ships return to home port"
+      ],
+      [
+       "Guantanamo",
+       "Families and civilians leave; fighters or air defences arrive",
+       "Extra Marines go home"
+      ],
+      [
+       "Airspace",
+       "A US aviation ban or warning around Cuba (the Dec 26 Miami rerouting cited only \"special operations\")",
+       "Airlines fly as normal"
+      ],
+      [
+       "Embassy and travel advice",
+       "Washington orders staff out of Havana or raises its advisory to level 4 (now 2)",
+       "Consular services return to normal"
+      ],
+      [
+       "US government language",
+       "An official claim, or declassified files, that Cuba has built offensive weapons",
+       "A schedule and named negotiators are announced"
+      ],
+      [
+       "Congress",
+       "Republican senators declare support",
+       "A funding limit or war powers resolution passes"
+      ],
+      [
+       "Inside Cuba",
+       "Leaders go into exile, soldiers defect, mass protests",
+       "More political prisoners freed, economic opening"
+      ],
+      [
+       "The Iran front",
+       "A ceasefire frees up carriers",
+       "Renewed fighting ties US forces down"
+      ]
+     ],
+     "src": [
+      [
+       "USNI News",
+       "USNI News Fleet and Marine Tracker: Dec. 21, 2026 (미 함대·해병대 위치 추적(12월 21일)) · 2026-12-21",
+       "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+       "research"
+      ],
+      [
+       "미 국무부",
+       "Cuba Travel Advisory (쿠바 여행경보(2단계)) · 2025-05-07",
+       "https://travel.state.gov/en/international-travel/travel-advisories/cuba.html",
+       "official"
+      ],
+      [
+       "Clash Report",
+       "Up to 19 U.S. Air Force Tankers Tracked to Florida as Cuba Tensions Rise (쿠바 긴장 속 미 공군 급유기 최대 19대 플로리다행 추적) · 2026-12-26",
+       "https://clashreport.com/defense/articles/up-to-19-u-s-air-force-tankers-tracked-to-florida-as-cuba-tensions-rise-j3ykvvkt8uk",
+       "press"
+      ],
+      [
+       "CSIS",
+       "The Next Caribbean Crisis? Assessing U.S. Military Options Toward Cuba (다음 카리브 위기? 미국의 대쿠바 군사 선택지) · 2026-06-03",
+       "https://www.csis.org/analysis/next-caribbean-crisis-assessing-us-military-options-toward-cuba",
+       "research"
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "WSJ(토비마 전재)",
+     "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+     "titleKo": "트럼프, 쿠바 군사 공격 저울질…참모들은 신중론",
+     "date": "2026-12-24",
+     "url": "https://www.tovima.com/wsj/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-urge-caution",
+     "tier": "press"
+    },
+    {
+     "outlet": "WLRN",
+     "title": "President Trump tells NBC News he will review Cuba military action within weeks",
+     "titleKo": "트럼프, NBC에 \"몇 주 안에 쿠바 군사행동 검토\"",
+     "date": "2026-12-24",
+     "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks",
+     "tier": "press"
+    },
+    {
+     "outlet": "로이터(스포크스먼리뷰 전재)",
+     "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+     "titleKo": "공습 우려 커지는 가운데 쿠바 앞바다에서 미 군함 포착",
+     "date": "2026-12-25",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "US warship spotted headed for Cuba",
+     "titleKo": "쿠바로 향하는 미 군함 포착",
+     "date": "2026-12-25",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Marines to be sent to Guantanamo Bay for training exercises amid US pressure campaign against Cuba",
+     "titleKo": "대쿠바 압박 속 관타나모에 훈련 명목 해병대 파견",
+     "date": "2026-12-22",
+     "url": "https://abcnews.com/Politics/marines-guantanamo-bay-training-exercises/story?id=139103652",
+     "tier": "press"
+    },
+    {
+     "outlet": "USNI News",
+     "title": "USNI News Fleet and Marine Tracker: Dec. 21, 2026",
+     "titleKo": "미 함대·해병대 위치 추적(12월 21일)",
+     "date": "2026-12-21",
+     "url": "https://news.usni.org/2026/12/21/usni-news-fleet-and-marine-tracker-dec-21-2026",
+     "tier": "research"
+    },
+    {
+     "outlet": "CNN(KEYT 전재)",
+     "title": "High-level military planning is underway for a potential US operation in Cuba, sources say",
+     "titleKo": "소식통 \"쿠바 작전 고위급 군사 계획 진행 중\"",
+     "date": "2026-12-17",
+     "url": "https://keyt.com/politics/cnn-us-politics/2026/12/17/high-level-military-planning-is-underway-for-a-potential-us-operation-in-cuba-sources-say/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Clash Report",
+     "title": "Up to 19 U.S. Air Force Tankers Tracked to Florida as Cuba Tensions Rise",
+     "titleKo": "쿠바 긴장 속 미 공군 급유기 최대 19대 플로리다행 추적",
+     "date": "2026-12-26",
+     "url": "https://clashreport.com/defense/articles/up-to-19-u-s-air-force-tankers-tracked-to-florida-as-cuba-tensions-rise-j3ykvvkt8uk",
+     "tier": "press"
+    },
+    {
+     "outlet": "AFP(자메이카 옵서버 전재)",
+     "title": "US reconnaissance flights near Cuba increased in 2026 — Cuban military",
+     "titleKo": "쿠바군 \"2026년 미 정찰 비행 늘었다\"",
+     "date": "2026-12-17",
+     "url": "https://www.jamaicaobserver.com/2026/12/17/us-reconnaissance-flights-near-cuba-increased-2026-cuban-military/",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(코리아타임스 전재)",
+     "title": "US military is carrying out exercises in the Caribbean Sea near Cuba",
+     "titleKo": "미군, 쿠바 인근 카리브해에서 훈련 중",
+     "date": "2026-12-23",
+     "url": "https://www.koreatimes.co.kr/world/20261223/us-military-is-carrying-out-exercises-in-the-caribbean-sea-near-cuba",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC(호주)",
+     "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+     "titleKo": "트럼프의 '쿠바 접수' 위협 몇 달 뒤 미군 훈련 시작",
+     "date": "2026-12-25",
+     "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Is Trump planning to invade Cuba? What we know",
+     "titleKo": "트럼프는 쿠바 침공을 계획하나? 지금까지 알려진 것",
+     "date": "2026-12-23",
+     "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
+     "tier": "press"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
+     "titleKo": "쿠바 유엔 대사 \"미국의 어떤 군사 위협에도 맞설 준비\"",
+     "date": "2026-12-24",
+     "url": "https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/",
+     "tier": "press"
+    },
+    {
+     "outlet": "EFE(스위스인포 전재)",
+     "title": "Moscú alerta a Washington contra \"medidas precipitadas\" contra Cuba",
+     "titleKo": "모스크바, 쿠바 겨냥 '성급한 조치' 워싱턴에 경고",
+     "date": "2026-12-23",
+     "url": "https://www.swissinfo.ch/spa/mosc%C3%BA-alerta-a-washington-contra-%22medidas-precipitadas%22-contra-cuba/92589080",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Hindu",
+     "title": "China says U.S. should 'cease threats of force' against Cuba",
+     "titleKo": "중국 \"미국은 쿠바에 대한 무력 위협 멈춰야\"",
+     "date": "2026-12-25",
+     "url": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+     "titleKo": "트리니다드토바고, 쿠바와 외교 관계 격하",
+     "date": "2026-12-25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+     "titleKo": "콜롬비아, 쿠바·니카라과와 단교…외교관 출국 명령",
+     "date": "2026-12-15",
+     "url": "https://aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave",
+     "tier": "press"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "\"수주 내 쿠바 군사행동 결정\"…카리브해 전운 고조",
+     "titleKo": "트럼프 쿠바 발언과 미군·쿠바군 움직임 정리",
+     "date": "2026-12-25",
+     "url": "https://www.hankyung.com/article/202612252164i",
+     "tier": "press"
+    },
+    {
+     "outlet": "Verity",
+     "title": "Senate Blocks Cuba War Powers Resolution",
+     "titleKo": "상원, 쿠바 전쟁권한 결의안 51 대 47로 저지",
+     "date": "2026-04-29",
+     "url": "https://www.verity.news/story/2026/senate-blocks-cuba-war-powers-resolution-",
+     "tier": "press"
+    },
+    {
+     "outlet": "YouGov",
+     "title": "Republicans are divided on whether to use the military to take over Cuba and the Panama Canal",
+     "titleKo": "쿠바·파나마운하 군사 장악에 공화당 지지층도 갈려",
+     "date": "2026-08-18",
+     "url": "https://yougov.com/en-us/articles/55392-republicans-divided-whether-use-military-to-take-over-cuba-and-panama-canal-august-14-17-2026-economist-yougov-poll",
+     "tier": "research"
+    },
+    {
+     "outlet": "AP(ABC7 전재)",
+     "title": "A timeline of the US military's buildup and strikes against Venezuela leading to Maduro's capture",
+     "titleKo": "마두로 생포까지 미군 증강과 공격 일지",
+     "date": "2026-01-03",
+     "url": "https://abc7.com/post/nicolas-maduro-venezuela-news-timeline-us-military-buildup-strikes-leading-capture-donald-trump/18347527/",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(News4JAX 전재)",
+     "title": "Trump says Venezuela's airspace should be viewed as closed. It's not clear what that means",
+     "titleKo": "트럼프 \"베네수엘라 영공은 닫힌 것으로 보라\"",
+     "date": "2025-11-29",
+     "url": "https://www.news4jax.com/business/2025/11/29/trump-says-venezuelas-airspace-should-be-viewed-as-closed-its-not-clear-what-that-means/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Military Times",
+     "title": "US military assembles largest force of warships, aircraft in Middle East in decades",
+     "titleKo": "미군, 중동에 수십 년 만의 최대 함정·항공기 집결",
+     "date": "2026-02-26",
+     "url": "https://www.militarytimes.com/news/your-military/2026/02/26/us-military-assembles-largest-force-of-warships-aircraft-in-middle-east-in-decades/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks",
+     "titleKo": "미·이스라엘 이란 폭격: 공격까지의 협상과 위협 일지",
+     "date": "2026-02-28",
+     "url": "https://www.aljazeera.com/news/2026/2/28/us-israel-bomb-iran-a-timeline-of-talks-and-threats-leading-up-to-attacks",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "US orders non-emergency personnel to leave Beirut embassy amid tensions",
+     "titleKo": "미국, 베이루트 대사관 비필수 인력 철수 명령",
+     "date": "2026-02-23",
+     "url": "https://www.aljazeera.com/news/2026/2/23/us-orders-non-emergency-personnel-to-leave-beirut-embassy-amid-tensions",
+     "tier": "press"
+    },
+    {
+     "outlet": "미 국무부",
+     "title": "Cuba Travel Advisory",
+     "titleKo": "쿠바 여행경보(2단계)",
+     "date": "2025-05-07",
+     "url": "https://travel.state.gov/en/international-travel/travel-advisories/cuba.html",
+     "tier": "official"
+    },
+    {
+     "outlet": "Polymarket",
+     "title": "US strike on Cuba by...?",
+     "titleKo": "미국의 쿠바 공격 시점 예측 거래",
+     "date": "2026-12-25",
+     "url": "https://polymarket.com/event/us-strike-on-cuba-by",
+     "tier": "research"
+    },
+    {
+     "outlet": "뉴욕포스트(AOL 전재)",
+     "title": "Mystery Polymarket traders rake in $630K betting on Maduro's fall — just hours before US raid",
+     "titleKo": "마두로 몰락에 걸어 63만 달러 번 익명 이용자들",
+     "date": "2026-01",
+     "url": "https://www.aol.com/news/mystery-polymarket-traders-rake-630k-151223102.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Block",
+     "title": "Fresh accounts netted $1 million on Polymarket hours before US airstrikes on Iran: Bubblemaps",
+     "titleKo": "이란 공습 몇 시간 전 새 계정들이 100만 달러 벌어",
+     "date": "2026-02-28",
+     "url": "https://www.theblock.co/post/391650/fresh-accounts-netted-1-million-on-polymarket",
+     "tier": "press"
+    },
+    {
+     "outlet": "CSIS",
+     "title": "The Next Caribbean Crisis? Assessing U.S. Military Options Toward Cuba",
+     "titleKo": "다음 카리브 위기? 미국의 대쿠바 군사 선택지",
+     "date": "2026-06-03",
+     "url": "https://www.csis.org/analysis/next-caribbean-crisis-assessing-us-military-options-toward-cuba",
+     "tier": "research"
+    },
+    {
+     "outlet": "Atlantic Council",
+     "title": "Why Trump can't count on a Venezuela model for Cuba",
+     "titleKo": "트럼프가 쿠바에 베네수엘라 방식을 기대할 수 없는 이유",
+     "date": "2026-12-23",
+     "url": "https://www.atlanticcouncil.org/dispatches/why-trump-cant-count-on-a-venezuela-model-for-cuba/",
+     "tier": "research"
+    },
+    {
+     "outlet": "뉴스핌",
+     "title": "외교부, 전력난 길어지는 쿠바에 '특별여행주의보' 발령",
+     "titleKo": "외교부, 전력난 길어지는 쿠바에 '특별여행주의보' 발령",
+     "date": "2026-05-19",
+     "url": "https://www.newspim.com/news/view/20260519001366",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(PBS 전재)",
+     "title": "U.S. stocks rebound from sharp losses while oil prices leap on worries about Iran war",
+     "titleKo": "이란 전쟁 걱정에 유가 급등, 미 증시는 낙폭 만회",
+     "date": "2026-03-02",
+     "url": "https://www.pbs.org/newshour/economy/u-s-stocks-rebound-from-sharp-losses-while-oil-prices-leap-on-worries-about-iran-war",
+     "tier": "press"
+    },
+    {
+     "outlet": "CP24(AFP 등)",
+     "title": "Trump says weighing whether Cuba military action necessary: NBC",
+     "titleKo": "트럼프 \"쿠바 군사행동 필요한지 저울질\"",
+     "date": "2026-12-25",
+     "url": "https://www.cp24.com/news/world/2026/12/25/trump-says-weighing-whether-cuba-military-action-necessary-nbc/",
+     "tier": "press"
+    }
+   ],
+   "related": [
+    "2026-12-26-cuba-stocks"
+   ]
+  },
+  {
+   "id": "2026-12-26-cuba-stocks",
+   "kind": "special",
+   "date": "2026-12-26",
+   "period": "",
+   "updated": "",
+   "related": [
+    "2026-12-26-cuba-war-signs"
+   ],
+   "title": "쿠바 긴장에 주식은 움직였나…업종별 등락과 '수혜주'의 실제 성적",
+   "title_en": "Have stocks moved on Cuba? Sector by sector, and how the \"beneficiaries\" really did",
+   "hook": "전쟁 이야기가 나오면 방산주가 오른다고들 한다. 쿠바 작전 계획이 보도된 뒤 방산주는 정말 올랐다. 그런데 그 상승은 쿠바 때문이었을까?",
+   "hook_en": "Talk of war is supposed to lift defence stocks, and they did rise after the Cuba planning was reported. But was Cuba the reason?",
+   "summary": "쿠바 군사 계획이 보도된 뒤(12월 16~24일 종가) 미국 방산주는 8.2% 올랐지만 시장 전체도 6.6% 올라 차이가 작다. 시장을 끌어올린 것은 AI 주식이었다. '쿠바 수혜주'로 꼽힌 종목은 있다. 다만 전쟁이 아니라 쿠바가 개방될 때를 가정한 크루즈·항공·호텔이거나, 다른 전쟁의 경험을 빌려 온 방산주다. 이름이 오른 뒤 성적은 크게 갈렸고, 12월에 쿠바를 이유로 특정 종목을 꼽은 증권사 분석은 찾지 못했다.",
+   "summary_en": "Since the Cuba planning was reported (closes of Dec 16 to 24), US defence stocks have gained 8.2%, but the whole market gained 6.6%, so the gap is small. AI stocks drove the rally. Some stocks have been called Cuba beneficiaries, but they are either cruise, airline and hotel names picked for an opening of Cuba rather than a war, or defence names borrowed from the experience of other wars. Their results since being named vary widely, and we found no brokerage note from December that picked a stock because of Cuba.",
+   "points": [
+    {
+     "h": "방산: 올랐지만 시장보다 조금 더 올랐을 뿐이다",
+     "h_en": "Defence: up, but only slightly more than the market",
+     "body": "CNN이 쿠바 작전 계획을 보도하기 전날인 16일부터 24일까지 미국 방산 상장지수펀드(ETF, 여러 종목을 묶어 주식처럼 사고파는 상품) ITA는 8.2% 올랐다. 록히드마틴은 8.0%, 노스럽그러먼은 7.0%였다. 그러나 같은 기간 S&P500도 6.6% 올랐다. 특히 17일 하루에만 3.2% 뛰었는데, AP는 엔비디아 같은 AI 주식의 급등을 이유로 들었다. 쿠바 관련 보도가 쏟아진 21~24일만 떼어 보면 ITA가 1.6% 올라 시장(+1.1%)을 조금 앞섰다. 쿠바가 조금 보탰을 수는 있지만 주가만으로는 증명할 수 없는 크기다.",
+     "body_en": "From Dec 16, the day before CNN reported the planning, to Dec 24, the US defence fund ITA (an exchange-traded fund, a basket of shares traded like a single stock) rose 8.2%. Lockheed Martin gained 8.0% and Northrop Grumman 7.0%. But the S&P 500 also rose 6.6%. It jumped 3.2% on Dec 17 alone, which AP put down to a surge in AI stocks such as Nvidia. Over Dec 21–24, when Cuba reports came thick and fast, ITA gained 1.6%, a little ahead of the market's +1.1%. Cuba may have helped a little, but the gap is too small for prices alone to prove it.",
+     "src": [
+      1,
+      0,
+      6
+     ]
+    },
+    {
+     "h": "크루즈: 한 주 안에서 방향이 바뀌었다",
+     "h_en": "Cruise lines: a change of direction within a week",
+     "body": "쿠바 앞바다를 지나는 크루즈 회사는 긴장이 커지면 손해를 볼 수 있는 업종이다. 3사 평균은 21~24일에 2.9% 내려, 오르던 시장과 반대로 갔다. 다만 카니발은 바로 전 18일에 6.5% 올랐고, 그 이유로는 고객이 미리 낸 돈이 사상 최대인 77억 달러라는 실적이 꼽혔다. 급등 뒤에 팔려는 사람이 많았을 수도 있어, 하락을 모두 쿠바 탓으로 돌리기는 어렵다.",
+     "body_en": "Cruise companies sail the waters around Cuba and stand to lose if tension grows. The three majors fell 2.9% on average over Dec 21–24, against a rising market. But Carnival had jumped 6.5% on Dec 18, a move credited to record customer deposits of $7.7 billion. Some investors may simply have been selling after that jump, so the fall cannot all be blamed on Cuba.",
+     "src": [
+      3,
+      8,
+      0
+     ]
+    },
+    {
+     "h": "'수혜주'로 꼽힌 종목은 두 부류다",
+     "h_en": "The \"beneficiaries\" come in two groups",
+     "body": "첫째는 쿠바가 열릴 때의 수혜주다. 벤징가는 2월 카니발·로열캐리비안·노르웨지안을, US뉴스는 4월 코파항공·아메리칸항공·메리어트·에어비앤비 등을 꼽았다. 미국인의 쿠바 여행이 풀리면 손님이 늘어난다는 논리라서, 전쟁이 나면 오히려 먼저 타격을 받을 수 있는 종목들이다. 둘째는 전쟁 수혜주다. 국내 매체 더커넥트머니는 5월 '미국이 쿠바를 공격한다면'이라는 가정 아래 한화에어로스페이스·LIG넥스원·현대로템·KAI를 먼저 꼽았고, 쿠바의 니켈 생산이 막힐 때를 가정해 포스코홀딩스도 들었다. 이 매체도 쿠바는 산유국이 아니고 군사력이 약해 이란 때보다 상승 폭이 작거나 기간이 짧을 수 있다고 했다.",
+     "body_en": "The first group would gain if Cuba opened up. Benzinga named Carnival, Royal Caribbean and Norwegian in February; US News listed Copa, American Airlines, Marriott and Airbnb among others in April. The logic is that more Americans would travel to Cuba, so these same stocks could be the first hurt by a war. The second group is the war trade. In May the Korean outlet The Connect Money, imagining a US attack on Cuba, put Hanwha Aerospace, LIG Nex1, Hyundai Rotem and KAI first, and added POSCO Holdings in case Cuban nickel output was cut off. It also said gains could be smaller or shorter than in the Iran war, because Cuba is not an oil producer and its military is weak.",
+     "src": [
+      14,
+      15,
+      16
+     ]
+    },
+    {
+     "h": "이름이 오른 뒤의 성적은 제각각이었다",
+     "h_en": "Results since being named are all over the place",
+     "body": "코파항공은 거론된 뒤 34.5%, 에어비앤비는 43.2% 올라 시장(+9.0%)을 크게 앞섰다. 반대로 노르웨지안은 20.9% 내렸다. 국내 종목은 모두 내렸다. 한화에어로스페이스가 41.1%, 현대로템이 65.9% 떨어졌는데, 같은 기간 코스피도 34.8% 내렸으니 시장 전체의 급락이 겹친 결과다. 쿠바는 아직 열리지도, 공격받지도 않았다. 따라서 이 숫자는 쿠바 전망이 맞았는지를 보여 주지 않고, 각 회사의 실적과 시장 흐름이 훨씬 크게 작용했다는 점을 보여 준다.",
+     "body_en": "Copa has gained 34.5% and Airbnb 43.2% since being named, far ahead of the market's +9.0%. Norwegian, by contrast, has lost 20.9%. Every Korean name fell: Hanwha Aerospace by 41.1% and Hyundai Rotem by 65.9%, though the KOSPI itself lost 34.8%, so a market-wide slump is part of the story. Cuba has neither opened nor been attacked. These figures therefore do not test the Cuba call; they show that company results and the wider market mattered far more.",
+     "src": [
+      3,
+      0,
+      4
+     ]
+    },
+    {
+     "h": "쿠바에 직접 걸린 회사는 오히려 무너졌다",
+     "h_en": "Companies directly exposed to Cuba have crumbled",
+     "body": "쿠바에서 실제로 사업을 하던 상장사는 압박의 피해자였다. 쿠바 정부와 니켈 광산을 함께 운영해 온 캐나다 셰릿은 연료난으로 2월에 생산이 멈췄고, 5월 미국이 합작사를 제재하자 직접 참여도 중단했다. 3분기 니켈 생산은 0이다. 주가는 0.20캐나다달러로 21일 이후에만 13.0% 떨어졌는데, 워낙 싼 주식이라 1센트만 움직여도 약 5%가 바뀐다. 쿠바 부동산에 투자하던 펀드 CEIBA는 7월 미국 제재 명단에 올라 거래가 정지됐다.",
+     "body_en": "Listed companies that really operate in Cuba have been casualties of the pressure. Canada's Sherritt, which runs a nickel mine jointly with the Cuban state, saw output stop in February for lack of fuel, and suspended its direct participation in May after Washington sanctioned the venture. Third-quarter nickel output was zero. The shares, at C$0.20, are down 13.0% since Dec 21 alone, though at that price a single cent is about 5%. CEIBA, a fund invested in Cuban property, was suspended from trading in July after being put on the US sanctions list.",
+     "src": [
+      5,
+      19,
+      18,
+      20
+     ]
+    }
+   ],
+   "why": [
+    {
+     "h": "베네수엘라 때는 석유, 이란 때는 방산이 먼저 뛰었다",
+     "h_en": "Venezuela lifted oil first, Iran lifted defence",
+     "body": "첫 거래일의 반응은 그 나라가 무엇을 가졌는지에 따라 달랐다. 마두로 생포 뒤 첫 거래일인 1월 5일에는 유전 장비·시추 회사 SLB가 9.0%, 셰브론이 5.1% 올랐다. 트럼프 대통령이 미국 석유회사가 베네수엘라 시설을 다시 짓는다고 했기 때문이다. 이란 공습 뒤 첫 거래일인 3월 2일에는 노스럽그러먼이 6.0% 오르고, 유가 급등으로 연료비 부담이 커진 크루즈 3사는 평균 7.1% 떨어졌다. 쿠바는 수출할 석유가 없으므로 두 경우의 석유주 급등을 그대로 기대할 근거는 약하다.",
+     "body_en": "The first-day reaction depended on what each country had. On Jan 5, the first session after Maduro's capture, oilfield services firm SLB rose 9.0% and Chevron 5.1%, after Trump said US oil companies would rebuild Venezuela's facilities. On Mar 2, the first session after the strikes on Iran, Northrop Grumman gained 6.0%, while the three cruise lines fell 7.1% on average as soaring oil raised their fuel bills. Cuba has no oil to export, so there is little reason to expect the same jump in oil stocks.",
+     "src": [
+      11,
+      12,
+      13,
+      3
+     ]
+    },
+    {
+     "h": "방산주의 첫날 상승은 오래가지 않기도 했다",
+     "h_en": "A first-day defence rally does not always last",
+     "body": "미국 방산 ETF는 이란 공습 첫날 2.8% 올랐지만 3월 말에는 공습 전보다 10.2% 낮은 자리로 내려앉았다. 같은 기간 S&P500(−5.1%)보다도 나빴다. 베네수엘라 때는 달랐다. 한 달 뒤에도 5.6% 오른 상태로 시장(+0.9%)을 앞섰다. 두 번의 사례로 규칙을 만들 수는 없지만, '전쟁이면 방산주'가 늘 맞지는 않았다는 점은 분명하다.",
+     "body_en": "The US defence fund rose 2.8% on the first day after the Iran strikes, but by the end of March it stood 10.2% below its pre-strike level, worse than the S&P 500 (−5.1%). Venezuela went the other way: a month later the fund was up 5.6%, ahead of the market (+0.9%). Two cases do not make a rule, but \"war means buy defence\" plainly has not always held.",
+     "src": [
+      1,
+      0
+     ]
+    },
+    {
+     "h": "시장은 아직 쿠바 전쟁을 크게 걱정하지 않는다",
+     "h_en": "Markets are not yet very worried about a Cuban war",
+     "body": "투자자의 불안을 재는 변동성 지수(VIX)는 24일 14.82로, 16일보다 37.7% 낮다. 전쟁을 두려워할 때 오르는 금값도 0.2% 올라 거의 그대로다. 다만 24일은 거래 시간이 짧았고 25일은 휴장이었다. 트럼프 대통령의 \"몇 주 안\" 발언과 미 군함 포착 소식에 시장이 제대로 반응할 첫 기회는 28일이다.",
+     "body_en": "The VIX, which gauges investor anxiety, closed at 14.82 on Dec 24, 37.7% below its Dec 16 level. Gold, which tends to rise when war is feared, barely moved (up 0.2%). But Dec 24 was a shortened session and Dec 25 a holiday. The first full chance for markets to respond to Trump's \"couple of weeks\" remark and the warship sighting is Dec 28.",
+     "src": [
+      7,
+      0
+     ]
+    }
+   ],
+   "korea": [
+    {
+     "h": "국내 방산주도 올랐지만 언론이 든 이유는 쿠바가 아니다",
+     "h_en": "Korean defence stocks rose too, but the press did not cite Cuba",
+     "body": "16~24일 한화에어로스페이스는 12.5%, KAI는 10.5% 올라 코스피(+4.1%)를 앞섰다. 그러나 한국경제는 22일 방산주 강세의 이유로 내년 수주 회복 기대와 저가 매수를 들었고, 세계일보는 21일 한미 정상회담에서 확인된 조선·방산·원전 협력 기대를 들었다. 두 기사 모두 쿠바를 언급하지 않았다.",
+     "body_en": "Over Dec 16–24 Hanwha Aerospace gained 12.5% and KAI 10.5%, ahead of the KOSPI (+4.1%). But on Dec 22 the Korea Economic Daily credited hopes of an order recovery next year and bargain hunting, and on Dec 21 the Segye Ilbo credited shipbuilding, defence and nuclear cooperation affirmed at the Korea–US summit. Neither article mentioned Cuba.",
+     "src": [
+      4,
+      9,
+      10
+     ]
+    },
+    {
+     "h": "이란 때 한국은 방산만 웃고 시장은 크게 흔들렸다",
+     "h_en": "In the Iran war, Korean defence won while the market sank",
+     "body": "3월 3일 이란 공습 뒤 처음 열린 국내 증시에서 LIG넥스원은 29.9%, 한화에어로스페이스는 19.8% 올랐지만 코스피는 7.2% 떨어졌다. 삼성전자와 현대차는 10% 안팎 떨어졌다. 한국은 원유의 상당 부분을 중동에서 들여오는데, 쿠바는 한국의 에너지 수입로에 있지 않아 같은 크기의 충격을 줄 직접 경로는 약하다. 남는 변수는 미국이 쿠바와 중동에서 동시에 싸울 때의 불안과, 그때 유가가 어떻게 움직이느냐다.",
+     "body_en": "On Mar 3, the first Korean session after the strikes on Iran, LIG Nex1 rose 29.9% and Hanwha Aerospace 19.8%, but the KOSPI fell 7.2%. Samsung Electronics and Hyundai Motor fell by around 10%. Korea buys much of its crude from the Middle East, whereas Cuba does not sit on its energy routes, so there is no strong direct channel for a shock of that size. What remains is the anxiety of the US fighting in Cuba and the Middle East at once, and what oil would do then.",
+     "src": [
+      17,
+      4
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "데이비드 옥슬리(캐피털이코노믹스)",
+     "who_en": "David Oxley (Capital Economics)",
+     "kind": "평가",
+     "kind_en": "Assessment",
+     "text": "마두로 생포 직후 석유주가 뛰었지만, 베네수엘라 에너지에 투자할 사업적 근거는 \"의문스럽다\"고 했다. 군사작전 직후의 주가와 실제 사업성은 다르다는 지적이다.",
+     "text_en": "As oil stocks jumped after Maduro's capture, he called the business case for investing in Venezuelan energy \"questionable\". The price reaction to a military operation and the actual business are different things.",
+     "src": [
+      11
+     ]
+    },
+    {
+     "who": "다라 토머스(벤징가 기자)",
+     "who_en": "Daragh Thomas (Benzinga)",
+     "kind": "전망",
+     "kind_en": "Outlook",
+     "text": "쿠바가 다시 문을 열면 크루즈 3사에 \"의미 있는 시장 촉매\"가 될 수 있다고 봤다. 전쟁이 아니라 정권 교체와 개방을 전제로 한 전망이다.",
+     "text_en": "A Cuba reopened for business \"could represent a significant market catalyst\" for the three cruise lines. The premise is political change and opening, not war.",
+     "src": [
+      14
+     ]
+    },
+    {
+     "who": "강태호(DS투자증권)",
+     "who_en": "Kang Tae-ho (DS Investment & Securities)",
+     "kind": "평가",
+     "kind_en": "Assessment",
+     "text": "5월 방산주 가운데 한화에어로스페이스를 가장 유망하게 꼽았다. 근거는 쿠바가 아니라 천무·K9 등 약 40조 원 규모의 잠재 수주와 해외 생산 거점이었다.",
+     "text_en": "In May he made Hanwha Aerospace his top defence pick. The reason was not Cuba but roughly 40 trillion won in potential orders for systems such as the Chunmoo and K9, plus overseas production bases.",
+     "src": [
+      17
+     ]
+    }
+   ],
+   "watch": [
+    {
+     "date": "2026-12-28",
+     "text": "연휴 뒤 한국·미국 증시가 다시 열린다. 24~25일 나온 쿠바 소식에 방산·크루즈 주가가 시장과 다르게 움직이는지 볼 첫 거래일이다.",
+     "text_en": "Korean and US markets reopen after the holiday: the first session to show whether defence and cruise stocks part ways with the market on the Dec 24–25 Cuba news."
+    },
+    {
+     "date": "2026-12-29",
+     "text": "셰릿 주주총회. 이사회는 쿠바 합작 사업을 다시 시작할지 검토하고 있다.",
+     "text_en": "Sherritt's shareholder meeting. Its board is evaluating a restart of the Cuban joint ventures."
+    }
+   ],
+   "open": [
+    "12월에 쿠바 군사행동을 이유로 특정 종목의 목표가나 투자의견을 바꾼 증권사 보고서는 공개된 자료에서 찾지 못했다. 유료 보고서에는 있을 수 있다.",
+    "방산주가 시장보다 1~2%포인트 더 오른 것이 쿠바 때문인지, 미국 국방예산과 이란 문제 때문인지는 주가만으로 나눌 수 없다."
+   ],
+   "open_en": [
+    "We found no public brokerage report from December that changed a target price or rating because of possible action in Cuba. Paid research may contain some.",
+    "Prices alone cannot tell whether defence's extra one to two percentage points came from Cuba, the US defence budget or Iran."
+   ],
+   "countries": [
+    "CU",
+    "US",
+    "KR"
+   ],
+   "method": "등락률은 야후파이낸스 일별 종가로 직접 계산했고, 오른 이유는 그날의 통신사·경제지 보도에서 확인했다. '수혜주'는 이름을 처음 꼽은 기사와 날짜를 찾아 그날 종가와 비교했다.",
+   "method_en": "Percentage moves were calculated from Yahoo Finance daily closes; reasons come from wire and business press reports of the day. For each \"beneficiary\" we found the article that named it and compared prices from that day's close.",
+   "figures": [
+    {
+     "id": "dec",
+     "kind": "line",
+     "after": [
+      "points",
+      0
+     ],
+     "title": "12월 업종별 주가 (16일=100)",
+     "title_en": "Sector prices in December (Dec 16 = 100)",
+     "caption": "쿠바 작전 계획 보도(17일) 뒤 방산은 시장과 거의 나란히 움직였다. 크루즈는 18일 급등한 뒤 내려왔다.",
+     "caption_en": "After the planning report on Dec 17, defence moved almost in step with the market. Cruise lines jumped on Dec 18, then slipped.",
+     "unit": "지수",
+     "unit_en": "Index",
+     "series": [
+      {
+       "name": "S&P500",
+       "name_en": "S&P 500",
+       "points": [
+        [
+         "2026-12-01",
+         106.2
+        ],
+        [
+         "2026-12-02",
+         106.1
+        ],
+        [
+         "2026-12-03",
+         106.2
+        ],
+        [
+         "2026-12-04",
+         104.6
+        ],
+        [
+         "2026-12-07",
+         103.6
+        ],
+        [
+         "2026-12-08",
+         104.1
+        ],
+        [
+         "2026-12-09",
+         104.1
+        ],
+        [
+         "2026-12-10",
+         101.0
+        ],
+        [
+         "2026-12-11",
+         101.3
+        ],
+        [
+         "2026-12-14",
+         100.2
+        ],
+        [
+         "2026-12-15",
+         98.8
+        ],
+        [
+         "2026-12-16",
+         100.0
+        ],
+        [
+         "2026-12-17",
+         103.2
+        ],
+        [
+         "2026-12-18",
+         104.7
+        ],
+        [
+         "2026-12-21",
+         105.4
+        ],
+        [
+         "2026-12-22",
+         104.9
+        ],
+        [
+         "2026-12-23",
+         105.8
+        ],
+        [
+         "2026-12-24",
+         106.6
+        ]
+       ]
+      },
+      {
+       "name": "방산(ITA)",
+       "name_en": "Defence (ITA)",
+       "points": [
+        [
+         "2026-12-01",
+         102.9
+        ],
+        [
+         "2026-12-02",
+         103.7
+        ],
+        [
+         "2026-12-03",
+         105.2
+        ],
+        [
+         "2026-12-04",
+         104.3
+        ],
+        [
+         "2026-12-07",
+         102.6
+        ],
+        [
+         "2026-12-08",
+         103.4
+        ],
+        [
+         "2026-12-09",
+         105.5
+        ],
+        [
+         "2026-12-10",
+         103.3
+        ],
+        [
+         "2026-12-11",
+         104.6
+        ],
+        [
+         "2026-12-14",
+         103.8
+        ],
+        [
+         "2026-12-15",
+         101.6
+        ],
+        [
+         "2026-12-16",
+         100.0
+        ],
+        [
+         "2026-12-17",
+         102.0
+        ],
+        [
+         "2026-12-18",
+         104.5
+        ],
+        [
+         "2026-12-21",
+         106.5
+        ],
+        [
+         "2026-12-22",
+         106.0
+        ],
+        [
+         "2026-12-23",
+         107.4
+        ],
+        [
+         "2026-12-24",
+         108.2
+        ]
+       ]
+      },
+      {
+       "name": "크루즈 3사 평균",
+       "name_en": "Cruise lines (average)",
+       "points": [
+        [
+         "2026-12-01",
+         106.3
+        ],
+        [
+         "2026-12-02",
+         105.7
+        ],
+        [
+         "2026-12-03",
+         106.1
+        ],
+        [
+         "2026-12-04",
+         104.4
+        ],
+        [
+         "2026-12-07",
+         102.4
+        ],
+        [
+         "2026-12-08",
+         103.5
+        ],
+        [
+         "2026-12-09",
+         106.8
+        ],
+        [
+         "2026-12-10",
+         104.3
+        ],
+        [
+         "2026-12-11",
+         105.9
+        ],
+        [
+         "2026-12-14",
+         101.4
+        ],
+        [
+         "2026-12-15",
+         99.7
+        ],
+        [
+         "2026-12-16",
+         100.0
+        ],
+        [
+         "2026-12-17",
+         101.6
+        ],
+        [
+         "2026-12-18",
+         108.1
+        ],
+        [
+         "2026-12-21",
+         106.7
+        ],
+        [
+         "2026-12-22",
+         103.4
+        ],
+        [
+         "2026-12-23",
+         103.5
+        ],
+        [
+         "2026-12-24",
+         103.6
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      [
+       "2026-12-17",
+       "CNN 보도"
+      ]
+     ],
+     "src": [
+      [
+       "Yahoo Finance · ^GSPC",
+       "S&P 500 (^GSPC) historical prices (S&P500 일별 종가) · 2026-12-24",
+       "https://finance.yahoo.com/quote/%5EGSPC/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · ITA",
+       "iShares U.S. Aerospace & Defense ETF (ITA) historical prices (미국 항공우주·방산 ETF 일별 종가) · 2026-12-24",
+       "https://finance.yahoo.com/quote/ITA/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · CCL",
+       "Carnival (CCL) historical prices (카니발 일별 종가(로열캐리비안·노르웨지안도 같은 곳에서 확인)) · 2026-12-24",
+       "https://finance.yahoo.com/quote/CCL/history/",
+       "press"
+      ]
+     ]
+    },
+    {
+     "id": "sector",
+     "kind": "table",
+     "after": [
+      "why",
+      0
+     ],
+     "title": "세 나라 때 업종별 등락률",
+     "title_en": "Sector moves in the three cases",
+     "caption": "쿠바는 16일·21일 종가에서 24일 종가까지, 베네수엘라와 이란은 공격 직전 종가와 비교했다. 한국은 3월 2일이 휴장이라 이란 첫날을 3월 3일로 잡았다. 여러 종목을 묶은 칸은 단순 평균이다.",
+     "caption_en": "Cuba: from the Dec 16 and Dec 21 closes to Dec 24. Venezuela and Iran: against the last close before the attack. Korea was closed on Mar 2, so its first Iran day is Mar 3. Grouped rows are simple averages.",
+     "cols": [
+      "업종",
+      "쿠바 16~24일",
+      "쿠바 21~24일",
+      "베네수엘라 첫날",
+      "베네수엘라 한 달",
+      "이란 첫날",
+      "이란 한 달"
+     ],
+     "cols_en": [
+      "Sector",
+      "Cuba, Dec 16–24",
+      "Cuba, Dec 21–24",
+      "Venezuela, day one",
+      "Venezuela, one month",
+      "Iran, day one",
+      "Iran, one month"
+     ],
+     "rows": [
+      [
+       "시장 전체(S&P500)",
+       "+6.6%",
+       "+1.1%",
+       "+0.6%",
+       "+0.9%",
+       "0.0%",
+       "−5.1%"
+      ],
+      [
+       "미국 방산(ITA)",
+       "+8.2%",
+       "+1.6%",
+       "+2.0%",
+       "+5.6%",
+       "+2.8%",
+       "−10.2%"
+      ],
+      [
+       "에너지(XLE)",
+       "+8.6%",
+       "+2.5%",
+       "+2.7%",
+       "+13.2%",
+       "+2.0%",
+       "+9.5%"
+      ],
+      [
+       "유전 서비스(SLB·핼리버턴)",
+       "+12.1%",
+       "+3.0%",
+       "+8.4%",
+       "+19.1%",
+       "−0.1%",
+       "+4.2%"
+      ],
+      [
+       "크루즈 3사",
+       "+3.6%",
+       "−2.9%",
+       "0.0%",
+       "+5.8%",
+       "−7.1%",
+       "−18.0%"
+      ],
+      [
+       "항공사(JETS)",
+       "+3.3%",
+       "+0.9%",
+       "+2.5%",
+       "+3.7%",
+       "−2.6%",
+       "−13.4%"
+      ],
+      [
+       "코스피",
+       "+4.1%",
+       "−0.8%",
+       "+3.4%",
+       "+22.7%",
+       "−7.2%",
+       "−19.1%"
+      ],
+      [
+       "한국 방산 5사",
+       "+8.3%",
+       "+4.1%",
+       "+5.6%",
+       "+42.8%",
+       "+18.0%",
+       "−3.1%"
+      ]
+     ],
+     "rows_en": [
+      [
+       "Whole market (S&P 500)",
+       "+6.6%",
+       "+1.1%",
+       "+0.6%",
+       "+0.9%",
+       "0.0%",
+       "−5.1%"
+      ],
+      [
+       "US defence (ITA)",
+       "+8.2%",
+       "+1.6%",
+       "+2.0%",
+       "+5.6%",
+       "+2.8%",
+       "−10.2%"
+      ],
+      [
+       "Energy (XLE)",
+       "+8.6%",
+       "+2.5%",
+       "+2.7%",
+       "+13.2%",
+       "+2.0%",
+       "+9.5%"
+      ],
+      [
+       "Oilfield services (SLB, Halliburton)",
+       "+12.1%",
+       "+3.0%",
+       "+8.4%",
+       "+19.1%",
+       "−0.1%",
+       "+4.2%"
+      ],
+      [
+       "Three cruise lines",
+       "+3.6%",
+       "−2.9%",
+       "0.0%",
+       "+5.8%",
+       "−7.1%",
+       "−18.0%"
+      ],
+      [
+       "Airlines (JETS)",
+       "+3.3%",
+       "+0.9%",
+       "+2.5%",
+       "+3.7%",
+       "−2.6%",
+       "−13.4%"
+      ],
+      [
+       "KOSPI",
+       "+4.1%",
+       "−0.8%",
+       "+3.4%",
+       "+22.7%",
+       "−7.2%",
+       "−19.1%"
+      ],
+      [
+       "Five Korean defence firms",
+       "+8.3%",
+       "+4.1%",
+       "+5.6%",
+       "+42.8%",
+       "+18.0%",
+       "−3.1%"
+      ]
+     ],
+     "src": [
+      [
+       "Yahoo Finance · ^GSPC",
+       "S&P 500 (^GSPC) historical prices (S&P500 일별 종가) · 2026-12-24",
+       "https://finance.yahoo.com/quote/%5EGSPC/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · ITA",
+       "iShares U.S. Aerospace & Defense ETF (ITA) historical prices (미국 항공우주·방산 ETF 일별 종가) · 2026-12-24",
+       "https://finance.yahoo.com/quote/ITA/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · XLE",
+       "Energy Select Sector SPDR (XLE) historical prices (미국 에너지 업종 ETF 일별 종가) · 2026-12-24",
+       "https://finance.yahoo.com/quote/XLE/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · CCL",
+       "Carnival (CCL) historical prices (카니발 일별 종가(로열캐리비안·노르웨지안도 같은 곳에서 확인)) · 2026-12-24",
+       "https://finance.yahoo.com/quote/CCL/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · 012450.KS",
+       "Hanwha Aerospace (012450.KS) historical prices (한화에어로스페이스 일별 종가(국내 다른 종목과 코스피도 같은 곳에서 확인)) · 2026-12-24",
+       "https://finance.yahoo.com/quote/012450.KS/history/",
+       "press"
+      ]
+     ]
+    },
+    {
+     "id": "names",
+     "kind": "table",
+     "after": [
+      "points",
+      3
+     ],
+     "title": "'쿠바 수혜주'로 꼽힌 종목의 성적표",
+     "title_en": "Scorecard of the \"Cuba beneficiaries\"",
+     "caption": "꼽힌 날 종가부터 12월 24일까지. 괄호는 같은 기간 S&P500(미국 종목)·코스피(국내 종목).",
+     "caption_en": "From the close on the day named to Dec 24. In brackets, the S&P 500 (US names) or KOSPI (Korean names) over the same period.",
+     "cols": [
+      "종목",
+      "누가 언제",
+      "이유",
+      "꼽힌 뒤 주가",
+      "12월 16~24일"
+     ],
+     "cols_en": [
+      "Stock",
+      "Named by",
+      "Reason",
+      "Since named",
+      "Dec 16–24"
+     ],
+     "rows": [
+      [
+       "카니발",
+       "벤징가, 2월 6일",
+       "쿠바 개방 때 새 기항지",
+       "−10.2% (지수 +7.2%)",
+       "+6.4%"
+      ],
+      [
+       "로열캐리비안",
+       "벤징가, 2월 6일",
+       "쿠바 개방 때 새 기항지",
+       "−11.1% (지수 +7.2%)",
+       "+1.1%"
+      ],
+      [
+       "노르웨지안",
+       "벤징가, 2월 6일",
+       "쿠바 개방 때 새 기항지",
+       "−20.9% (지수 +7.2%)",
+       "+3.2%"
+      ],
+      [
+       "코파항공",
+       "US뉴스, 4월 10일",
+       "중남미 환승 노선",
+       "+34.5% (지수 +9.0%)",
+       "+3.6%"
+      ],
+      [
+       "아메리칸항공",
+       "US뉴스, 4월 10일",
+       "미국~쿠바 항공편의 약 77%",
+       "+8.8% (지수 +9.0%)",
+       "+2.6%"
+      ],
+      [
+       "메리어트",
+       "US뉴스, 4월 10일",
+       "호텔 수요",
+       "+13.9% (지수 +9.0%)",
+       "+1.9%"
+      ],
+      [
+       "에어비앤비",
+       "US뉴스, 4월 10일",
+       "민박 수요",
+       "+43.2% (지수 +9.0%)",
+       "+1.3%"
+      ],
+      [
+       "한화에어로스페이스",
+       "더커넥트머니, 5월 26일",
+       "전쟁 때 방산 강세",
+       "−41.1% (지수 −34.8%)",
+       "+12.5%"
+      ],
+      [
+       "LIG D&A(옛 LIG넥스원)",
+       "더커넥트머니, 5월 26일",
+       "전쟁 때 방산 강세",
+       "−52.8% (지수 −34.8%)",
+       "+7.6%"
+      ],
+      [
+       "현대로템",
+       "더커넥트머니, 5월 26일",
+       "전쟁 때 방산 강세",
+       "−65.9% (지수 −34.8%)",
+       "+7.2%"
+      ],
+      [
+       "한국항공우주(KAI)",
+       "더커넥트머니, 5월 26일",
+       "전쟁 때 방산 강세",
+       "−36.3% (지수 −34.8%)",
+       "+10.5%"
+      ],
+      [
+       "포스코홀딩스",
+       "더커넥트머니, 5월 26일",
+       "쿠바산 니켈이 막히면 값 상승",
+       "−37.1% (지수 −34.8%)",
+       "+1.8%"
+      ]
+     ],
+     "rows_en": [
+      [
+       "Carnival",
+       "Benzinga, Feb 6",
+       "New ports if Cuba opens",
+       "−10.2% (index +7.2%)",
+       "+6.4%"
+      ],
+      [
+       "Royal Caribbean",
+       "Benzinga, Feb 6",
+       "New ports if Cuba opens",
+       "−11.1% (index +7.2%)",
+       "+1.1%"
+      ],
+      [
+       "Norwegian",
+       "Benzinga, Feb 6",
+       "New ports if Cuba opens",
+       "−20.9% (index +7.2%)",
+       "+3.2%"
+      ],
+      [
+       "Copa Holdings",
+       "US News, Apr 10",
+       "Latin American hub",
+       "+34.5% (index +9.0%)",
+       "+3.6%"
+      ],
+      [
+       "American Airlines",
+       "US News, Apr 10",
+       "About 77% of US–Cuba flights",
+       "+8.8% (index +9.0%)",
+       "+2.6%"
+      ],
+      [
+       "Marriott",
+       "US News, Apr 10",
+       "Hotel demand",
+       "+13.9% (index +9.0%)",
+       "+1.9%"
+      ],
+      [
+       "Airbnb",
+       "US News, Apr 10",
+       "Home-stay demand",
+       "+43.2% (index +9.0%)",
+       "+1.3%"
+      ],
+      [
+       "Hanwha Aerospace",
+       "The Connect Money, May 26",
+       "Defence rally in war",
+       "−41.1% (index −34.8%)",
+       "+12.5%"
+      ],
+      [
+       "LIG D&A (formerly LIG Nex1)",
+       "The Connect Money, May 26",
+       "Defence rally in war",
+       "−52.8% (index −34.8%)",
+       "+7.6%"
+      ],
+      [
+       "Hyundai Rotem",
+       "The Connect Money, May 26",
+       "Defence rally in war",
+       "−65.9% (index −34.8%)",
+       "+7.2%"
+      ],
+      [
+       "Korea Aerospace Industries",
+       "The Connect Money, May 26",
+       "Defence rally in war",
+       "−36.3% (index −34.8%)",
+       "+10.5%"
+      ],
+      [
+       "POSCO Holdings",
+       "The Connect Money, May 26",
+       "Nickel price if Cuban supply is cut",
+       "−37.1% (index −34.8%)",
+       "+1.8%"
+      ]
+     ],
+     "src": [
+      [
+       "벤징가",
+       "Polymarket Shows 55% Odds Cuba's Díaz-Canel Is Out By Year-End; What It Could Mean For NCLH, RCL, CCL (디아스카넬 연내 퇴진 확률 55%…크루즈 3사에 주는 의미) · 2026-02-06",
+       "https://www.benzinga.com/markets/prediction-markets/26/02/50449752/polymarket-55-percent-odds-cuba-diaz-canel-out-by-year-end",
+       "press"
+      ],
+      [
+       "US뉴스(WTOP 전재)",
+       "7 Great Ways to Invest in Cuba (쿠바에 투자하는 7가지 방법) · 2026-04-10",
+       "https://wtop.com/news/2026/04/7-great-ways-to-invest-in-cuba-2/",
+       "press"
+      ],
+      [
+       "더커넥트머니",
+       "[IF Investment Strategy] If the U.S. Attacks Cuba ([IF 투자전략] 미국이 쿠바를 공격한다면) · 2026-05-26",
+       "https://www.theconnectmoney.com/en-us/articles/4163",
+       "press"
+      ],
+      [
+       "Yahoo Finance · ^GSPC",
+       "S&P 500 (^GSPC) historical prices (S&P500 일별 종가) · 2026-12-24",
+       "https://finance.yahoo.com/quote/%5EGSPC/history/",
+       "press"
+      ],
+      [
+       "Yahoo Finance · 012450.KS",
+       "Hanwha Aerospace (012450.KS) historical prices (한화에어로스페이스 일별 종가(국내 다른 종목과 코스피도 같은 곳에서 확인)) · 2026-12-24",
+       "https://finance.yahoo.com/quote/012450.KS/history/",
+       "press"
+      ]
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "outlet": "Yahoo Finance · ^GSPC",
+     "title": "S&P 500 (^GSPC) historical prices",
+     "titleKo": "S&P500 일별 종가",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC/history/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Yahoo Finance · ITA",
+     "title": "iShares U.S. Aerospace & Defense ETF (ITA) historical prices",
+     "titleKo": "미국 항공우주·방산 ETF 일별 종가",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/quote/ITA/history/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Yahoo Finance · XLE",
+     "title": "Energy Select Sector SPDR (XLE) historical prices",
+     "titleKo": "미국 에너지 업종 ETF 일별 종가",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/quote/XLE/history/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Yahoo Finance · CCL",
+     "title": "Carnival (CCL) historical prices",
+     "titleKo": "카니발 일별 종가(로열캐리비안·노르웨지안도 같은 곳에서 확인)",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/quote/CCL/history/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Yahoo Finance · 012450.KS",
+     "title": "Hanwha Aerospace (012450.KS) historical prices",
+     "titleKo": "한화에어로스페이스 일별 종가(국내 다른 종목과 코스피도 같은 곳에서 확인)",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/quote/012450.KS/history/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Yahoo Finance · S.TO",
+     "title": "Sherritt International (S.TO) historical prices",
+     "titleKo": "셰릿 일별 종가",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/quote/S.TO/history/",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(코리아타임스 전재)",
+     "title": "S&P 500 nears one of year's best days as Nvidia, other AI stocks rally",
+     "titleKo": "엔비디아 등 AI주 급등에 S&P500 올해 손꼽히는 상승",
+     "date": "2026-12-17",
+     "url": "https://koreatimes.co.kr/world/20261218/sp-500-nears-one-of-years-best-days-as-nvidia-other-ai-stocks-rally",
+     "tier": "press"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "title": "Stock market today: Dow, S&P 500 enjoy second straight weekly gain, Nasdaq rises as tech optimism fuels Santa Claus rally",
+     "titleKo": "12월 24일 미국 증시",
+     "date": "2026-12-24",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "24/7 Wall St.",
+     "title": "Carnival Stock Jumps 6.5% as Customer Deposits Hit a Record $7.7 Billion",
+     "titleKo": "카니발, 선수금 사상 최대에 6.5% 급등",
+     "date": "2026-12-20",
+     "url": "https://247wallst.com/investing/2026/12/20/carnival-stock-jumps-6-5-as-customer-deposits-hit-a-record-7-7-billion",
+     "tier": "press"
+    },
+    {
+     "outlet": "한국경제",
+     "title": "K방산주 이틀 연속 강세…\"내년 빅4 수주 150% 증가\"",
+     "titleKo": "K방산주 이틀 연속 강세…\"내년 빅4 수주 150% 증가\"",
+     "date": "2026-12-22",
+     "url": "https://www.hankyung.com/article/202612225695i",
+     "tier": "press"
+    },
+    {
+     "outlet": "세계일보",
+     "title": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩'",
+     "titleKo": "마스가에 핵잠·원전까지…한미정상회담 수혜주 '들썩'",
+     "date": "2026-12-21",
+     "url": "https://www.segye.com/newsView/20261221503683",
+     "tier": "press"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Oil company stock prices rise after U.S. capture of Venezuelan President Maduro",
+     "titleKo": "마두로 생포 뒤 석유회사 주가 상승",
+     "date": "2026-01-05",
+     "url": "https://www.cbsnews.com/news/venezuela-maduro-trump-oil-stock-prices-chevron-cvx",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(PBS 전재)",
+     "title": "U.S. stocks rebound from sharp losses while oil prices leap on worries about Iran war",
+     "titleKo": "이란 전쟁 걱정에 유가 급등, 미 증시는 낙폭 만회",
+     "date": "2026-03-02",
+     "url": "https://www.pbs.org/newshour/economy/u-s-stocks-rebound-from-sharp-losses-while-oil-prices-leap-on-worries-about-iran-war",
+     "tier": "press"
+    },
+    {
+     "outlet": "모틀리풀(AOL 전재)",
+     "title": "Why Lockheed Martin, Northrop Grumman, and Other Defense Stocks Gained Today",
+     "titleKo": "록히드마틴·노스럽그러먼 등 방산주가 오른 이유",
+     "date": "2026-03-02",
+     "url": "https://www.aol.com/articles/why-lockheed-martin-northrop-grumman-232148990.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "벤징가",
+     "title": "Polymarket Shows 55% Odds Cuba's Díaz-Canel Is Out By Year-End; What It Could Mean For NCLH, RCL, CCL",
+     "titleKo": "디아스카넬 연내 퇴진 확률 55%…크루즈 3사에 주는 의미",
+     "date": "2026-02-06",
+     "url": "https://www.benzinga.com/markets/prediction-markets/26/02/50449752/polymarket-55-percent-odds-cuba-diaz-canel-out-by-year-end",
+     "tier": "press"
+    },
+    {
+     "outlet": "US뉴스(WTOP 전재)",
+     "title": "7 Great Ways to Invest in Cuba",
+     "titleKo": "쿠바에 투자하는 7가지 방법",
+     "date": "2026-04-10",
+     "url": "https://wtop.com/news/2026/04/7-great-ways-to-invest-in-cuba-2/",
+     "tier": "press"
+    },
+    {
+     "outlet": "더커넥트머니",
+     "title": "[IF Investment Strategy] If the U.S. Attacks Cuba",
+     "titleKo": "[IF 투자전략] 미국이 쿠바를 공격한다면",
+     "date": "2026-05-26",
+     "url": "https://www.theconnectmoney.com/en-us/articles/4163",
+     "tier": "press"
+    },
+    {
+     "outlet": "오피니언뉴스",
+     "title": "[반도체로 쏠린 코스피] ② '차라리 전쟁 났으면'...방산주, 유럽·중동 이어 쿠바戰 호재?",
+     "titleKo": "[반도체로 쏠린 코스피] ② '차라리 전쟁 났으면'...방산주, 유럽·중동 이어 쿠바戰 호재?",
+     "date": "2026-05-29",
+     "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=139266",
+     "tier": "press"
+    },
+    {
+     "outlet": "셰릿(비즈니스와이어)",
+     "title": "Sherritt Announces Postponement of Annual General and Special Meeting",
+     "titleKo": "셰릿, 주주총회 연기 발표",
+     "date": "2026-11-23",
+     "url": "https://www.businesswire.com/news/home/20261123213380/en/Sherritt-Announces-Postponement-of-Annual-General-and-Special-Meeting",
+     "tier": "official"
+    },
+    {
+     "outlet": "칼카인",
+     "title": "Why has Sherritt International postponed its shareholder meeting to December 29?",
+     "titleKo": "셰릿은 왜 주주총회를 12월 29일로 미뤘나",
+     "date": "2026-11-30",
+     "url": "https://kalkine.ca/news/mining/why-has-sherritt-international-tsxs-postponed-its-shareholder-meeting-to-december-29",
+     "tier": "press"
+    },
+    {
+     "outlet": "쿼티드데이터",
+     "title": "CEIBA Investments shares suspended as US places Cuban property fund on sanctions blacklist",
+     "titleKo": "쿠바 부동산 펀드 CEIBA, 미 제재로 거래 정지",
+     "date": "2026-07-27",
+     "url": "https://quoteddata.com/2026/07/ceiba-investments-shares-suspended-as-us-places-cuban-property-fund-on-sanctions-blacklist/",
+     "tier": "press"
+    }
+   ]
+  },
+  {
    "id": "2026-12-02-congo-cobalt-halt",
    "kind": "flash",
    "date": "2026-12-02",
