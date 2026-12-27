@@ -206366,5 +206366,7 @@
 "미군 남부사령부(대변인": "US Southern Command (spokesperson",
 "헤즈볼라(성명, 발표자": "Hezbollah (statement, spokesperson",
 "이라크 국방부(발표자": "Iraqi defence ministry (spokesperson",
-"사건 {0}일(월) 오후 {1}시(현지) OSCE 선거감시단 예비 평가 발표": "Events: Monday the {0:ord}, {1} p.m. (local): OSCE observers release preliminary findings"
+"사건 {0}일(월) 오후 {1}시(현지) OSCE 선거감시단 예비 평가 발표": "Events: Monday the {0:ord}, {1} p.m. (local): OSCE observers release preliminary findings",
+"독립 확인은 없고 미군은 앞서 비슷한 주장을 거짓이라고 했다. {0}일에는 사우디 주바일 앞바다에서 유조선이 정체불명의 발사체에 맞았다.": "There is no independent confirmation, and the US military has called similar claims false. On the {0:ord} a tanker was struck by an unknown projectile off Jubail, Saudi Arabia.",
+"{0}일에 이어 두 번째이고 공격한 쪽은 알려지지 않았다(뉴아랍). 카타르는 자국 LNG 운반선 알샤말호를 이란이 공격했다고 {1}일 규탄했다.": "It was the second such attack after one on the {0:ord}, and the attacker is unknown (The New Arab). On the {1:ord} Qatar condemned what it said was an Iranian attack on its LNG carrier Al Shamal."
 }
