@@ -1,6 +1,6 @@
 {
  "active": true,
- "asOf": "2026-12-27",
+ "asOf": "2026-12-28",
  "items": [
   {
    "id": "cuba",
@@ -13,8 +13,8 @@
    "status_en": "Attack warning",
    "title": "미국, 쿠바 공격하나",
    "title_en": "Will the US attack Cuba?",
-   "line": "미 공중급유기 최소 22대가 하루 새 플로리다로 옮겼다. 쿠바 대통령은 \"항복은 없다\"고 했고, 트럼프 대통령은 군사행동이 필요한지 몇 주 안에 정하겠다고 했다.",
-   "line_en": "At least 22 US aerial refuelling tankers moved to Florida in a day. Cuba's president vows \"no surrender\", and Trump says he will decide within weeks whether military action is needed.",
+   "line": "트럼프 대통령이 27일 \"쿠바를 해방시킬 기회가 있다\"고 했다. 군사행동을 할지는 몇 주 안에 정하겠다고 한 상태다. 카리브 나라들은 중재를 제안했고, 쿠바는 \"전쟁을 두려워하지 않는다\"고 했다.",
+   "line_en": "Trump said on Dec 27 \"we have a chance to free Cuba\", having promised a decision on military action within weeks. Caribbean nations have offered to mediate, and Havana says it does not fear war.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -56,7 +56,8 @@
      "polSrc": [
       4,
       3,
-      5
+      5,
+      14
      ],
      "eco": "쿠바 혁명 뒤 빼앗긴 미국인 재산 5,913건(19억 달러, 이자를 더하면 93억 달러)을 보상받고 항만·에너지·광업·관광 시장을 열려 한다. 반면 쿠바에는 베네수엘라 같은 석유가 없다.",
      "eco_en": "Seeks redress for 5,913 certified claims on property seized after the revolution ($1.9bn, or $9.3bn with interest) and an opening of ports, energy, mining and tourism. Unlike Venezuela, Cuba has no oil to offer.",
@@ -81,7 +82,8 @@
      "pol_en": "Its first aim is to keep the one-party Communist system in place since the 1959 revolution. It will talk on equal terms, but a change of government is not on the table.",
      "polSrc": [
       4,
-      10
+      10,
+      15
      ],
      "eco": "석유 봉쇄를 푸는 일이 가장 급하다. 정부는 올해 경제가 12% 줄 것으로 본다. 군이 거느린 기업집단 가에사(GAESA)는 최대 180억 달러를 쥔 것으로 추정된다. 그래서 경제 개방은 군의 돈줄을 건드리는 문제라는 것이 판도의 해석이다.",
      "eco_en": "Ending the oil blockade is the most urgent need: the government expects the economy to shrink 12% this year. The military-run conglomerate GAESA may hold up to $18bn, so in Pando's reading opening the economy means touching the army's own purse.",
@@ -226,6 +228,199 @@
      "date": "2026-12-27",
      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911275",
      "tier": "press"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
+     "date": "2026-12-27",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "titleKo": "카리브공동체, 쿠바·미국 중재 제안",
+     "date": "2026-12-27",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+     "tier": "press"
+    }
+   ]
+  },
+  {
+   "id": "sudan-ethiopia",
+   "codes": [
+    "SD",
+    "ET"
+   ],
+   "level": "brink",
+   "status": "침략국 선언",
+   "status_en": "Aggressor label",
+   "title": "수단과 에티오피아, 전쟁으로 가나",
+   "title_en": "Are Sudan and Ethiopia heading for war?",
+   "line": "수단이 27일 에티오피아를 \"침략국\"으로 공식 선언했다. 에티오피아는 자국 땅에서 공격이 시작되지 않았다고 부인한다. 사우디와 이집트 등 6개국이 우려를 밝혔고, 유엔 안보리가 28일 긴급회의를 연다.",
+   "line_en": "Sudan formally declared Ethiopia an \"aggressor state\" on Dec 27. Ethiopia denies the attack came from its soil. Six countries including Saudi Arabia and Egypt voiced concern, and the UN Security Council holds an emergency meeting on Dec 28.",
+   "why": [
+    {
+     "h": "내전이 국경까지 왔다",
+     "h_en": "The civil war has reached the border",
+     "t": "수단 정부군과 싸우는 준군사조직 신속지원군(RSF)이 25일 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다고 주장한다.",
+     "t_en": "The Rapid Support Forces (RSF), the paramilitary fighting Sudan's army, attacked the Gallabat area on the Ethiopian border on Dec 25. Sudan says they crossed over from Ethiopia.",
+     "src": [
+      0,
+      1,
+      7
+     ]
+    },
+    {
+     "h": "에티오피아가 RSF를 돕는다는 의혹이 쌓였다",
+     "h_en": "Suspicion of Ethiopian help for the RSF has built up",
+     "t": "로이터는 2월 에티오피아 서부에 RSF 대원을 훈련하는 비밀 시설이 있다고 보도했다. 에티오피아는 의혹을 부인하고, 거꾸로 수단이 티그라이 반군을 돕는다고 비난한다. 수단도 이를 부인한다.",
+     "t_en": "In February Reuters reported a secret camp training RSF fighters in western Ethiopia. Ethiopia denies helping them and accuses Sudan of backing Tigrayan rebels, which Sudan denies.",
+     "src": [
+      2,
+      3,
+      8
+     ]
+    },
+    {
+     "h": "대화 창구가 닫혔다",
+     "h_en": "The channels for talking have closed",
+     "t": "두 나라는 11월 서로 영사관을 닫았다. 수단은 이번 공격 뒤 두 나라를 잇는 주요 교역로인 갈라바트 통로도 무기한 막았다.",
+     "t_en": "The two countries shut each other's consulates in November. After the attack Sudan also closed the Gallabat crossing, their main trade route, indefinitely.",
+     "src": [
+      2,
+      1
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "name": "수단 정부군",
+     "name_en": "Sudan's army government",
+     "code": "SD",
+     "pol": "내전을 '외국의 침략'으로 규정하면 유엔과 이웃 나라의 지지를 얻기 쉽다. 이것은 판도의 해석이다. 나일강 물 문제로 에티오피아와 맞선 이집트가 수단군을 편들며, 26일에는 에티오피아가 침략을 꾸몄다고 비난했다.",
+     "pol_en": "Casting the civil war as foreign aggression helps win support at the UN and among neighbours; that is Pando's reading. Egypt, at odds with Ethiopia over the Nile, backs the army and on Dec 26 accused Ethiopia of plotting the aggression.",
+     "polSrc": [
+      3,
+      0,
+      6
+     ],
+     "eco": "국경의 기름진 땅 알파샤가를 쥐고 있어야 한다. 이곳에서 나는 참깨가 수단군의 전쟁 자금으로 이어진다고 채텀하우스는 분석했다. 옆의 가다리프는 주식인 수수의 주요 산지다.",
+     "eco_en": "It needs to hold al-Fashaga, a fertile border area whose sesame helps finance the army's war, according to Chatham House. Neighbouring Gedaref is a main source of sorghum, a staple food.",
+     "ecoSrc": [
+      4,
+      2
+     ],
+     "mil": "RSF가 동쪽에서도 밀고 들어오면 전선이 하나 더 늘어난다. 수단은 에티오피아에서 뜬 드론이 자국 도시를 공격한다고 주장한다.",
+     "mil_en": "An RSF push from the east would open another front. Sudan says drones launched from Ethiopia are hitting its cities.",
+     "milSrc": [
+      1
+     ]
+    },
+    {
+     "name": "에티오피아",
+     "name_en": "Ethiopia",
+     "code": "ET",
+     "pol": "나일강 상류 댐(GERD)을 두고 이집트·수단과 다투고 있다. RSF가 이끄는 정부가 들어서면 에티오피아에 더 우호적일 것이라는 관측이 있다.",
+     "pol_en": "It is in dispute with Egypt and Sudan over its Nile dam, the GERD. Some observers expect an RSF-led government in Sudan would be friendlier to it.",
+     "polSrc": [
+      5
+     ],
+     "eco": "바다가 없는 나라라 이웃을 거치는 교역로와 항구가 절실하다. 알파샤가에서 농사짓던 자국 농민과 투자자는 수단군에 밀려났다.",
+     "eco_en": "Landlocked, it badly needs trade routes and ports through its neighbours. Ethiopian farmers and investors were pushed out of al-Fashaga by Sudan's army.",
+     "ecoSrc": [
+      3,
+      4
+     ],
+     "mil": "북쪽에서 티그라이 반군과 싸우고 에리트레아와도 사이가 나빠, 전선을 하나 더 열면 부담이 크다. 정부 고문 게타초 레다도 확전은 국익에 어긋난다고 했다.",
+     "mil_en": "Already fighting Tigrayan rebels in the north and at odds with Eritrea, it can ill afford another front. Government adviser Getachew Reda has said escalation is against the national interest.",
+     "milSrc": [
+      2
+     ]
+    }
+   ],
+   "next": [
+    {
+     "d": "2026-12-28",
+     "t": "유엔 안전보장이사회 긴급회의",
+     "t_en": "UN Security Council emergency meeting"
+    }
+   ],
+   "risk": "sd-et-war",
+   "story": "et-sd-rsf-border-1224",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+     "titleKo": "수단 \"RSF를 앞세운 에티오피아의 '침략'은 '전쟁 선포'\"",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+     "titleKo": "수단 \"에티오피아 국경 넘어온 RSF와 교전 중\"",
+     "date": "2026-12-25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
+     "titleKo": "수단 전쟁, 아프리카의 뿔로 번질까",
+     "date": "2026-12-15",
+     "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "How is Sudan's war testing regional alliances?",
+     "titleKo": "수단 전쟁이 지역 동맹을 시험한다",
+     "date": "2026-12-16",
+     "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
+     "tier": "press"
+    },
+    {
+     "outlet": "채텀하우스(Chatham House)",
+     "title": "Securitizing the Ethiopia–Sudan border",
+     "titleKo": "국경 분쟁이 바꾼 에티오피아·수단의 교역과 땅",
+     "date": "2024-04",
+     "url": "https://www.chathamhouse.org/2024/04/securitizing-ethiopia-sudan-border-how-cross-border-conflict-shaping-trade-and-control-land",
+     "tier": "research"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+     "titleKo": "에티오피아는 왜 이집트에 나일강 사업비 225억 달러를 요구하나",
+     "date": "2026-12-24",
+     "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
+     "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "Egypt accuses Ethiopia of plotting 'aggression' against Sudan",
+     "titleKo": "이집트 \"에티오피아가 수단 침략 음모\"",
+     "date": "2026-12-26",
+     "url": "https://www.aa.com.tr/en/africa/egypt-accuses-ethiopia-of-plotting-aggression-against-sudan/4172000",
+     "tier": "press"
+    },
+    {
+     "outlet": "Radio Tamazuj",
+     "title": "Sudan declares Ethiopia an aggressor state",
+     "titleKo": "수단, 에티오피아를 침략국으로 선언",
+     "date": "2026-12-27",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-declares-ethiopia-an-aggressor-state",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Sudan declares Ethiopia an aggressor state as thousands flee Gallabat",
+     "titleKo": "수단, 에티오피아를 침략국으로 선언…갈라바트 수천 명 피란",
+     "date": "2026-12-27",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+     "tier": "press"
     }
    ]
   },
@@ -240,17 +435,18 @@
    "status_en": "Fighting",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "충돌이 이라크로 번졌다. 미국 대사관을 위협한 친이란 무장단체는 하루 만에 행동을 미뤘지만 중재는 진통을 겪고, 사우디 앞바다에서는 유조선이 또 공격받았다.",
-   "line_en": "The conflict has spread to Iraq. The pro-Iran militia that threatened the US embassy put its action on hold a day later, but mediation has yet to succeed, and another tanker was hit off Saudi Arabia.",
+   "line": "이란은 핵 활동을 \"전보다 강하게\" 계속하겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다. 이라크에서는 친이란 무장단체와 정부의 충돌이 중재로 일단 가라앉았다.",
+   "line_en": "Iran says its nuclear work will go on \"stronger than before\", and Trump warns it is \"treading on very dangerous territory\". In Iraq, mediation has calmed the standoff between the government and a pro-Iran militia for now.",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
      "h_en": "The June deal collapsed",
-     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 아라그치 이란 외무장관은 26일 공개된 인터뷰에서 미국과 진지한 협상이 없다고 했다.",
-     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. In an interview published Dec 26, Foreign Minister Araghchi said there were no serious talks with Washington.",
+     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 트럼프 대통령은 27일 간접 대화가 이어진다고 했지만, 이란 외무장관은 진지한 협상이 없다고 한다.",
+     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Trump said on Dec 27 that indirect talks continue, but Iran's foreign minister says there are no serious negotiations.",
      "src": [
       0,
-      1
+      1,
+      11
      ]
     },
     {
@@ -422,164 +618,13 @@
      "date": "2026-12-26",
      "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
      "tier": "press"
-    }
-   ]
-  },
-  {
-   "id": "sudan-ethiopia",
-   "codes": [
-    "SD",
-    "ET"
-   ],
-   "level": "brink",
-   "status": "확전 위기",
-   "status_en": "War risk",
-   "title": "수단과 에티오피아, 전쟁으로 가나",
-   "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "수단은 에티오피아가 \"전쟁 선포\"를 했다고 하고, 수단 편인 이집트도 에티오피아를 비난했다. 에티오피아는 부인하고, 유엔 안보리가 28일 긴급회의를 연다.",
-   "line_en": "Sudan accuses Ethiopia of a \"declaration of war\", and Egypt, Sudan's ally, has now condemned Ethiopia too. Ethiopia denies it, and the UN Security Council holds an emergency meeting on Dec 28.",
-   "why": [
-    {
-     "h": "내전이 국경까지 왔다",
-     "h_en": "The civil war has reached the border",
-     "t": "수단 정부군과 싸우는 준군사조직 신속지원군(RSF)이 25일 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다고 주장한다.",
-     "t_en": "The Rapid Support Forces (RSF), the paramilitary fighting Sudan's army, attacked the Gallabat area on the Ethiopian border on Dec 25. Sudan says they crossed over from Ethiopia.",
-     "src": [
-      0,
-      1
-     ]
     },
     {
-     "h": "에티오피아가 RSF를 돕는다는 의혹이 쌓였다",
-     "h_en": "Suspicion of Ethiopian help for the RSF has built up",
-     "t": "로이터는 2월 에티오피아 서부에 RSF 대원을 훈련하는 비밀 시설이 있다고 보도했다. 에티오피아는 의혹을 부인하고, 거꾸로 수단이 티그라이 반군을 돕는다고 비난한다. 수단도 이를 부인한다.",
-     "t_en": "In February Reuters reported a secret camp training RSF fighters in western Ethiopia. Ethiopia denies helping them and accuses Sudan of backing Tigrayan rebels, which Sudan denies.",
-     "src": [
-      2,
-      3
-     ]
-    },
-    {
-     "h": "대화 창구가 닫혔다",
-     "h_en": "The channels for talking have closed",
-     "t": "두 나라는 11월 서로 영사관을 닫았다. 수단은 이번 공격 뒤 두 나라를 잇는 주요 교역로인 갈라바트 통로도 무기한 막았다.",
-     "t_en": "The two countries shut each other's consulates in November. After the attack Sudan also closed the Gallabat crossing, their main trade route, indefinitely.",
-     "src": [
-      2,
-      1
-     ]
-    }
-   ],
-   "sides": [
-    {
-     "name": "수단 정부군",
-     "name_en": "Sudan's army government",
-     "code": "SD",
-     "pol": "내전을 '외국의 침략'으로 규정하면 유엔과 이웃 나라의 지지를 얻기 쉽다. 이것은 판도의 해석이다. 나일강 물 문제로 에티오피아와 맞선 이집트가 수단군을 편들며, 26일에는 에티오피아가 침략을 꾸몄다고 비난했다.",
-     "pol_en": "Casting the civil war as foreign aggression helps win support at the UN and among neighbours; that is Pando's reading. Egypt, at odds with Ethiopia over the Nile, backs the army and on Dec 26 accused Ethiopia of plotting the aggression.",
-     "polSrc": [
-      3,
-      0,
-      6
-     ],
-     "eco": "국경의 기름진 땅 알파샤가를 쥐고 있어야 한다. 이곳에서 나는 참깨가 수단군의 전쟁 자금으로 이어진다고 채텀하우스는 분석했다. 옆의 가다리프는 주식인 수수의 주요 산지다.",
-     "eco_en": "It needs to hold al-Fashaga, a fertile border area whose sesame helps finance the army's war, according to Chatham House. Neighbouring Gedaref is a main source of sorghum, a staple food.",
-     "ecoSrc": [
-      4,
-      2
-     ],
-     "mil": "RSF가 동쪽에서도 밀고 들어오면 전선이 하나 더 늘어난다. 수단은 에티오피아에서 뜬 드론이 자국 도시를 공격한다고 주장한다.",
-     "mil_en": "An RSF push from the east would open another front. Sudan says drones launched from Ethiopia are hitting its cities.",
-     "milSrc": [
-      1
-     ]
-    },
-    {
-     "name": "에티오피아",
-     "name_en": "Ethiopia",
-     "code": "ET",
-     "pol": "나일강 상류 댐(GERD)을 두고 이집트·수단과 다투고 있다. RSF가 이끄는 정부가 들어서면 에티오피아에 더 우호적일 것이라는 관측이 있다.",
-     "pol_en": "It is in dispute with Egypt and Sudan over its Nile dam, the GERD. Some observers expect an RSF-led government in Sudan would be friendlier to it.",
-     "polSrc": [
-      5
-     ],
-     "eco": "바다가 없는 나라라 이웃을 거치는 교역로와 항구가 절실하다. 알파샤가에서 농사짓던 자국 농민과 투자자는 수단군에 밀려났다.",
-     "eco_en": "Landlocked, it badly needs trade routes and ports through its neighbours. Ethiopian farmers and investors were pushed out of al-Fashaga by Sudan's army.",
-     "ecoSrc": [
-      3,
-      4
-     ],
-     "mil": "북쪽에서 티그라이 반군과 싸우고 에리트레아와도 사이가 나빠, 전선을 하나 더 열면 부담이 크다. 정부 고문 게타초 레다도 확전은 국익에 어긋난다고 했다.",
-     "mil_en": "Already fighting Tigrayan rebels in the north and at odds with Eritrea, it can ill afford another front. Government adviser Getachew Reda has said escalation is against the national interest.",
-     "milSrc": [
-      2
-     ]
-    }
-   ],
-   "next": [
-    {
-     "d": "2026-12-28",
-     "t": "유엔 안전보장이사회 긴급회의",
-     "t_en": "UN Security Council emergency meeting"
-    }
-   ],
-   "risk": "sd-et-war",
-   "story": "et-sd-rsf-border-1224",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-     "titleKo": "수단 \"RSF를 앞세운 에티오피아의 '침략'은 '전쟁 선포'\"",
-     "date": "2026-12-26",
-     "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-     "titleKo": "수단 \"에티오피아 국경 넘어온 RSF와 교전 중\"",
-     "date": "2026-12-25",
-     "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Could Sudan's war spill into a wider conflict in the Horn of Africa?",
-     "titleKo": "수단 전쟁, 아프리카의 뿔로 번질까",
-     "date": "2026-12-15",
-     "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "How is Sudan's war testing regional alliances?",
-     "titleKo": "수단 전쟁이 지역 동맹을 시험한다",
-     "date": "2026-12-16",
-     "url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war",
-     "tier": "press"
-    },
-    {
-     "outlet": "채텀하우스(Chatham House)",
-     "title": "Securitizing the Ethiopia–Sudan border",
-     "titleKo": "국경 분쟁이 바꾼 에티오피아·수단의 교역과 땅",
-     "date": "2024-04",
-     "url": "https://www.chathamhouse.org/2024/04/securitizing-ethiopia-sudan-border-how-cross-border-conflict-shaping-trade-and-control-land",
-     "tier": "research"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
-     "titleKo": "에티오피아는 왜 이집트에 나일강 사업비 225억 달러를 요구하나",
-     "date": "2026-12-24",
-     "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects",
-     "tier": "press"
-    },
-    {
-     "outlet": "Anadolu",
-     "title": "Egypt accuses Ethiopia of plotting 'aggression' against Sudan",
-     "titleKo": "이집트 \"에티오피아가 수단 침략 음모\"",
-     "date": "2026-12-26",
-     "url": "https://www.aa.com.tr/en/africa/egypt-accuses-ethiopia-of-plotting-aggression-against-sudan/4172000",
+     "outlet": "Fox News",
+     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
+     "date": "2026-12-27",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
      "tier": "press"
     }
    ]
@@ -595,8 +640,8 @@
    "status_en": "At war",
    "title": "휴전 끝난 우크라이나, 왜 못 멈추나",
    "title_en": "Ukraine's truce is over. Why can't it last?",
-   "line": "성탄 휴전이 끝난 뒤 하루 새 최소 10명이 숨졌다. 27일에는 드론 229대가 날아와 여러 도시가 정전됐고, 다음 휴전은 30일 밤에 시작된다.",
-   "line_en": "At least 10 people were killed in a day after the Christmas truce ended. A wave of 229 drones cut power to several cities on Dec 27, and the next truce starts on the night of Dec 30.",
+   "line": "러시아 공습으로 27일 하루 최소 13명이 숨졌고, 우크라이나는 처음으로 자국산 미사일만 써서 러시아 미사일 부품 공장을 공격했다. 다음 휴전은 30일 밤에 시작된다.",
+   "line_en": "Russian strikes killed at least 13 people in a day on Dec 27, and Ukraine hit a Russian missile-parts plant using only its own missiles for the first time. The next truce starts late on Dec 30.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",

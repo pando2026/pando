@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-27",
- "updatedAt": "2026-12-27T10:10:00Z",
+ "asOf": "2026-12-28",
+ "updatedAt": "2026-12-27T22:10:00Z",
  "bands": [
   {
    "k": 1,
@@ -54,7 +54,7 @@
     "IL"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-26",
+   "asOf": "2026-12-28",
    "until": "2027-02-28",
    "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
    "title_en": "The US or Israel resumes air strikes on Iranian territory",
@@ -66,9 +66,17 @@
    "impact": 3,
    "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
    "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다. 26일 아라그치 외무장관은 미국과 진지한 휴전 협상이 없다고 했다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire. On Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations with the US.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다. 26일 아라그치 외무장관은 미국과 진지한 휴전 협상이 없다고 했다. 27일 이란 원자력청장은 핵 활동을 전보다 강하게 계속하고 농축 우라늄도 내보내지 않겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire. On Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations with the US. On Dec 27 Iran's atomic chief said nuclear work would go on \"stronger than before\" and enriched uranium would stay in the country, and Trump warned Iran was \"treading on very dangerous territory\".",
    "drivers": [
+    {
+     "t": "이란은 27일 핵 활동의 속도도 규모도 줄지 않았고 사찰도 받지 않겠다고 했다. 트럼프 대통령은 \"조심하는 게 좋을 것\"이라고 했다.",
+     "t_en": "Iran said on Dec 27 that its nuclear work has not slowed and that it will not accept inspections for now. Trump replied: \"They better be careful.\"",
+     "s": [
+      21,
+      22
+     ]
+    },
     {
      "t": "아라그치 외무장관은 26일 공개된 인터뷰에서 미국과 진지한 휴전 협상이 없고 미국 중간선거 뒤에도 진지한 움직임을 보지 못했다고 했다.",
      "t_en": "In an interview published on Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations and that Tehran had seen no serious moves from Washington since the US midterms.",
@@ -157,6 +165,13 @@
      "t_en": "Senior officials from Türkiye, Saudi Arabia and Pakistan met in Tehran on Oct 26 to avert a new war, and Washington and Tehran, while trading public threats, have kept exchanging proposals to end the war through mediators.",
      "s": [
       5
+     ]
+    },
+    {
+     "t": "트럼프 대통령은 27일 이란과 간접 대화가 이어지고 있다고 했다.",
+     "t_en": "Trump said on Dec 27 that indirect talks with Iran were continuing.",
+     "s": [
+      21
      ]
     }
    ],
@@ -403,6 +418,22 @@
      "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
      "titleKo": "아라그치 \"미국과 진지한 휴전 협상 없다\"",
      "url": "https://tass.com/world/2241437"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
+     "date": "2026-12-27",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says",
+     "titleKo": "이란 원자력청장 \"핵 활동 전보다 강하게 계속\"",
+     "date": "2026-12-27",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469",
+     "tier": "press"
     }
    ]
   },
@@ -652,7 +683,7 @@
     "SA"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-05-31",
    "title": "예멘 타이즈 시에 기근이 선언된다",
    "title_en": "Famine is declared in Yemen's Ta'izz City",
@@ -664,8 +695,8 @@
    "impact": 2,
    "impactWhy": "수십만 명의 목숨이 걸린 인도적 재난이다. 한국 경제에 닿는 영향은 작지만 홍해·사우디 전선과 맞물려 있다.",
    "impactWhy_en": "A humanitarian disaster with hundreds of thousands of lives at stake. The direct effect on Korea's economy is small, but it is tied to the Red Sea and Saudi fronts.",
-   "now": "FEWS NET은 11월 17일 경보에서, 포위가 길어지고 더 조여지면 2027년 2~5월 타이즈 시에 기근(식량위기 5단계 가운데 가장 심한 단계)이 시작될 '믿을 만한 위험'이 있다고 평가했다. 7월부터 예멘 전쟁이 여러 전선에서 격해졌고, 10월 4일 사나 당국(후티)이 타이즈 시와 정부 통제 지역을 잇는 마지막 큰 길을 장악하면서 도시가 사실상 포위됐다. 도시에는 60만~75만 명이 있고 지금은 '비상'(4단계)이며 가장 어려운 가구 일부가 '재앙'(5단계)에 들어섰다. 12월에는 상황이 더 나빠졌다. 후티가 도시를 내려다보는 알아루스산을 차지하고 시내로 내려오려 하고, 26일에는 피란민이 머물던 학교가 공격받아 7명이 숨졌다(가디언). 한편 FEWS NET은 미 국무부가 10월에 시작된 회계연도 예산을 확정하지 않아 12월 갱신 보고서를 내지 못한다고 구호 관계자들에게 알렸다(로이터가 본 11월 24일 이메일). 국무부 대변인은 FEWS NET을 닫을 뜻이 없고 2027년 4월까지 예산이 잡혀 있다고 로이터에 말했다.",
-   "now_en": "In a Nov 17 alert FEWS NET assessed a 'credible risk' of Famine (IPC Phase 5, the worst of five food-crisis phases) in Ta'izz City starting in February–May 2027 if the siege is prolonged and tightened. Yemen's war has intensified on several fronts since July, and on Oct 4 the Sana'a-based authorities (the Houthis) took the last major road linking the city to government-held areas, leaving it under a de facto siege. An estimated 600,000–750,000 people are in the city; outcomes are now Emergency (Phase 4), with a growing share of the worst-off households in Catastrophe (Phase 5). Things worsened in December: the Houthis have taken Mount al-Arous overlooking the city and are trying to push down into it, and on Dec 26 a school sheltering displaced people was hit, killing seven (The Guardian). Separately, FEWS NET has told aid officials it cannot publish its December update because the US State Department has not confirmed funding for the fiscal year that began in October (a Nov 24 email seen by Reuters). A State Department spokesperson told Reuters there was no intention to close FEWS NET and that its deliverables are funded through April 2027.",
+   "now": "FEWS NET은 11월 17일 경보에서, 포위가 길어지고 더 조여지면 2027년 2~5월 타이즈 시에 기근(식량위기 5단계 가운데 가장 심한 단계)이 시작될 '믿을 만한 위험'이 있다고 평가했다. 7월부터 예멘 전쟁이 여러 전선에서 격해졌고, 10월 4일 사나 당국(후티)이 타이즈 시와 정부 통제 지역을 잇는 마지막 큰 길을 장악하면서 도시가 사실상 포위됐다. 도시에는 60만~75만 명이 있고 지금은 '비상'(4단계)이며 가장 어려운 가구 일부가 '재앙'(5단계)에 들어섰다. 12월에는 상황이 더 나빠졌다. 후티가 도시를 내려다보는 알아루스산을 차지하고 시내로 내려오려 하고, 26일에는 피란민이 머물던 학교가 공격받아 7명이 숨졌다(가디언). 한편 FEWS NET은 미 국무부가 10월에 시작된 회계연도 예산을 확정하지 않아 12월 갱신 보고서를 내지 못한다고 구호 관계자들에게 알렸다(로이터가 본 11월 24일 이메일). 국무부 대변인은 FEWS NET을 닫을 뜻이 없고 2027년 4월까지 예산이 잡혀 있다고 로이터에 말했다. 27일에는 타이즈 외곽 시장이 공격받아 18명이 숨졌다고 후티가 밝혔고, 국제적십자위원회는 의약품 반입을 협상하고 있다고 했다.",
+   "now_en": "In a Nov 17 alert FEWS NET assessed a 'credible risk' of Famine (IPC Phase 5, the worst of five food-crisis phases) in Ta'izz City starting in February–May 2027 if the siege is prolonged and tightened. Yemen's war has intensified on several fronts since July, and on Oct 4 the Sana'a-based authorities (the Houthis) took the last major road linking the city to government-held areas, leaving it under a de facto siege. An estimated 600,000–750,000 people are in the city; outcomes are now Emergency (Phase 4), with a growing share of the worst-off households in Catastrophe (Phase 5). Things worsened in December: the Houthis have taken Mount al-Arous overlooking the city and are trying to push down into it, and on Dec 26 a school sheltering displaced people was hit, killing seven (The Guardian). Separately, FEWS NET has told aid officials it cannot publish its December update because the US State Department has not confirmed funding for the fiscal year that began in October (a Nov 24 email seen by Reuters). A State Department spokesperson told Reuters there was no intention to close FEWS NET and that its deliverables are funded through April 2027. On Dec 27 the Houthis said 18 people were killed in a strike on a market outside Taiz, and the ICRC said it was negotiating to bring in medical supplies.",
    "drivers": [
     {
      "t": "후티가 타이즈를 내려다보는 알아루스산을 차지하고 시내로 들어오려 하면서 전투가 도시 바로 앞까지 왔다. 주민들은 밤사이 집을 떠나고 있다.",
@@ -802,6 +833,14 @@
      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
      "titleKo": "후티 드론, 타이즈 학교 공격해 7명 사망 보도",
      "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    },
+    {
+     "outlet": "The New Arab",
+     "title": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+     "titleKo": "후티 \"타이즈 공습에 18명 사망\"…예멘 정부는 책임 부인",
+     "date": "2026-12-27",
+     "url": "https://www.newarab.com/news/houthis-say-18-killed-strike-taiz-yemen-govt-denies-blame",
+     "tier": "press"
     }
    ]
   },
@@ -1366,7 +1405,7 @@
     "RU"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-05-31",
    "title": "러시아군과 나토 회원국 군이 직접 충돌해 사상자가 난다",
    "title_en": "Russian and NATO-member forces clash directly, with casualties",
@@ -1378,8 +1417,8 @@
    "impact": 3,
    "impactWhy": "나토 회원국이 공격받으면 집단방위 조항(한 나라에 대한 공격을 모두에 대한 공격으로 보는 북대서양조약 5조)이 걸린다. 유럽 전쟁이 세계 전쟁으로 넓어지는 문턱이다.",
    "impactWhy_en": "An attack on a NATO member engages the collective-defence clause (Article 5 of the North Atlantic Treaty, under which an attack on one is an attack on all): the threshold at which a European war becomes a wider one.",
-   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 물체를 격추했다. 이틀 뒤 스투브 대통령은 폭발물을 실은 러시아 Kh-101 순항미사일일 가능성이 매우 높다고 밝혔다. 다친 사람은 없고, 핀란드는 고의로 볼 이유가 아직 없다고 했다. 25일 저녁에는 포르보 앞바다 상공에서 러시아 군용기의 영공 침범이 또 의심된다고 발표했다. 26일에는 러시아 드론으로 보이는 무인기가 폴란드 영공에 들어와 국경 근처 밭에 떨어졌다. 다친 사람은 보도되지 않았고, 폴란드는 우크라이나군의 전파 방해로 경로를 벗어난 것으로 봤다.",
-   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an object that had crossed the border from the Russian side. Two days later President Stubb said it was “highly likely” a Russian Kh-101 cruise missile carrying explosives. No one was hurt, and Finland said it had no reason so far to believe the act was deliberate. On the evening of Dec 25 it reported another suspected violation, by a Russian military aircraft over the sea off Porvoo. On Dec 26 a suspected Russian drone entered Polish airspace and crashed in a field near the border. No injuries were reported, and Poland believes Ukrainian jamming threw it off course.",
+   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 물체를 격추했다. 이틀 뒤 스투브 대통령은 폭발물을 실은 러시아 Kh-101 순항미사일일 가능성이 매우 높다고 밝혔다. 다친 사람은 없고, 핀란드는 고의로 볼 이유가 아직 없다고 했다. 25일 저녁에는 포르보 앞바다 상공에서 러시아 군용기의 영공 침범이 또 의심된다고 발표했다. 26일에는 러시아 드론으로 보이는 무인기가 폴란드 영공에 들어와 국경 근처 밭에 떨어졌다. 다친 사람은 보도되지 않았고, 폴란드는 우크라이나군의 전파 방해로 경로를 벗어난 것으로 봤다. 27일 핀란드 경찰은 23일 격추한 물체가 러시아 Kh-101 순항미사일이라고 공식 확인했다.",
+   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an object that had crossed the border from the Russian side. Two days later President Stubb said it was “highly likely” a Russian Kh-101 cruise missile carrying explosives. No one was hurt, and Finland said it had no reason so far to believe the act was deliberate. On the evening of Dec 25 it reported another suspected violation, by a Russian military aircraft over the sea off Porvoo. On Dec 26 a suspected Russian drone entered Polish airspace and crashed in a field near the border. No injuries were reported, and Poland believes Ukrainian jamming threw it off course. On Dec 27 Finnish police confirmed that the object shot down on Dec 23 was a Russian Kh-101 cruise missile.",
    "drivers": [
     {
      "t": "핀란드의 두 사건에 이어 폴란드에도 러시아 드론으로 보이는 무인기가 떨어졌다. 나흘 사이 나토 두 나라의 영공이 세 차례 뚫리거나 뚫린 것으로 의심됐다.",
@@ -1588,6 +1627,22 @@
      "title": "Suspected Russian drone crashes in southeast Poland",
      "titleKo": "러시아 드론 추정 물체, 폴란드 남동부 추락",
      "url": "https://www.channelnewsasia.com/world/russian-drone-crash-southeast-poland-6737866"
+    },
+    {
+     "outlet": "The Kyiv Independent",
+     "title": "Finland confirms it shot down Russian Kh-101 cruise missile",
+     "titleKo": "핀란드, 격추한 물체가 러시아 Kh-101 순항미사일이라고 확인",
+     "date": "2026-12-27",
+     "url": "https://kyivindependent.com/finland-confirms-russian-kh-101-cruise-missile-violated-national-airspace/",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Kyiv Independent",
+     "title": "Suspected Russian drone crashes, explodes in Moldova near border with Ukraine amid overnight attack",
+     "titleKo": "러시아 드론 추정 무인기, 몰도바 국경 마을 근처서 폭발",
+     "date": "2026-12-27",
+     "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
+     "tier": "press"
     }
    ]
   },
@@ -1739,7 +1794,7 @@
     "US"
    ],
    "added": "2026-12-26",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-03-31",
    "title": "미국이 쿠바 땅을 군사 공격한다",
    "title_en": "The US carries out a military attack on Cuban soil",
@@ -1751,9 +1806,16 @@
    "impact": 2,
    "impactWhy": "쿠바 안의 인명 피해와 대규모 난민, 미국과 중남미 관계의 악화로 이어질 수 있다. 다만 쿠바는 석유를 수입하는 나라라 이란 때처럼 세계 원유 공급이 직접 막히지는 않는다.",
    "impactWhy_en": "It could bring casualties and mass migration from Cuba and damage US relations across Latin America. But Cuba imports its oil, so world crude supply would not be cut directly as it was with Iran.",
-   "now": "미국은 1월부터 쿠바의 석유 공급을 막고 제재를 늘려 왔다. 12월 들어 국방부 고위급이 쿠바 작전 계획을 점검했고, 관타나모 기지에 해병대 중심으로 수백 명을 더 보내기로 했다. 24일에는 미 해군 원정해상기지함이 쿠바 북동쪽 앞바다에서 포착됐다. 같은 날 트럼프 대통령은 앞으로 몇 주에 걸쳐 군사행동이 필요한지 알아내겠다고 했다. 25~26일에는 공중급유기가 플로리다로 모였고, AFP는 비행 자료로 24시간에 최소 22대를 셌다. 다만 BBC 검증팀은 공개 추적 자료에서 뚜렷한 병력 집결을 찾지 못했다고 했다. 디아스카넬 대통령은 26일 \"항복은 없다\"고 했고, 쿠바는 동등한 대화에는 응하겠다고 한다.",
-   "now_en": "Since January the US has cut off Cuba's oil supply and tightened sanctions. In December senior Pentagon officials reviewed plans for a Cuba operation, and several hundred more troops, mainly Marines, are being sent to Guantanamo Bay. On Dec 24 a US Navy expeditionary sea base was spotted off north-eastern Cuba. The same day Trump said the coming weeks would show whether military action was necessary. On Dec 25–26 aerial refuelling tankers gathered in Florida, with AFP counting at least 22 in 24 hours from flight data, though BBC Verify found no obvious build-up on public tracking sites. President Díaz-Canel said on Dec 26 there would be \"no surrender\", while Havana says it is open to dialogue on equal terms.",
+   "now": "미국은 1월부터 쿠바의 석유 공급을 막고 제재를 늘려 왔다. 12월 들어 국방부 고위급이 쿠바 작전 계획을 점검했고, 관타나모 기지에 해병대 중심으로 수백 명을 더 보내기로 했다. 24일에는 미 해군 원정해상기지함이 쿠바 북동쪽 앞바다에서 포착됐다. 같은 날 트럼프 대통령은 앞으로 몇 주에 걸쳐 군사행동이 필요한지 알아내겠다고 했다. 25~26일에는 공중급유기가 플로리다로 모였고, AFP는 비행 자료로 24시간에 최소 22대를 셌다. 다만 BBC 검증팀은 공개 추적 자료에서 뚜렷한 병력 집결을 찾지 못했다고 했다. 디아스카넬 대통령은 26일 \"항복은 없다\"고 했고, 쿠바는 동등한 대화에는 응하겠다고 한다. 27일 트럼프 대통령은 \"쿠바를 해방시킬 기회가 있다\"고 했고, 카리브공동체는 중재를 제안했다.",
+   "now_en": "Since January the US has cut off Cuba's oil supply and tightened sanctions. In December senior Pentagon officials reviewed plans for a Cuba operation, and several hundred more troops, mainly Marines, are being sent to Guantanamo Bay. On Dec 24 a US Navy expeditionary sea base was spotted off north-eastern Cuba. The same day Trump said the coming weeks would show whether military action was necessary. On Dec 25–26 aerial refuelling tankers gathered in Florida, with AFP counting at least 22 in 24 hours from flight data, though BBC Verify found no obvious build-up on public tracking sites. President Díaz-Canel said on Dec 26 there would be \"no surrender\", while Havana says it is open to dialogue on equal terms. On Dec 27 Trump said \"we have a chance to free Cuba\", while CARICOM offered to mediate.",
    "drivers": [
+    {
+     "t": "트럼프 대통령은 27일 폭스뉴스에 쿠바가 미사일과 드론을 만들고 있다며 \"쿠바를 해방시킬 기회가 있다\"고 했다.",
+     "t_en": "Trump told Fox News on Dec 27 that Cuba is building missiles and drones and that \"we have a chance to free Cuba\".",
+     "s": [
+      18
+     ]
+    },
     {
      "t": "트럼프 대통령은 24일 NBC에 군사행동이 필요한지 \"앞으로 몇 주에 걸쳐 알아낼 것\"이라고 했다. 지난주에 말한 '2년'보다 시한이 크게 줄었다.",
      "t_en": "Trump told NBC on Dec 24 that \"over the next couple of weeks we'll figure it out\", far sooner than the \"two years\" he mentioned a week earlier.",
@@ -1827,6 +1889,14 @@
      "t_en": "Lawmakers from both parties, including Republican Senator Cassidy and incoming House Intelligence chair Himes, have publicly opposed an attack as unjustified or illegal without congressional approval.",
      "s": [
       15
+     ]
+    },
+    {
+     "t": "카리브공동체가 중재를 제안했고, 스티브 배넌 등 트럼프 지지 진영에서도 새 전쟁에 반대하는 목소리가 나왔다.",
+     "t_en": "CARICOM has offered to mediate, and voices in Trump's own camp, including Steve Bannon, oppose a new war.",
+     "s": [
+      19,
+      20
      ]
     }
    ],
@@ -2024,6 +2094,30 @@
      "title": "Cuban President Says \"No Surrender to U.S.\"... Tensions Rise Amid U.S. Military Buildup",
      "titleKo": "쿠바 대통령 \"미국에 항복 없다\"…미군 집결에 긴장 고조",
      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911275"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
+     "date": "2026-12-27",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+     "titleKo": "카리브공동체, 쿠바·미국 중재 제안",
+     "date": "2026-12-27",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+     "tier": "press"
+    },
+    {
+     "outlet": "Mediaite",
+     "title": "Steve Bannon Tells Ex-Boss Donald Trump 'MAGA Supporters Have Seen Enough Wars' Amid Cuba Drama",
+     "titleKo": "배넌, 트럼프에 \"마가 지지자들은 전쟁을 볼 만큼 봤다\"",
+     "date": "2026-12-26",
+     "url": "https://www.mediaite.com/media/news/steve-bannon-tells-ex-boss-donald-trump-maga-supporters-have-seen-enough-wars-amid-cuba-drama/",
+     "tier": "press"
     }
    ]
   },
@@ -2036,7 +2130,7 @@
     "ET"
    ],
    "added": "2026-12-26",
-   "asOf": "2026-12-27",
+   "asOf": "2026-12-28",
    "until": "2027-04-30",
    "title": "수단군과 에티오피아군이 직접 싸운다",
    "title_en": "Sudanese and Ethiopian government forces fight each other directly",
@@ -2048,9 +2142,16 @@
    "impact": 2,
    "impactWhy": "아프리카의 뿔 전체가 흔들린다. 이집트는 수단 정부군 편이고 에리트레아와 에티오피아도 맞서 있어, 두 나라의 전쟁은 이웃 나라로 번지기 쉽다. 홍해 뱃길과도 가깝다.",
    "impactWhy_en": "It would shake the whole Horn of Africa. Egypt backs Sudan's army, and Eritrea and Ethiopia are already at odds, so a war between the two could easily draw in neighbours. The Red Sea shipping route is close by.",
-   "now": "25일 새벽 RSF가 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다며 국경 통로를 무기한 닫았고, 모히에딘 살렘 외무장관은 26일 이를 \"전쟁 선포\"라고 불렀다. 에티오피아 외무부는 RSF와 무관하다며 즉각 휴전을 요구했다. 수단 편인 이집트도 에티오피아가 침략을 꾸몄다고 비난했다. 갈라바트에서는 하루 새 4,975명이 피란했다. 유엔 안전보장이사회가 28일 긴급회의를 연다. 두 나라 군대가 직접 싸웠다는 발표는 아직 없다.",
-   "now_en": "At dawn on Dec 25 the RSF attacked the area around Gallabat on the Ethiopian border. Sudan says the fighters crossed from Ethiopia; it has closed the crossing indefinitely, and on Dec 26 Foreign Minister Mohieddin Salem called the attack a “declaration of war”. Ethiopia's foreign ministry denied any link to the RSF and called for an immediate ceasefire. Egypt, Sudan's ally, has accused Ethiopia of plotting the aggression, and 4,975 people fled Gallabat in a single day. The UN Security Council meets in emergency session on Dec 28. Neither side has reported direct fighting between the two national armies.",
+   "now": "25일 새벽 RSF가 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다며 국경 통로를 무기한 닫았고, 모히에딘 살렘 외무장관은 26일 이를 \"전쟁 선포\"라고 불렀다. 에티오피아 외무부는 RSF와 무관하다며 즉각 휴전을 요구했다. 수단 편인 이집트도 에티오피아가 침략을 꾸몄다고 비난했다. 갈라바트에서는 하루 새 4,975명이 피란했다. 유엔 안전보장이사회가 28일 긴급회의를 연다. 두 나라 군대가 직접 싸웠다는 발표는 아직 없다. 27일에는 수단 안보국방위원회가 에티오피아를 \"침략국\"으로 공식 선언했고, 사우디와 이집트 등 6개국이 우려하는 공동성명을 냈다.",
+   "now_en": "At dawn on Dec 25 the RSF attacked the area around Gallabat on the Ethiopian border. Sudan says the fighters crossed from Ethiopia; it has closed the crossing indefinitely, and on Dec 26 Foreign Minister Mohieddin Salem called the attack a “declaration of war”. Ethiopia's foreign ministry denied any link to the RSF and called for an immediate ceasefire. Egypt, Sudan's ally, has accused Ethiopia of plotting the aggression, and 4,975 people fled Gallabat in a single day. The UN Security Council meets in emergency session on Dec 28. Neither side has reported direct fighting between the two national armies. On Dec 27 Sudan's Security and Defence Council formally declared Ethiopia an \"aggressor state\", and six countries including Saudi Arabia and Egypt issued a joint statement of concern.",
    "drivers": [
+    {
+     "t": "수단은 27일 에티오피아를 \"침략국\"으로 선언하며 주권을 지키는 데 필요한 모든 조치를 하겠다고 했다.",
+     "t_en": "Sudan declared Ethiopia an \"aggressor state\" on Dec 27 and said it would take all measures needed to protect its sovereignty.",
+     "s": [
+      10
+     ]
+    },
     {
      "t": "이집트 관영통신은 에티오피아가 수단 침략을 꾸몄다고 비난했다. 나일강 물을 두고 맞선 두 나라의 갈등까지 얽히면 충돌이 커질 수 있다.",
      "t_en": "Egypt's state news agency carried an accusation that Ethiopia plotted the aggression. If the two countries' Nile water dispute gets drawn in, the clash could widen.",
@@ -2107,6 +2208,14 @@
      "t_en": "Prime Minister Abiy told President Macron that Ethiopia is not involved in Sudan's war and wants to stay out of it.",
      "s": [
       7
+     ]
+    },
+    {
+     "t": "에티오피아는 중립을 지키고 싶다며 RSF에 떠나라고 지시했다고 했고, 수단도 군사행동 대신 유엔과 아프리카연합의 대응을 요구했다.",
+     "t_en": "Ethiopia says it wants to stay neutral and has told the RSF to leave, and Sudan has called for UN and African Union action rather than announcing a military move.",
+     "s": [
+      10,
+      11
      ]
     }
    ],
@@ -2228,6 +2337,22 @@
      "title": "Nearly 5,000 flee Sudanese town on Ethiopian border in 1 day: UN",
      "titleKo": "유엔 \"수단 국경 마을서 하루 5,000명 가까이 피란\"",
      "url": "https://www.aa.com.tr/en/africa/nearly-5-000-flee-sudanese-town-on-ethiopian-border-in-1-day-un/4172022"
+    },
+    {
+     "outlet": "Radio Tamazuj",
+     "title": "Sudan declares Ethiopia an aggressor state",
+     "titleKo": "수단, 에티오피아를 침략국으로 선언",
+     "date": "2026-12-27",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-declares-ethiopia-an-aggressor-state",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Sudan declares Ethiopia an aggressor state as thousands flee Gallabat",
+     "titleKo": "수단, 에티오피아를 침략국으로 선언…갈라바트 수천 명 피란",
+     "date": "2026-12-27",
+     "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+     "tier": "press"
     }
    ]
   }
