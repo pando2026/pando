@@ -205930,5 +205930,8 @@
 "기사 상세 정보: 네타냐후 지지 시위 또 폭력으로, 경찰관 {0}명 부상…아이젠코트 \"정치인 살해 모의 적발, 사회 안정에 직접적 위협\"": "Article details: Pro-Netanyahu rally turns violent again, {0} police officers hurt; Eisenkot says \"plot to kill politicians uncovered, a direct threat to social stability\"",
 "기사 상세 정보: 성탄 식량 받으려다 이틀 새 약 {0}명 압사…나이지리아 칼라바르 이어 바우치, {1}월 대선 앞두고 생활고 쟁점으로": "Article details: About {0} crushed to death in two days seeking Christmas food in Nigeria: Calabar, then Bauchi, with hardship an issue before {1:mon} election",
 "기사 상세 정보: 세르비아 {0}일 대선 투표…학생 운동 후보 사이치치 유력, 과반 없으면 {1}월 {2}일쯤 결선": "Article details: Serbia votes for president on the {0:ord}; student movement candidate Saicic is favourite, runoff around {1:mon} {2} if no majority",
-"기사 상세 정보: 사상 최강 엘니뇨에 파라과이, {0}명 마을 통째로 대피…에콰도르 산사태 {1}명·페루 {2}명 사망": "Article details: Strongest El Niño on record: village of {0} evacuated entirely in Paraguay; {1} dead in Ecuador landslide and {2} in Peru"
+"기사 상세 정보: 사상 최강 엘니뇨에 파라과이, {0}명 마을 통째로 대피…에콰도르 산사태 {1}명·페루 {2}명 사망": "Article details: Strongest El Niño on record: village of {0} evacuated entirely in Paraguay; {1} dead in Ecuador landslide and {2} in Peru",
+"화살표는 한쪽이 다른 쪽을 막거나 바꿀 수 있는 권한입니다. 동그라미나 글자를 누르면 풀이가 나옵니다.": "Each arrow is a power one branch has to block or change another. Tap a circle or its text for an explanation.",
+"견제하는 힘": "Check:",
+"화살표는 헌법과 법률에 적힌 권한입니다. 실제로 얼마나 작동하는지는 V-Dem 연구소가 전문가 평가로 매긴 {0}년 지수({1}~{2})로 따로 보여 줍니다. {3} 이상을 강함, {4} 이상을 보통, 그 아래를 약함으로 나눈 것은 판도의 기준이며, 약하면 화살표를 점선으로 그립니다. 의회와 사법부 동그라미의 테두리도 이 지수만큼 채워집니다.": "The arrows show powers written in constitutions and laws. How well they work in practice is shown separately, using the V-Dem Institute's expert-rated {0} index ({1} to {2}). Pando counts {3} or higher as strong, {4} or higher as moderate and anything lower as weak; weak arrows are drawn as dashed lines. The rings around the legislature and judiciary fill up by the same index."
 }
