@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-27",
- "updatedAt": "2026-12-26T10:20:00Z",
+ "updatedAt": "2026-12-27T10:10:00Z",
  "bands": [
   {
    "k": 1,
@@ -1751,8 +1751,8 @@
    "impact": 2,
    "impactWhy": "쿠바 안의 인명 피해와 대규모 난민, 미국과 중남미 관계의 악화로 이어질 수 있다. 다만 쿠바는 석유를 수입하는 나라라 이란 때처럼 세계 원유 공급이 직접 막히지는 않는다.",
    "impactWhy_en": "It could bring casualties and mass migration from Cuba and damage US relations across Latin America. But Cuba imports its oil, so world crude supply would not be cut directly as it was with Iran.",
-   "now": "미국은 1월부터 쿠바의 석유 공급을 막고 제재를 늘려 왔다. 12월 들어 국방부 고위급이 쿠바 작전 계획을 점검했고, 관타나모 기지에 해병대 중심으로 수백 명을 더 보내기로 했다. 24일에는 미 해군 원정해상기지함이 쿠바 북동쪽 앞바다에서 포착됐다. 같은 날 트럼프 대통령은 앞으로 몇 주에 걸쳐 군사행동이 필요한지 알아내겠다고 했다. 25~26일에는 공중급유기 최소 16대가 플로리다에 도착했다고 마이애미헤럴드가 보도했다. 다만 BBC 검증팀은 공개 추적 자료에서 뚜렷한 병력 집결을 찾지 못했다고 했다. 쿠바는 맞설 준비가 됐다면서도 동등한 대화에는 응하겠다고 한다.",
-   "now_en": "Since January the US has cut off Cuba's oil supply and tightened sanctions. In December senior Pentagon officials reviewed plans for a Cuba operation, and several hundred more troops, mainly Marines, are being sent to Guantanamo Bay. On Dec 24 a US Navy expeditionary sea base was spotted off north-eastern Cuba. The same day Trump said the coming weeks would show whether military action was necessary. On Dec 25–26 at least 16 aerial refuelling tankers reached Florida, the Miami Herald reported, though BBC Verify found no obvious build-up on public tracking sites. Havana says it is ready to resist but open to dialogue on equal terms.",
+   "now": "미국은 1월부터 쿠바의 석유 공급을 막고 제재를 늘려 왔다. 12월 들어 국방부 고위급이 쿠바 작전 계획을 점검했고, 관타나모 기지에 해병대 중심으로 수백 명을 더 보내기로 했다. 24일에는 미 해군 원정해상기지함이 쿠바 북동쪽 앞바다에서 포착됐다. 같은 날 트럼프 대통령은 앞으로 몇 주에 걸쳐 군사행동이 필요한지 알아내겠다고 했다. 25~26일에는 공중급유기가 플로리다로 모였고, AFP는 비행 자료로 24시간에 최소 22대를 셌다. 다만 BBC 검증팀은 공개 추적 자료에서 뚜렷한 병력 집결을 찾지 못했다고 했다. 디아스카넬 대통령은 26일 \"항복은 없다\"고 했고, 쿠바는 동등한 대화에는 응하겠다고 한다.",
+   "now_en": "Since January the US has cut off Cuba's oil supply and tightened sanctions. In December senior Pentagon officials reviewed plans for a Cuba operation, and several hundred more troops, mainly Marines, are being sent to Guantanamo Bay. On Dec 24 a US Navy expeditionary sea base was spotted off north-eastern Cuba. The same day Trump said the coming weeks would show whether military action was necessary. On Dec 25–26 aerial refuelling tankers gathered in Florida, with AFP counting at least 22 in 24 hours from flight data, though BBC Verify found no obvious build-up on public tracking sites. President Díaz-Canel said on Dec 26 there would be \"no surrender\", while Havana says it is open to dialogue on equal terms.",
    "drivers": [
     {
      "t": "트럼프 대통령은 24일 NBC에 군사행동이 필요한지 \"앞으로 몇 주에 걸쳐 알아낼 것\"이라고 했다. 지난주에 말한 '2년'보다 시한이 크게 줄었다.",
@@ -1783,6 +1783,13 @@
      "s": [
       8,
       10
+     ]
+    },
+    {
+     "t": "AFP는 24시간 동안 미 공중급유기 최소 22대가 플로리다로 옮겼다고 집계했다. 미군은 이유를 밝히지 않았다.",
+     "t_en": "AFP counted at least 22 US tanker aircraft moving to Florida in 24 hours. The US military has not said why.",
+     "s": [
+      17
      ]
     }
    ],
@@ -2009,6 +2016,14 @@
      "title": "Why are tensions high between the US and Cuba right now?",
      "titleKo": "미국과 쿠바는 왜 지금 긴장이 높나",
      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+    },
+    {
+     "tier": "press",
+     "outlet": "SBS",
+     "date": "2026-12-27",
+     "title": "Cuban President Says \"No Surrender to U.S.\"... Tensions Rise Amid U.S. Military Buildup",
+     "titleKo": "쿠바 대통령 \"미국에 항복 없다\"…미군 집결에 긴장 고조",
+     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911275"
     }
    ]
   },
