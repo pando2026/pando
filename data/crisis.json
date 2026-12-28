@@ -8,13 +8,13 @@
     "CU",
     "US"
    ],
-   "level": "brink",
-   "status": "공격 경고",
-   "status_en": "Attack warning",
-   "title": "미국, 쿠바 공격하나",
-   "title_en": "Will the US attack Cuba?",
-   "line": "트럼프 대통령이 27일 \"쿠바를 해방시킬 기회가 있다\"고 했다. 군사행동을 할지는 몇 주 안에 정하겠다고 한 상태다. 카리브 나라들은 중재를 제안했고, 쿠바는 \"전쟁을 두려워하지 않는다\"고 했다.",
-   "line_en": "Trump said on Dec 27 \"we have a chance to free Cuba\", having promised a decision on military action within weeks. Caribbean nations have offered to mediate, and Havana says it does not fear war.",
+   "level": "war",
+   "status": "미군 공습",
+   "status_en": "US strike",
+   "title": "미국, 쿠바를 공습하다",
+   "title_en": "The US strikes Cuba",
+   "line": "28일 새벽 미군 F-35 전투기가 아바나항의 해군 조선소를 폭격했다. 트럼프 대통령은 추가 공격을 할 생각은 없지만 쿠바가 보복하면 더 강하게 공격하겠다고 했다. 쿠바는 국제법 위반이라고 규탄했다.",
+   "line_en": "Early on Dec 28 US F-35 jets bombed a naval shipyard at the Port of Havana. Trump says he is not looking to strike again but would hit harder if Cuba retaliates. Havana condemned a breach of international law.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -29,19 +29,20 @@
     {
      "h": "비밀 협상이 막혔다",
      "h_en": "Secret talks stalled",
-     "t": "미국은 제재를 풀어 주는 대신 항만·에너지 같은 국영 산업의 통제권을 내놓으라고 했다. 쿠바는 일부 개방은 받아도 통째로 넘길 수는 없다고 버텼다(USA투데이, 익명 관계자들 인용).",
-     "t_en": "Washington offered to ease sanctions if Havana gave up control of state industries such as ports and energy. Cuba would accept partial opening but not a wholesale handover (USA Today, citing unnamed sources).",
+     "t": "미국은 제재를 풀어 주는 대신 항만·에너지 같은 국영 산업의 통제권을 내놓으라고 했지만 쿠바는 거부했다(USA투데이, 익명 관계자들 인용). 트럼프 대통령은 쿠바가 공격용 드론을 모아 \"없애야 했다\"고 했다. 그런 계획이 있었는지는 분명하지 않다(AP).",
+     "t_en": "Washington offered to ease sanctions if Havana gave up control of state industries such as ports and energy; Cuba refused (USA Today, citing unnamed sources). Trump said Cuba was stockpiling attack drones and \"we had to take it out\". It is not clear that such a program existed (AP).",
      "src": [
-      2
+      2,
+      16
      ]
     },
     {
-     "h": "새 의회가 곧 열린다",
-     "h_en": "A new Congress is about to sit",
-     "t": "1월 3일부터 민주당이 의회를 이끈다. 하원 외교위원장이 될 그레고리 믹스 의원은 쿠바 전쟁에 쓸 돈을 막는 법안을 준비한다. 그래서 그 전에 움직일 동기가 생긴다는 것은 판도의 해석이다.",
-     "t_en": "Democrats take over Congress on Jan 3, and Gregory Meeks, the incoming House Foreign Affairs chair, plans a bill to block funds for a war in Cuba. That this creates an incentive to act sooner is Pando's reading.",
+     "h": "새 의회가 열리기 엿새 전이었다",
+     "h_en": "It came six days before a new Congress",
+     "t": "1월 3일부터 민주당이 상하원을 이끌며 대통령의 군사행동에 제동을 걸겠다고 벼른다(가디언). 그래서 그 전에 움직일 동기가 있었다는 것은 판도의 해석이다.",
+     "t_en": "Democrats take over both chambers on Jan 3 and vow to put guardrails on the president's use of force (The Guardian). That this gave an incentive to act first is Pando's reading.",
      "src": [
-      1,
+      17,
       3
      ]
     }
@@ -57,7 +58,7 @@
       4,
       3,
       5,
-      14
+      12
      ],
      "eco": "쿠바 혁명 뒤 빼앗긴 미국인 재산 5,913건(19억 달러, 이자를 더하면 93억 달러)을 보상받고 항만·에너지·광업·관광 시장을 열려 한다. 반면 쿠바에는 베네수엘라 같은 석유가 없다.",
      "eco_en": "Seeks redress for 5,913 certified claims on property seized after the revolution ($1.9bn, or $9.3bn with interest) and an opening of ports, energy, mining and tourism. Unlike Venezuela, Cuba has no oil to offer.",
@@ -66,12 +67,11 @@
       2,
       7
      ],
-     "mil": "쿠바에 러시아의 가장 큰 해외 도청 시설이 있고 중국과도 정보 협력을 한다고 주장한다. 러시아·이란제 드론 300대 이상이 관타나모 미군 기지를 위협할 수 있다는 정보도 내세운다. 25~26일에는 공중급유기 최소 22대를 플로리다에 모았다.",
-     "mil_en": "Says Cuba hosts Russia's largest overseas eavesdropping site and shares intelligence with China. It also points to intelligence that Cuba has more than 300 Russian and Iranian drones that could threaten the Guantanamo base. On Dec 25–26 it gathered at least 22 refuelling tankers in Florida.",
+     "mil": "쿠바가 러시아의 큰 해외 도청 시설을 두고 중국과도 정보를 나눈다고 주장한다. 28일 공습은 드론 창고 4동을 노렸고, 쿠바 영공 밖에서 이뤄졌다(CBS). 추가 공격 계획은 없다고 했다.",
+     "mil_en": "Says Cuba hosts a major Russian eavesdropping site and shares intelligence with China. The Dec 28 strike hit four drone warehouses from outside Cuban airspace (CBS), and officials say no more are planned.",
      "milSrc": [
       8,
-      9,
-      13
+      14
      ]
     },
     {
@@ -82,22 +82,22 @@
      "pol_en": "Its first aim is to keep the one-party Communist system in place since the 1959 revolution. It will talk on equal terms, but a change of government is not on the table.",
      "polSrc": [
       4,
-      10,
-      15
+      9,
+      13
      ],
      "eco": "석유 봉쇄를 푸는 일이 가장 급하다. 정부는 올해 경제가 12% 줄 것으로 본다. 군이 거느린 기업집단 가에사(GAESA)는 최대 180억 달러를 쥔 것으로 추정된다. 그래서 경제 개방은 군의 돈줄을 건드리는 문제라는 것이 판도의 해석이다.",
      "eco_en": "Ending the oil blockade is the most urgent need: the government expects the economy to shrink 12% this year. The military-run conglomerate GAESA may hold up to $18bn, so in Pando's reading opening the economy means touching the army's own purse.",
      "ecoSrc": [
       7,
       4,
-      11
+      10
      ],
-     "mil": "병력은 약 4만 5,000명으로 미군과 정면으로 맞설 수 없다. 그래서 온 국민이 무기를 드는 장기전으로 침공 비용을 높이려 한다. 드론을 가졌다는 주장은 부인하지 않으면서 자위권을 내세운다.",
-     "mil_en": "With about 45,000 troops it cannot face the US head-on, so it plans a long war fought by the whole population to raise the price of invasion. It has not denied having drones and invokes its right to self-defence.",
+     "mil": "병력은 약 4만 5,000명으로 미군과 정면으로 맞설 수 없다. 그래서 침공당하면 온 국민이 싸우는 장기전으로 맞서겠다고 해 왔다. 공습 뒤에는 자위권을 내세웠지만 보복하겠다고 하지는 않았다.",
+     "mil_en": "With about 45,000 troops it cannot face the US head-on, so it has vowed a long war fought by the whole population if invaded. Since the strike it has invoked self-defence but has not announced retaliation.",
      "milSrc": [
+      10,
       11,
-      12,
-      9
+      15
      ]
     }
    ],
@@ -109,11 +109,11 @@
     },
     {
      "d": "",
-     "t": "트럼프 대통령이 말한 '몇 주 안' 결정",
-     "t_en": "Trump's decision, promised \"within weeks\""
+     "t": "쿠바가 보복하는지, 미국과 대화에 나서는지",
+     "t_en": "Whether Cuba retaliates or opens talks with Washington"
     }
    ],
-   "risk": "cu-us-strike",
+   "risk": "cu-us-strike-again",
    "report": "2026-12-26-cuba-war-signs",
    "story": "cu-invasion-warning-1220",
    "sources": [
@@ -190,14 +190,6 @@
      "tier": "official"
     },
     {
-     "outlet": "Axios",
-     "title": "US eyes attack-drone threat from Cuba",
-     "titleKo": "미국, 쿠바의 공격용 드론 위협 주시",
-     "date": "2026-05-17",
-     "url": "https://www.axios.com/2026/05/17/us-military-drones-cuba",
-     "tier": "press"
-    },
-    {
      "outlet": "CBS News",
      "title": "Cuba's U.N. ambassador says they're ready to face any military threat from U.S.",
      "titleKo": "쿠바 유엔 대사 \"미국의 어떤 군사 위협에도 맞설 준비\"",
@@ -222,14 +214,6 @@
      "tier": "press"
     },
     {
-     "outlet": "SBS",
-     "title": "Cuban President Says \"No Surrender to U.S.\"... Tensions Rise Amid U.S. Military Buildup",
-     "titleKo": "쿠바 대통령 \"미국에 항복 없다\"…미군 급유기 22대 집결에 긴장 고조",
-     "date": "2026-12-27",
-     "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911275",
-     "tier": "press"
-    },
-    {
      "outlet": "Fox News",
      "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
      "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
@@ -243,6 +227,38 @@
      "titleKo": "카리브공동체, 쿠바·미국 중재 제안",
      "date": "2026-12-27",
      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions",
+     "tier": "press"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+     "titleKo": "미군, 몇 주간의 예고 끝에 쿠바 공습",
+     "date": "2026-12-28",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Türkiye Today",
+     "title": "Trump says no more Cuba strikes planned, claims Havana 'wants to talk'",
+     "titleKo": "트럼프 \"추가 공격 계획 없다, 쿠바가 대화 원해\"",
+     "date": "2026-12-28",
+     "url": "https://www.turkiyetoday.com/world/trump-says-no-more-cuba-strikes-planned-claims-havana-wants-to-talk-3235410",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(PBS 게재)",
+     "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+     "titleKo": "트럼프, 몇 달간의 긴장 끝에 쿠바 공습 발표",
+     "date": "2026-12-28",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "US launches 'precision strike' against Cuba, Trump says",
+     "titleKo": "미국, 쿠바 \"정밀 타격\"",
+     "date": "2026-12-28",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
      "tier": "press"
     }
    ]
@@ -258,8 +274,8 @@
    "status_en": "Aggressor label",
    "title": "수단과 에티오피아, 전쟁으로 가나",
    "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "수단이 27일 에티오피아를 \"침략국\"으로 공식 선언했다. 에티오피아는 자국 땅에서 공격이 시작되지 않았다고 부인한다. 사우디와 이집트 등 6개국이 우려를 밝혔고, 유엔 안보리가 28일 긴급회의를 연다.",
-   "line_en": "Sudan formally declared Ethiopia an \"aggressor state\" on Dec 27. Ethiopia denies the attack came from its soil. Six countries including Saudi Arabia and Egypt voiced concern, and the UN Security Council holds an emergency meeting on Dec 28.",
+   "line": "수단이 27일 에티오피아를 \"침략국\"으로 선언하고 대사를 불러들였다. 국경 통로도 닫았다. 에티오피아는 공격을 도왔다는 주장을 부인한다. 유엔 안보리가 28일 긴급회의를 연다.",
+   "line_en": "On Dec 27 Sudan declared Ethiopia an \"aggressor state\", recalled its ambassador and closed the crossing. Ethiopia denies helping the attack. The UN Security Council meets in emergency session on Dec 28.",
    "why": [
     {
      "h": "내전이 국경까지 왔다",
@@ -269,7 +285,8 @@
      "src": [
       0,
       1,
-      7
+      7,
+      9
      ]
     },
     {
@@ -421,6 +438,14 @@
      "date": "2026-12-27",
      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
      "tier": "press"
+    },
+    {
+     "outlet": "Radio Tamazuj",
+     "title": "Sudan recalls ambassador to Ethiopia after border conflict",
+     "titleKo": "수단, 국경 충돌 뒤 에티오피아 주재 대사 소환",
+     "date": "2026-12-27",
+     "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict",
+     "tier": "press"
     }
    ]
   },
@@ -435,8 +460,8 @@
    "status_en": "Fighting",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "이란은 핵 활동을 \"전보다 강하게\" 계속하겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다. 이라크에서는 친이란 무장단체와 정부의 충돌이 중재로 일단 가라앉았다.",
-   "line_en": "Iran says its nuclear work will go on \"stronger than before\", and Trump warns it is \"treading on very dangerous territory\". In Iraq, mediation has calmed the standoff between the government and a pro-Iran militia for now.",
+   "line": "미국이 중재자 없이 직접 대화하자고 요구한 서한이 드러났다. 이란은 28일 \"메시지\"를 받았다고 인정했지만 \"심리전\"이라고 비난했다. 트럼프 대통령은 전쟁의 다음 단계를 새해에 정하겠다고 했다.",
+   "line_en": "A US letter pressing Iran for direct talks without mediators has come to light. Iran confirmed on Dec 28 that it got a \"message\" but called it \"psychological warfare\". Trump says he will decide the next steps in the new year.",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
@@ -446,7 +471,8 @@
      "src": [
       0,
       1,
-      11
+      11,
+      12
      ]
     },
     {
@@ -524,8 +550,8 @@
     },
     {
      "d": "",
-     "t": "카타르·파키스탄이 중재하는 협상이 다시 잡히는지",
-     "t_en": "Whether Qatar and Pakistan can bring the sides back to talks"
+     "t": "이란이 미국의 직접 대화 요구에 답하는지",
+     "t_en": "Whether Iran answers the US demand for direct talks"
     }
    ],
    "risk": "ir-strike-resume",
@@ -626,6 +652,14 @@
      "date": "2026-12-27",
      "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
      "tier": "press"
+    },
+    {
+     "outlet": "Türkiye Today",
+     "title": "Vance, Bessent letter urged Iran to direct talks 'within days'",
+     "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
+     "date": "2026-12-28",
+     "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
+     "tier": "press"
     }
    ]
   },
@@ -640,8 +674,8 @@
    "status_en": "At war",
    "title": "휴전 끝난 우크라이나, 왜 못 멈추나",
    "title_en": "Ukraine's truce is over. Why can't it last?",
-   "line": "러시아 공습으로 27일 하루 최소 13명이 숨졌고, 우크라이나는 처음으로 자국산 미사일만 써서 러시아 미사일 부품 공장을 공격했다. 다음 휴전은 30일 밤에 시작된다.",
-   "line_en": "Russian strikes killed at least 13 people in a day on Dec 27, and Ukraine hit a Russian missile-parts plant using only its own missiles for the first time. The next truce starts late on Dec 30.",
+   "line": "러시아 외무장관이 28일 영구 휴전에 동의하지 않겠다고 했다. 러시아는 밤사이 드론 197대로 우크라이나를 공격했고 자포리자에서 3명이 숨졌다. 다음 휴전은 30일 밤에 시작된다.",
+   "line_en": "Russia's foreign minister said on Dec 28 that Moscow will not agree to a permanent ceasefire. Russia sent 197 drones overnight, killing three people in Zaporizhzhia. The next truce starts late on Dec 30.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
@@ -658,7 +692,8 @@
      "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고치고 지뢰를 깔 시간을 줘서 양쪽 모두 원하지 않는다고 했다.",
      "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions and lay mines.",
      "src": [
-      0
+      0,
+      8
      ]
     },
     {
@@ -793,6 +828,14 @@
      "titleKo": "우크라이나 \"러시아, 북한 미사일로 키이우 발전소 공격\"",
      "date": "2026-12-26",
      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant",
+     "tier": "press"
+    },
+    {
+     "outlet": "로이터(KELO 전재)",
+     "title": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+     "titleKo": "라브로프 \"러시아는 영구 휴전에 동의하지 않을 것\"",
+     "date": "2026-12-28",
+     "url": "https://kelo.com/2026/12/27/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass/",
      "tier": "press"
     }
    ]

@@ -5,14 +5,25 @@
    "kind": "special",
    "date": "2026-12-26",
    "period": "",
-   "updated": "",
-   "title": "쿠바, 다음 차례인가…전쟁 징후를 베네수엘라·이란 직전과 맞대 보니",
-   "title_en": "Is Cuba next? The warning signs, set against Venezuela and Iran on the eve of attack",
-   "hook": "미 군함이 쿠바 앞 12km까지 다가갔고 트럼프는 \"몇 주 안에\" 정하겠다고 했다. 그런데 베네수엘라와 이란을 치기 직전에 있었던 항공모함이 이번에는 없다. 이 차이는 무엇을 뜻할까?",
-   "hook_en": "A US warship has come within 12 km of Cuba and Trump says he will decide \"over the next couple of weeks\". Yet the aircraft carriers that were in place before the attacks on Venezuela and Iran are missing. What does that tell us?",
-   "summary": "판도는 2027년 3월 말까지 미국이 쿠바 땅을 군사 공격할 가능성을 약 30%로 본다. 대통령의 말과 작전 계획은 베네수엘라·이란 직전 수준까지 올라왔지만, 실제로 모인 전력은 두 경우에 훨씬 못 미친다. 그래서 전면 침공보다는 드론 시설 폭격이나 지도부를 노린 짧은 급습이 현실적인 위험이다. 앞선 두 공격은 협상이 진행 중이거나 협상 제안이 나온 직후에 시작됐기 때문에, 대화 소식만으로 안심할 수는 없다.",
-   "summary_en": "Pando puts the chance of a US military attack on Cuban soil by the end of March 2027 at about 30%. The president's language and the planning have reached the level seen before Venezuela and Iran, but the forces actually assembled fall far short of either case. The realistic danger is therefore a strike on drone sites or a brief raid on the leadership, not a full invasion. Both earlier attacks came while talks were under way or just after an offer to negotiate, so news of dialogue is not in itself reassuring.",
+   "updated": "2026-12-28",
+   "title": "쿠바 공습 이틀 전, 전쟁 징후를 베네수엘라·이란 직전과 맞대 보니",
+   "title_en": "Two days before the Cuba strike: the warning signs, set against Venezuela and Iran on the eve of attack",
+   "hook": "이 글을 낸 지 이틀 만인 28일 미국이 아바나항의 드론 시설을 공습했다. 항공모함도 없이 어떻게 공격했을까? 공습 전에 보였던 신호와 놓친 신호를 함께 짚는다.",
+   "hook_en": "On Dec 28, two days after this report came out, the US struck a drone site at the Port of Havana. How did it attack without an aircraft carrier? Here are the signals that were visible beforehand, and the one that misled.",
+   "summary": "판도는 26일 미국이 2027년 3월 말까지 쿠바 땅을 공격할 가능성을 약 30%로 보면서, 벌어진다면 전면 침공보다 드론 시설 폭격이 현실적이라고 했다. 실제 공습은 그 모습대로 이틀 만에 나왔다. 가능성을 낮게 본 까닭은 항공모함 같은 큰 전력이 없었기 때문인데, 영공 밖에서 전투기로 하는 제한된 공습에는 그런 전력이 필요하지 않았다. 아래 본문은 26일에 쓴 것을 그대로 두고 맨 위에 새 사실을 더했다.",
+   "summary_en": "On Dec 26 Pando put the chance of a US attack on Cuban soil by the end of March 2027 at about 30%, adding that a strike on drone sites was more realistic than a full invasion. The attack came in that form two days later. Our estimate was held down by the absence of heavy forces such as a carrier, but a limited strike by jets from outside Cuban airspace did not need them. The text below stands as written on Dec 26, with the new facts added at the top.",
    "points": [
+    {
+     "h": "28일 새벽, 공습이 실제로 벌어졌다",
+     "h_en": "The strike came early on Dec 28",
+     "body": "28일 새벽 2시(미국 동부 시각) 미군 F-35 전투기가 쿠바 영공 밖에서 아바나항의 해군 조선소에 있는 창고 4동을 폭격했다(CBS). 트럼프 대통령은 쿠바의 공격용 드론을 없앴다고 했지만, 쿠바에 정말 그런 계획이 있었는지는 분명하지 않다(AP). 사상자도 확인되지 않았다. 미국은 추가 공격 계획이 없다고 했고, 트럼프는 쿠바가 대화를 원한다고 했다. 쿠바는 대화 의사를 확인하지 않은 채 국제법 위반이라고 규탄했다. 앞으로는 쿠바가 보복하는지, 회담 날짜가 나오는지를 보면 된다.",
+     "body_en": "At 2 a.m. ET on Dec 28 US F-35 jets, flying outside Cuban airspace, bombed four warehouses at the naval shipyard in the Port of Havana (CBS). Trump said Cuba's attack drones had been destroyed, but it is not clear that Cuba had such a program (AP), and casualties are unconfirmed. Washington says no further strikes are planned, and Trump says Cuba wants to talk. Havana has not confirmed that and has condemned a breach of international law. What to watch now is whether Cuba retaliates and whether a date for talks is set.",
+     "src": [
+      42,
+      43,
+      44
+     ]
+    },
     {
      "h": "왜 지금인가: 석유가 끊기고, 협상이 막히고, 의회가 바뀐다",
      "h_en": "Why now: the oil stopped, the talks stalled and Congress is changing hands",
@@ -1026,6 +1037,30 @@
      "titleKo": "트럼프는 쿠바에 정확히 무엇을 요구하나",
      "date": "2026-12-22",
      "url": "https://www.irishtimes.com/world/2026/12/22/what-exactly-is-trump-demanding-from-cuba/",
+     "tier": "press"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "U.S. military launches strikes against Cuba following weeks of anticipated action",
+     "titleKo": "미군, 몇 주간의 예고 끝에 쿠바 공습",
+     "date": "2026-12-28",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Türkiye Today",
+     "title": "Trump says no more Cuba strikes planned, claims Havana 'wants to talk'",
+     "titleKo": "트럼프 \"추가 공격 계획 없다, 쿠바가 대화 원해\"",
+     "date": "2026-12-28",
+     "url": "https://www.turkiyetoday.com/world/trump-says-no-more-cuba-strikes-planned-claims-havana-wants-to-talk-3235410",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(PBS 게재)",
+     "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+     "titleKo": "트럼프, 몇 달간의 긴장 끝에 쿠바 공습 발표",
+     "date": "2026-12-28",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
      "tier": "press"
     }
    ],
