@@ -1,6 +1,6 @@
 {
  "active": true,
- "asOf": "2026-12-28",
+ "asOf": "2026-12-29",
  "items": [
   {
    "id": "cuba",
@@ -9,12 +9,12 @@
     "US"
    ],
    "level": "war",
-   "status": "미군 공습",
-   "status_en": "US strike",
-   "title": "미국, 쿠바를 공습하다",
-   "title_en": "The US strikes Cuba",
-   "line": "28일 새벽 미군 F-35 전투기가 아바나항의 해군 조선소를 폭격했다. 트럼프 대통령은 추가 공격을 할 생각은 없지만 쿠바가 보복하면 더 강하게 공격하겠다고 했다. 쿠바는 국제법 위반이라고 규탄했다.",
-   "line_en": "Early on Dec 28 US F-35 jets bombed a naval shipyard at the Port of Havana. Trump says he is not looking to strike again but would hit harder if Cuba retaliates. Havana condemned a breach of international law.",
+   "status": "공습 뒤 단교",
+   "status_en": "Ties cut",
+   "title": "쿠바, 미국과 단교하다",
+   "title_en": "Cuba cuts ties with the US",
+   "line": "28일 미군이 아바나항을 공습하자 쿠바가 몇 시간 만에 미국과 외교 관계를 끊었다. 트럼프 대통령은 \"1단계가 끝이 아니다\"라고 했다. 쿠바는 1명이 다쳤다고 했고, 유엔 안보리는 29일 긴급회의를 연다.",
+   "line_en": "Hours after US jets struck the Port of Havana on Dec 28, Cuba cut diplomatic ties. Trump said \"Phase 1 is not the end\". Cuba reported one person hurt, and the UN Security Council meets in emergency session on Dec 29.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -27,13 +27,14 @@
      ]
     },
     {
-     "h": "비밀 협상이 막혔다",
-     "h_en": "Secret talks stalled",
-     "t": "미국은 제재를 풀어 주는 대신 항만·에너지 같은 국영 산업의 통제권을 내놓으라고 했지만 쿠바는 거부했다(USA투데이, 익명 관계자들 인용). 트럼프 대통령은 쿠바가 공격용 드론을 모아 \"없애야 했다\"고 했다. 그런 계획이 있었는지는 분명하지 않다(AP).",
-     "t_en": "Washington offered to ease sanctions if Havana gave up control of state industries such as ports and energy; Cuba refused (USA Today, citing unnamed sources). Trump said Cuba was stockpiling attack drones and \"we had to take it out\". It is not clear that such a program existed (AP).",
+     "h": "대화가 있었는지조차 말이 다르다",
+     "h_en": "The two sides cannot agree they were even talking",
+     "t": "미국은 제재를 풀어 주는 대신 국영 산업의 통제권을 요구했지만 쿠바가 거부했다(USA투데이, 익명 관계자들 인용). 트럼프 대통령은 루비오 국무장관이 쿠바 지도부와 협상해 왔다고 했다. 쿠바 외무장관은 공습 전에도 후에도 대화는 없었다고 부인했다.",
+     "t_en": "Washington offered to ease sanctions if Havana gave up control of state industries; Cuba refused (USA Today, citing unnamed sources). Trump says Secretary of State Rubio had been negotiating with Cuban leaders. Cuba's foreign minister denies any talks before or after the strike.",
      "src": [
       2,
-      16
+      19,
+      18
      ]
     },
     {
@@ -67,23 +68,24 @@
       2,
       7
      ],
-     "mil": "쿠바가 러시아의 큰 해외 도청 시설을 두고 중국과도 정보를 나눈다고 주장한다. 28일 공습은 드론 창고 4동을 노렸고, 쿠바 영공 밖에서 이뤄졌다(CBS). 추가 공격 계획은 없다고 했다.",
-     "mil_en": "Says Cuba hosts a major Russian eavesdropping site and shares intelligence with China. The Dec 28 strike hit four drone warehouses from outside Cuban airspace (CBS), and officials say no more are planned.",
+     "mil": "28일 공습은 드론 창고 4동을 노렸다. 쿠바의 공격이 임박했다는 증거는 없다고 인정하면서도, 쿠바가 올바른 답을 내놓지 않으면 \"끝나지 않았다\"며 추가 공격을 내비쳤다.",
+     "mil_en": "The Dec 28 strike hit four drone warehouses. Trump concedes there was no evidence of an imminent Cuban attack, but says \"we're not finished\" if Havana does not come up with the right answers.",
      "milSrc": [
-      8,
-      14
+      14,
+      19,
+      20
      ]
     },
     {
      "name": "쿠바",
      "name_en": "Cuba",
      "code": "CU",
-     "pol": "1959년 혁명 뒤 이어 온 공산당 일당 체제를 지키는 것이 먼저다. 동등한 대화에는 응하겠지만 정권 교체는 협상 대상이 아니라는 태도다.",
-     "pol_en": "Its first aim is to keep the one-party Communist system in place since the 1959 revolution. It will talk on equal terms, but a change of government is not on the table.",
+     "pol": "1959년 혁명 뒤 이어 온 공산당 일당 체제를 지키는 것이 먼저다. 미국과 외교 관계를 끊고, 압박을 받으면서 협상하지는 않겠다고 했다. 러시아와 중국, 브라질과 멕시코의 비판을 등에 업으려 한다.",
+     "pol_en": "Its first aim is to keep the one-party Communist system in place since the 1959 revolution. It has cut ties with Washington and refuses to negotiate under pressure, leaning on criticism of the strike from Russia, China, Brazil and Mexico.",
      "polSrc": [
       4,
-      9,
-      13
+      18,
+      21
      ],
      "eco": "석유 봉쇄를 푸는 일이 가장 급하다. 정부는 올해 경제가 12% 줄 것으로 본다. 군이 거느린 기업집단 가에사(GAESA)는 최대 180억 달러를 쥔 것으로 추정된다. 그래서 경제 개방은 군의 돈줄을 건드리는 문제라는 것이 판도의 해석이다.",
      "eco_en": "Ending the oil blockade is the most urgent need: the government expects the economy to shrink 12% this year. The military-run conglomerate GAESA may hold up to $18bn, so in Pando's reading opening the economy means touching the army's own purse.",
@@ -103,14 +105,19 @@
    ],
    "next": [
     {
+     "d": "2026-12-29",
+     "t": "유엔 안보리 쿠바 긴급회의(뉴욕 오전 10시)",
+     "t_en": "UN Security Council emergency meeting on Cuba (10am New York)"
+    },
+    {
      "d": "2027-01-03",
-     "t": "민주당이 다수인 새 미국 의회 시작",
-     "t_en": "New US Congress with Democratic majorities convenes"
+     "t": "새 미국 의회 시작, 하원 쿠바 결의안 추진",
+     "t_en": "New US Congress convenes; House to take up a Cuba war powers resolution"
     },
     {
      "d": "",
-     "t": "쿠바가 보복하는지, 미국과 대화에 나서는지",
-     "t_en": "Whether Cuba retaliates or opens talks with Washington"
+     "t": "쿠바가 미국 외교관의 출국 시한을 언제로 정하는지",
+     "t_en": "What deadline Cuba sets for US diplomats to leave"
     }
    ],
    "risk": "cu-us-strike-again",
@@ -260,6 +267,38 @@
      "date": "2026-12-28",
      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
      "tier": "press"
+    },
+    {
+     "outlet": "UPI",
+     "title": "Cuba severs diplomatic ties with U.S. after military attack",
+     "titleKo": "쿠바, 미국의 군사 공격 뒤 단교",
+     "date": "2026-12-28",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991",
+     "tier": "press"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Live updates: U.S. launches precision strike against Cuba",
+     "titleKo": "미국의 쿠바 공습 실시간 소식",
+     "date": "2026-12-28",
+     "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+     "tier": "press"
+    },
+    {
+     "outlet": "France 24(AFP)",
+     "title": "Trump gives shifting justifications for Cuba strikes",
+     "titleKo": "쿠바 공습 이유 자꾸 바꾸는 트럼프",
+     "date": "2026-12-28",
+     "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+     "tier": "press"
+    },
+    {
+     "outlet": "TASS",
+     "title": "UN Security Council to hold emergency session on Cuba on December 29",
+     "titleKo": "유엔 안보리, 29일 쿠바 긴급회의",
+     "date": "2026-12-28",
+     "url": "https://tass.com/world/2242491",
+     "tier": "press"
     }
    ]
   },
@@ -274,8 +313,8 @@
    "status_en": "Aggressor label",
    "title": "수단과 에티오피아, 전쟁으로 가나",
    "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "수단이 27일 에티오피아를 \"침략국\"으로 선언하고 대사를 불러들였다. 국경 통로도 닫았다. 에티오피아는 공격을 도왔다는 주장을 부인한다. 유엔 안보리가 28일 긴급회의를 연다.",
-   "line_en": "On Dec 27 Sudan declared Ethiopia an \"aggressor state\", recalled its ambassador and closed the crossing. Ethiopia denies helping the attack. The UN Security Council meets in emergency session on Dec 28.",
+   "line": "수단은 에티오피아를 \"침략국\"으로 선언하고 에티오피아 항공기도 공격에 가담했다고 주장한다. 에티오피아는 공격을 도왔다는 주장을 부인한다. 28일 유엔 사무총장과 아프리카연합은 두 나라에 직접 대화하라고 했다.",
+   "line_en": "Sudan has declared Ethiopia an \"aggressor state\" and claims Ethiopian aircraft joined the attack. Ethiopia denies helping it. On Dec 28 the UN chief and the African Union told the two countries to talk directly.",
    "why": [
     {
      "h": "내전이 국경까지 왔다",
@@ -292,22 +331,25 @@
     {
      "h": "에티오피아가 RSF를 돕는다는 의혹이 쌓였다",
      "h_en": "Suspicion of Ethiopian help for the RSF has built up",
-     "t": "로이터는 2월 에티오피아 서부에 RSF 대원을 훈련하는 비밀 시설이 있다고 보도했다. 에티오피아는 의혹을 부인하고, 거꾸로 수단이 티그라이 반군을 돕는다고 비난한다. 수단도 이를 부인한다.",
-     "t_en": "In February Reuters reported a secret camp training RSF fighters in western Ethiopia. Ethiopia denies helping them and accuses Sudan of backing Tigrayan rebels, which Sudan denies.",
+     "t": "로이터는 2월 에티오피아 서부에 RSF 대원을 훈련하는 비밀 시설이 있다고 보도했다. 수단은 이번 공격에 에티오피아 항공기도 가담했다고 주장한다. 에티오피아는 RSF 지원을 부인하고, 거꾸로 수단이 티그라이 반군을 돕는다고 비난한다.",
+     "t_en": "In February Reuters reported a secret camp training RSF fighters in western Ethiopia. Sudan now claims Ethiopian aircraft joined the latest attack. Ethiopia denies helping the RSF and accuses Sudan of backing Tigrayan rebels.",
      "src": [
       2,
       3,
-      8
+      8,
+      12
      ]
     },
     {
      "h": "대화 창구가 닫혔다",
      "h_en": "The channels for talking have closed",
-     "t": "두 나라는 11월 서로 영사관을 닫았다. 수단은 이번 공격 뒤 두 나라를 잇는 주요 교역로인 갈라바트 통로도 무기한 막았다.",
-     "t_en": "The two countries shut each other's consulates in November. After the attack Sudan also closed the Gallabat crossing, their main trade route, indefinitely.",
+     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고, 두 나라를 잇는 주요 교역로인 갈라바트 통로도 무기한 막았다. 11월에는 서로 영사관을 닫았다. 유엔 사무총장이 아프리카연합과 함께 대화를 돕겠다고 나섰다.",
+     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing, the two countries' main trade route, indefinitely. They shut each other's consulates in November. The UN chief has offered to help broker talks with the African Union.",
      "src": [
+      9,
       2,
-      1
+      10,
+      11
      ]
     }
    ],
@@ -359,9 +401,14 @@
    ],
    "next": [
     {
-     "d": "2026-12-28",
-     "t": "유엔 안전보장이사회 긴급회의",
-     "t_en": "UN Security Council emergency meeting"
+     "d": "",
+     "t": "28일 잡힌 유엔 안보리 긴급회의의 결과",
+     "t_en": "The outcome of the UN Security Council meeting set for Dec 28"
+    },
+    {
+     "d": "",
+     "t": "두 나라가 유엔·아프리카연합의 직접 대화 제안을 받아들이는지",
+     "t_en": "Whether the two accept the UN and African Union call for direct talks"
     }
    ],
    "risk": "sd-et-war",
@@ -446,6 +493,30 @@
      "date": "2026-12-27",
      "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict",
      "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "UN chief expresses 'grave concern' over RSF cross-border attacks in Sudan's Gedaref state",
+     "titleKo": "유엔 사무총장, RSF의 국경 넘는 공격에 \"심각한 우려\"",
+     "date": "2026-12-28",
+     "url": "https://aa.com.tr/en/africa/un-chief-expresses-grave-concern-over-rsf-cross-border-attacks-in-sudan-s-gedaref-state/4173892",
+     "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "African Union calls for immediate end to hostilities along Ethiopia-Sudan border",
+     "titleKo": "아프리카연합, 에티오피아–수단 국경 적대 행위 즉각 중단 촉구",
+     "date": "2026-12-28",
+     "url": "https://aa.com.tr/en/africa/african-union-calls-for-immediate-end-to-hostilities-along-ethiopia-sudan-border/4173103",
+     "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory",
+     "titleKo": "수단, 대사 소환하며 \"에티오피아 항공기가 공격\" 주장",
+     "date": "2026-12-27",
+     "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762",
+     "tier": "press"
     }
    ]
   },
@@ -460,19 +531,18 @@
    "status_en": "Fighting",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "미국이 중재자 없이 직접 대화하자고 요구한 서한이 드러났다. 이란은 28일 \"메시지\"를 받았다고 인정했지만 \"심리전\"이라고 비난했다. 트럼프 대통령은 전쟁의 다음 단계를 새해에 정하겠다고 했다.",
-   "line_en": "A US letter pressing Iran for direct talks without mediators has come to light. Iran confirmed on Dec 28 that it got a \"message\" but called it \"psychological warfare\". Trump says he will decide the next steps in the new year.",
+   "line": "트럼프 대통령은 28일 이란이 \"마지막 시기\"에 있다며 핵 관련 시설로 의심받는 산을 공격할 수 있는 곳으로 꼽았다. 이란은 중재자 없이 직접 대화하자는 미국의 요구를 \"심리전\"이라며 받아들이지 않았다.",
+   "line_en": "Trump said on Dec 28 that Iran is \"in its final period\" and named a mountain suspected of housing nuclear work as a possible target. Iran dismissed a US demand for direct talks without mediators as \"psychological warfare\".",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
      "h_en": "The June deal collapsed",
-     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 트럼프 대통령은 27일 간접 대화가 이어진다고 했지만, 이란 외무장관은 진지한 협상이 없다고 한다.",
-     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Trump said on Dec 27 that indirect talks continue, but Iran's foreign minister says there are no serious negotiations.",
+     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란 외무장관은 진지한 협상이 없다고 하고, 트럼프 대통령은 28일 핵 관련 시설로 의심받는 픽액스산을 공격할 수 있다고 했다.",
+     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran's foreign minister says there are no serious negotiations, and on Dec 28 Trump named Pickaxe Mountain, a suspected nuclear site, as a possible target.",
      "src": [
       0,
       1,
-      11,
-      12
+      13
      ]
     },
     {
@@ -659,6 +729,14 @@
      "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
      "date": "2026-12-28",
      "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: Trump defends Iran war at Cuba news conference",
+     "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
+     "date": "2026-12-28",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
      "tier": "press"
     }
    ]

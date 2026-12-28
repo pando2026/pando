@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-28",
- "updatedAt": "2026-12-28T10:21:00Z",
+ "asOf": "2026-12-29",
+ "updatedAt": "2026-12-28T22:03:11Z",
  "bands": [
   {
    "k": 1,
@@ -54,7 +54,7 @@
     "IL"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-02-28",
    "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
    "title_en": "The US or Israel resumes air strikes on Iranian territory",
@@ -66,9 +66,16 @@
    "impact": 3,
    "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
    "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다. 26일 아라그치 외무장관은 미국과 진지한 휴전 협상이 없다고 했다. 27일 이란 원자력청장은 핵 활동을 전보다 강하게 계속하고 농축 우라늄도 내보내지 않겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다. 28일에는 미국이 5일 자 서한으로 중재자 없는 직접 대화를 요구했고 이란이 답하지 않은 사실이 드러났다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire. On Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations with the US. On Dec 27 Iran's atomic chief said nuclear work would go on \"stronger than before\" and enriched uranium would stay in the country, and Trump warned Iran was \"treading on very dangerous territory\". On Dec 28 it emerged that a Dec 5 US letter had asked for direct talks without mediators and that Iran had not replied.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다. 26일 아라그치 외무장관은 미국과 진지한 휴전 협상이 없다고 했다. 27일 이란 원자력청장은 핵 활동을 전보다 강하게 계속하고 농축 우라늄도 내보내지 않겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다. 28일에는 미국이 5일 자 서한으로 중재자 없는 직접 대화를 요구했고 이란이 답하지 않은 사실이 드러났다. 같은 날 트럼프 대통령은 이란이 \"마지막 시기\"에 있다며 핵 관련 시설로 의심받는 픽액스산을 공격할 수 있는 곳으로 꼽았다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire. On Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations with the US. On Dec 27 Iran's atomic chief said nuclear work would go on \"stronger than before\" and enriched uranium would stay in the country, and Trump warned Iran was \"treading on very dangerous territory\". On Dec 28 it emerged that a Dec 5 US letter had asked for direct talks without mediators and that Iran had not replied. The same day Trump said Iran is \"in its final period\" and named Pickaxe Mountain, a site suspected of nuclear work, as a possible target.",
    "drivers": [
+    {
+     "t": "트럼프 대통령은 쿠바를 공습한 28일 이란도 더 공격할 수 있다며 픽액스산을 구체적인 표적으로 꼽았다.",
+     "t_en": "On Dec 28, the day of the Cuba strike, Trump said he was open to hitting Iran again and named Pickaxe Mountain as a specific target.",
+     "s": [
+      24
+     ]
+    },
     {
      "t": "이란은 27일 핵 활동의 속도도 규모도 줄지 않았고 사찰도 받지 않겠다고 했다. 트럼프 대통령은 \"조심하는 게 좋을 것\"이라고 했다.",
      "t_en": "Iran said on Dec 27 that its nuclear work has not slowed and that it will not accept inspections for now. Trump replied: \"They better be careful.\"",
@@ -448,6 +455,14 @@
      "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
      "date": "2026-12-28",
      "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: Trump defends Iran war at Cuba news conference",
+     "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
+     "date": "2026-12-28",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
      "tier": "press"
     }
    ]
@@ -1809,7 +1824,7 @@
     "ET"
    ],
    "added": "2026-12-26",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-04-30",
    "title": "수단군과 에티오피아군이 직접 싸운다",
    "title_en": "Sudanese and Ethiopian government forces fight each other directly",
@@ -1821,9 +1836,16 @@
    "impact": 2,
    "impactWhy": "아프리카의 뿔 전체가 흔들린다. 이집트는 수단 정부군 편이고 에리트레아와 에티오피아도 맞서 있어, 두 나라의 전쟁은 이웃 나라로 번지기 쉽다. 홍해 뱃길과도 가깝다.",
    "impactWhy_en": "It would shake the whole Horn of Africa. Egypt backs Sudan's army, and Eritrea and Ethiopia are already at odds, so a war between the two could easily draw in neighbours. The Red Sea shipping route is close by.",
-   "now": "25일 새벽 RSF가 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다며 국경 통로를 무기한 닫았고, 모히에딘 살렘 외무장관은 26일 이를 \"전쟁 선포\"라고 불렀다. 에티오피아 외무부는 RSF와 무관하다며 즉각 휴전을 요구했다. 수단 편인 이집트도 에티오피아가 침략을 꾸몄다고 비난했다. 갈라바트에서는 하루 새 4,975명이 피란했다. 유엔 안전보장이사회가 28일 긴급회의를 연다. 두 나라 군대가 직접 싸웠다는 발표는 아직 없다. 27일에는 수단 안보국방위원회가 에티오피아를 \"침략국\"으로 공식 선언했고, 사우디와 이집트 등 6개국이 우려하는 공동성명을 냈다. 수단은 같은 날 에티오피아 주재 대사도 불러들였다.",
-   "now_en": "At dawn on Dec 25 the RSF attacked the area around Gallabat on the Ethiopian border. Sudan says the fighters crossed from Ethiopia; it has closed the crossing indefinitely, and on Dec 26 Foreign Minister Mohieddin Salem called the attack a “declaration of war”. Ethiopia's foreign ministry denied any link to the RSF and called for an immediate ceasefire. Egypt, Sudan's ally, has accused Ethiopia of plotting the aggression, and 4,975 people fled Gallabat in a single day. The UN Security Council meets in emergency session on Dec 28. Neither side has reported direct fighting between the two national armies. On Dec 27 Sudan's Security and Defence Council formally declared Ethiopia an \"aggressor state\", and six countries including Saudi Arabia and Egypt issued a joint statement of concern. The same day Sudan also recalled its ambassador to Ethiopia.",
+   "now": "25일 새벽 RSF가 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다며 국경 통로를 무기한 닫았고, 모히에딘 살렘 외무장관은 26일 이를 \"전쟁 선포\"라고 불렀다. 에티오피아 외무부는 RSF와 무관하다며 즉각 휴전을 요구했다. 수단 편인 이집트도 에티오피아가 침략을 꾸몄다고 비난했다. 갈라바트에서는 하루 새 4,975명이 피란했다. 27일에는 수단 안보국방위원회가 에티오피아를 \"침략국\"으로 공식 선언했고, 사우디와 이집트 등 6개국이 우려하는 공동성명을 냈다. 수단은 같은 날 에티오피아 주재 대사도 불러들였다. 카브룬 수단 국방장관은 에티오피아 항공기가 25일 공격에 가담했다고 주장했지만 증거는 내놓지 않았고, 두 나라 군대의 교전으로 확인한 보도는 없다. 28일 유엔 사무총장과 아프리카연합은 두 나라에 직접 대화하라고 했고, 유엔 안보리도 같은 날 긴급회의를 잡았다.",
+   "now_en": "At dawn on Dec 25 the RSF attacked the area around Gallabat on the Ethiopian border. Sudan says the fighters crossed from Ethiopia; it has closed the crossing indefinitely, and on Dec 26 Foreign Minister Mohieddin Salem called the attack a “declaration of war”. Ethiopia's foreign ministry denied any link to the RSF and called for an immediate ceasefire. Egypt, Sudan's ally, has accused Ethiopia of plotting the aggression, and 4,975 people fled Gallabat in a single day. On Dec 27 Sudan's Security and Defence Council formally declared Ethiopia an \"aggressor state\", and six countries including Saudi Arabia and Egypt issued a joint statement of concern. The same day Sudan also recalled its ambassador to Ethiopia. Sudan's defence minister, Hassan Daoud Kabroun, claimed that Ethiopian aircraft took part in the Dec 25 attack but offered no evidence, and no report has confirmed fighting between the two armies. On Dec 28 the UN chief and the African Union told the two countries to talk directly, and the Security Council scheduled an emergency meeting for the same day.",
    "drivers": [
+    {
+     "t": "수단 국방장관은 에티오피아 항공기가 국경 공격에 가담했다고 주장했다. 에티오피아군이 직접 나섰다는 주장이어서 수단이 맞대응할 명분이 될 수 있다.",
+     "t_en": "Sudan's defence minister claimed Ethiopian aircraft joined the border attack. An allegation of direct Ethiopian military action could serve as grounds for a Sudanese response.",
+     "s": [
+      14
+     ]
+    },
     {
      "t": "수단은 27일 에티오피아를 \"침략국\"으로 선언하고 대사를 소환했다. 주권을 지키는 데 필요한 모든 조치를 하겠다고 했다.",
      "t_en": "On Dec 27 Sudan declared Ethiopia an \"aggressor state\", recalled its ambassador and said it would take all necessary measures to protect its sovereignty.",
@@ -1877,10 +1899,11 @@
      ]
     },
     {
-     "t": "유엔 안보리가 28일 긴급회의를 열어 외교로 풀 자리가 생겼다.",
-     "t_en": "The UN Security Council's emergency session on Dec 28 opens a diplomatic channel.",
+     "t": "28일 유엔 사무총장이 중재를 돕겠다고 나섰고, 아프리카연합도 두 나라에 대화로 풀라고 했다.",
+     "t_en": "On Dec 28 the UN chief offered to help mediate, and the African Union urged the two countries to settle the dispute through dialogue.",
      "s": [
-      5
+      13,
+      15
      ]
     },
     {
@@ -2041,6 +2064,30 @@
      "date": "2026-12-27",
      "url": "https://www.radiotamazuj.org/en/news/article/sudan-recalls-ambassador-to-ethiopia-after-border-conflict",
      "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "UN chief expresses 'grave concern' over RSF cross-border attacks in Sudan's Gedaref state",
+     "titleKo": "유엔 사무총장, RSF의 국경 넘는 공격에 \"심각한 우려\"",
+     "date": "2026-12-28",
+     "url": "https://aa.com.tr/en/africa/un-chief-expresses-grave-concern-over-rsf-cross-border-attacks-in-sudan-s-gedaref-state/4173892",
+     "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "Sudan recalls ambassador to Ethiopia, accuses Ethiopian aircraft of attacking its territory",
+     "titleKo": "수단, 대사 소환하며 \"에티오피아 항공기가 공격\" 주장",
+     "date": "2026-12-27",
+     "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762",
+     "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "African Union calls for immediate end to hostilities along Ethiopia-Sudan border",
+     "titleKo": "아프리카연합, 에티오피아–수단 국경 적대 행위 즉각 중단 촉구",
+     "date": "2026-12-28",
+     "url": "https://aa.com.tr/en/africa/african-union-calls-for-immediate-end-to-hostilities-along-ethiopia-sudan-border/4173103",
+     "tier": "press"
     }
    ]
   },
@@ -2053,20 +2100,20 @@
     "US"
    ],
    "added": "2026-12-28",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-03-31",
    "title": "미국이 쿠바를 다시 군사 공격한다",
    "title_en": "The US attacks Cuba again",
-   "hook": "트럼프 대통령은 첫 공습 직후 더 공격할 생각은 없다고 했다. 하지만 이란에서도 제한적 공격은 한 번으로 끝나지 않았다.",
-   "hook_en": "Trump said right after the first strike that he was not looking for more. But in Iran, limited strikes did not stop at one.",
-   "like": 2,
-   "likeWhy": "판도는 약 35%로 본다. 미국이 추가 공격 계획은 없다고 하고 쿠바도 보복을 예고하지 않아 '높음'으로 보지 않았다. 그러나 쿠바의 정권 교체를 바라는 태도는 그대로이고, 쿠바가 드론을 더 가졌다는 새 주장이 나오면 다시 공격할 구실이 된다. 그래서 '낮음'으로도 두지 않았다. 첫 공습 몇 시간 뒤에 매긴 값이라 근거가 얇다.",
-   "likeWhy_en": "Pando puts it at about 35%. Washington says no more strikes are planned and Havana has not announced retaliation, so it is not 'high'. But the US still wants a change of government, and any new claim that Cuba has more drones would give it a pretext, so it is not 'low' either. This was set hours after the first strike, on thin evidence.",
+   "hook": "트럼프 대통령은 첫 공습 직후 더 공격할 생각은 없다고 했다. 몇 시간 뒤에는 \"1단계가 끝이 아니다\"라고 했다.",
+   "hook_en": "Right after the first strike Trump said he was not looking for more. Hours later he said \"Phase 1 is not the end\".",
+   "like": 3,
+   "likeWhy": "판도는 약 55%로 본다. 첫날에는 약 35%로 봤지만, 트럼프 대통령이 \"1단계가 끝이 아니다\"라며 쿠바의 답에 따라 더 공격하겠다고 했고 쿠바는 외교 관계를 끊었다. 대화가 있는지조차 두 쪽의 말이 다르다. 다만 미국은 임박한 위협이 없었다고 인정했고, 새 의회와 여론의 반대가 커서 '매우 높음'으로 보지는 않는다.",
+   "likeWhy_en": "Pando puts it at about 55%, up from about 35% on the first day. Trump now says \"Phase 1 is not the end\" and ties further strikes to Cuba's answers, while Havana has cut diplomatic relations, and the two cannot even agree on whether they are talking. But Washington concedes there was no imminent threat, and opposition in the new Congress is strong, so it is not \"very high\".",
    "impact": 2,
    "impactWhy": "공격이 되풀이되면 인명 피해와 난민이 늘고 중남미가 갈라설 수 있다. 다만 쿠바는 석유를 수입하는 나라라 세계 원유 공급이 직접 막히지는 않는다.",
    "impactWhy_en": "Repeated attacks could bring casualties and migration and split Latin America. But Cuba imports its oil, so world crude supply would not be cut directly.",
-   "now": "28일 새벽 2시(미국 동부 시각) 미군 F-35가 쿠바 영공 밖에서 아바나항의 드론 창고 4동을 공습했다. 미국 당국자들은 제한된 작전이고 추가 공격 계획은 없다고 했다. 트럼프 대통령은 쿠바가 대화를 원한다고 했지만 쿠바는 이를 확인하지 않았다. 쿠바는 국제법 위반이라고 규탄하며 주권을 존중하라고 했다.",
-   "now_en": "At 2 a.m. ET on Dec 28 US F-35s struck four drone warehouses at the Port of Havana from outside Cuban airspace. US officials called it a limited operation with no further strikes planned. Trump said Cuba wants to talk, which Havana has not confirmed. Cuba condemned a breach of international law and demanded respect for its sovereignty.",
+   "now": "28일 새벽 2시쯤(미국 동부 시각) 미군 F-35 4대가 아바나항의 드론 창고 4동을 공습했다. 쿠바는 1명이 다쳤다고 했다. 트럼프 대통령은 처음에는 추가 공격 계획이 없다고 했지만 몇 시간 뒤 기자회견에서 \"1단계가 끝이 아니다\"라며, 쿠바가 올바른 답을 내놓지 않으면 끝난 게 아니라고 했다. 쿠바는 미국과 외교 관계를 끊고 협상이 있었다는 말을 부인했다. 유엔 안보리는 29일 긴급회의를 연다.",
+   "now_en": "At about 2 a.m. ET on Dec 28 four US F-35s struck four drone warehouses at the Port of Havana. Cuba said one person was hurt. Trump first said no more strikes were planned, but hours later told reporters \"Phase 1 is not the end\" and that \"we're not finished\" if Cuba does not come up with the right answers. Cuba cut diplomatic ties and denied there had been any talks. The UN Security Council holds an emergency meeting on Dec 29.",
    "sources": [
     {
      "outlet": "CBS News",
@@ -2107,14 +2154,54 @@
      "date": "2026-12-26",
      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios",
      "tier": "press"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Live updates: U.S. launches precision strike against Cuba",
+     "titleKo": "미국의 쿠바 공습 실시간 소식",
+     "date": "2026-12-28",
+     "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709",
+     "tier": "press"
+    },
+    {
+     "outlet": "UPI",
+     "title": "Cuba severs diplomatic ties with U.S. after military attack",
+     "titleKo": "쿠바, 미국의 군사 공격 뒤 단교",
+     "date": "2026-12-28",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991",
+     "tier": "press"
+    },
+    {
+     "outlet": "France 24(AFP)",
+     "title": "Trump gives shifting justifications for Cuba strikes",
+     "titleKo": "쿠바 공습 이유 자꾸 바꾸는 트럼프",
+     "date": "2026-12-28",
+     "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Experts say US strike on Cuba violates domestic and international law",
+     "titleKo": "전문가들 \"쿠바 공습은 국내법·국제법 위반\"",
+     "date": "2026-12-28",
+     "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+     "tier": "press"
     }
    ],
    "drivers": [
     {
-     "t": "트럼프 대통령은 쿠바가 공격적으로 움직이면 \"훨씬 더 강력하고 가혹한\" 공격을 하겠다고 했다.",
-     "t_en": "Trump said any offensive move by Cuba would bring \"a much more powerful and severe attack\".",
+     "t": "트럼프 대통령은 \"1단계가 끝이 아니다\"라고 했고, 쿠바와는 짧은 기간만 대화하겠다고 했다. 더 나아갈 것이냐는 물음에는 끝까지 갈 수도 있다고 했다.",
+     "t_en": "Trump said \"Phase 1 is not the end\" and that he would talk to Cuba only for a short period. Asked whether he would go further, he said \"we may go all the way\".",
      "s": [
-      1
+      5,
+      7
+     ]
+    },
+    {
+     "t": "쿠바는 미국과 외교 관계를 끊고 미국 외교관을 내보내기로 했다. 오해를 풀 창구가 그만큼 줄었다.",
+     "t_en": "Cuba has cut diplomatic ties and will expel US diplomats, leaving fewer channels to defuse a misunderstanding.",
+     "s": [
+      6
      ]
     },
     {
@@ -2135,25 +2222,25 @@
    ],
    "brakes": [
     {
-     "t": "미국 당국자 2명은 작전이 제한적이었고 추가 공격 계획이 없다고 했다. 쿠바 쪽에도 그렇게 설명했다.",
-     "t_en": "Two US officials said the operation was limited with no further strikes planned, and that Cuba had been told so.",
+     "t": "트럼프는 쿠바의 공격이 임박했다는 증거는 없다고 인정했다. 전문가들은 공습이 미국 헌법과 유엔 헌장에 어긋난다고 본다.",
+     "t_en": "Trump conceded there was no evidence of an imminent Cuban attack, and legal experts say the strike breached both the US Constitution and the UN Charter.",
      "s": [
-      0
+      5,
+      8
      ]
     },
     {
-     "t": "트럼프는 추가 공격을 \"바라지 않는다\"며 쿠바와 협상할 준비가 돼 있다고 했다.",
-     "t_en": "Trump said he is \"not looking for\" more strikes and is ready to negotiate with Cuba.",
+     "t": "1월부터 하원을 이끄는 민주당은 새 의회 첫 주에 쿠바 군사행동을 제한하는 결의안을 추진하겠다고 했다. 공화당의 마이크 리·존 커티스 상원의원도 의회의 역할을 요구했다.",
+     "t_en": "Democrats, who run the House from January, plan a Cuba war powers resolution in the first week of the new Congress. Republican Senators Mike Lee and John Curtis have also called for Congress to have its say.",
      "s": [
-      1
+      5
      ]
     },
     {
-     "t": "1월 3일부터 의회를 이끄는 민주당이 제동을 걸겠다고 했고, 공화당의 마이크 리 상원의원도 의회 승인을 구하지 않은 까닭을 물었다.",
-     "t_en": "Democrats, who run Congress from Jan 3, vow to rein him in, and Republican Senator Mike Lee has asked why Congress was not consulted.",
+     "t": "쿠바 외무장관은 단교가 싸움을 키우려는 조치가 아니라며 더 큰 충돌을 막겠다고 했다.",
+     "t_en": "Cuba's foreign minister said cutting ties was not meant to escalate and that Havana would try to prevent further hostilities.",
      "s": [
-      3,
-      0
+      6
      ]
     }
    ],
@@ -2181,7 +2268,16 @@
    "links": {
     "story": "cu-invasion-warning-1220",
     "country": "CU"
-   }
+   },
+   "trail": [
+    [
+     "2026-12-29",
+     2,
+     3,
+     "트럼프가 \"1단계가 끝이 아니다\"라고 하고 쿠바가 단교를 선언해, 말로 풀 길은 좁아지고 추가 공격 예고는 뚜렷해졌다.",
+     "Trump said \"Phase 1 is not the end\" and Cuba cut ties, narrowing the room for talks and making the threat of more strikes explicit."
+    ]
+   ]
   }
  ],
  "record": [
