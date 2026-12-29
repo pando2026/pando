@@ -1,6 +1,6 @@
 {
  "active": true,
- "asOf": "2026-12-29",
+ "asOf": "2026-12-30",
  "items": [
   {
    "id": "cuba",
@@ -13,8 +13,8 @@
    "status_en": "Ties cut",
    "title": "쿠바, 미국과 단교하다",
    "title_en": "Cuba cuts ties with the US",
-   "line": "쿠바가 단교하자 미국은 아바나의 외교관을 내보내는 문제를 쿠바와 협의하고 있다. 미국 정부는 쿠바가 당장 공격하려던 것은 아니었다고 의회에 인정했다. 유엔 안보리는 29일 긴급회의를 연다.",
-   "line_en": "With ties cut, Washington is talking to Havana about getting its diplomats out. US officials told Congress that Cuba had not been planning an imminent attack. The UN Security Council meets in emergency session on Dec 29.",
+   "line": "유엔 안보리는 29일 미국의 쿠바 공습을 두고 3시간 넘게 회의했지만 결론을 내지 못했다. 미국 하원 민주당은 다음 주 쿠바와의 전투를 막는 결의안을 추진하고, 미국 외교관의 출국 시한은 아직 정해지지 않았다.",
+   "line_en": "The UN Security Council met for more than three hours on Dec 29 over the US strikes on Cuba but took no action. House Democrats plan a resolution next week to bar further hostilities, and no deadline has been set for US diplomats to leave.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -41,9 +41,10 @@
     {
      "h": "새 의회가 열리기 엿새 전이었다",
      "h_en": "It came six days before a new Congress",
-     "t": "1월 3일부터 민주당이 상하원을 이끌며 대통령의 군사행동에 제동을 걸겠다고 벼른다(가디언). 그래서 그 전에 움직일 동기가 있었다는 것은 판도의 해석이다.",
-     "t_en": "Democrats take over both chambers on Jan 3 and vow to put guardrails on the president's use of force (The Guardian). That this gave an incentive to act first is Pando's reading.",
+     "t": "1월 3일부터 민주당이 하원을 이끌며, 제프리스 대표는 다음 주 쿠바와의 전투를 금지하는 결의안을 추진하겠다고 했다. 그래서 그 전에 움직일 동기가 있었다는 것은 판도의 해석이다.",
+     "t_en": "Democrats take over the House on Jan 3, and their leader Hakeem Jeffries plans a resolution next week barring hostilities against Cuba. That this gave an incentive to act first is Pando's reading.",
      "src": [
+      27,
       17,
       3
      ]
@@ -106,19 +107,19 @@
    ],
    "next": [
     {
-     "d": "2026-12-29",
-     "t": "유엔 안보리 쿠바 긴급회의(뉴욕 오전 10시, 한국 시각 30일 0시)",
-     "t_en": "UN Security Council emergency meeting on Cuba (10am New York)"
-    },
-    {
      "d": "2027-01-03",
      "t": "새 미국 의회 시작, 하원 쿠바 결의안 추진",
      "t_en": "New US Congress convenes; House to take up a Cuba war powers resolution"
     },
     {
+     "d": "2027-01-04",
+     "t": "상원 민주당이 공습의 법적 근거를 밝히라고 요구한 시한",
+     "t_en": "Deadline Senate Democrats set for the White House to explain the legal basis for the strikes"
+    },
+    {
      "d": "",
-     "t": "쿠바가 미국 외교관의 출국 시한을 언제로 정하는지(29일까지 통보 없음)",
-     "t_en": "What deadline Cuba sets for US diplomats to leave (none given as of Dec 29)"
+     "t": "쿠바가 미국 외교관의 출국 시한을 언제로 정하는지",
+     "t_en": "What deadline Cuba sets for US diplomats to leave"
     }
    ],
    "risk": "cu-us-strike-again",
@@ -324,6 +325,30 @@
      "date": "2026-12-29",
      "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
      "tier": "research"
+    },
+    {
+     "outlet": "AP(KSAT 게재)",
+     "title": "The Latest: UN holds emergency meeting over US attack on Cuba",
+     "titleKo": "유엔, 미국의 쿠바 공격 놓고 긴급회의",
+     "date": "2026-12-29",
+     "url": "https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/",
+     "tier": "press"
+    },
+    {
+     "outlet": "UPI",
+     "title": "U.N. Security Council sets emergency meeting on U.S. strikes on Cuba",
+     "titleKo": "유엔 안보리, 미국의 쿠바 공습 긴급회의",
+     "date": "2026-12-29",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/29/united-nations-emergency-meeting-military-strikes-cuba/6161798555885",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Hill",
+     "title": "Jeffries says House Democrats will advance Cuba war powers resolution next week",
+     "titleKo": "제프리스 \"다음 주 하원에서 쿠바 전쟁권한 결의안 추진\"",
+     "date": "2026-12-28",
+     "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/",
+     "tier": "press"
     }
    ]
   },
@@ -574,18 +599,18 @@
    "status_en": "Fighting",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "트럼프 대통령이 호르무즈 해협을 완전히 통제한다고 한 28일, 카타르의 가스 운반선이 또 공격받고 드론에 맞은 화물선의 인도 선원 1명이 숨졌다. 이란은 직접 대화하자는 미국의 요구를 \"심리전\"이라며 받아들이지 않았다.",
-   "line_en": "On Dec 28, the day Trump claimed \"total control\" of the Strait of Hormuz, another Qatari gas carrier was hit and a drone attack on a cargo ship left an Indian sailor dead. Iran dismissed a US demand for direct talks as \"psychological warfare\".",
+   "line": "트럼프 대통령이 몇 주 안에 이란을 다시 크게 공격하는 방안을 검토한다고 악시오스가 보도했다. 이란은 29일에도 호르무즈 해협에서 유조선 4척이 기뢰에 걸려 불이 났다고 했다. 직접 대화는 시작되지 않았다.",
+   "line_en": "Trump is weighing a return to large-scale strikes on Iran within weeks, Axios reported. Iran said four more tankers caught fire after hitting mines in the Strait of Hormuz on Dec 29. Direct talks have not begun.",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
      "h_en": "The June deal collapsed",
-     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란 외무장관은 진지한 협상이 없다고 하고, 트럼프 대통령은 28일 핵 관련 시설로 의심받는 픽액스산을 공격할 수 있다고 했다.",
-     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran's foreign minister says there are no serious negotiations, and on Dec 28 Trump named Pickaxe Mountain, a suspected nuclear site, as a possible target.",
+     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란은 제재와 봉쇄를 먼저 풀어야 협상하겠다고 하고, 트럼프 대통령은 대규모 공격을 재개할지 저울질하고 있다고 보도됐다.",
+     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran says sanctions and the blockade must be lifted before it negotiates, while Trump is reported to be weighing a return to large-scale strikes.",
      "src": [
       0,
-      1,
-      13
+      16,
+      17
      ]
     },
     {
@@ -603,12 +628,13 @@
     {
      "h": "보복이 보복을 부른다",
      "h_en": "Retaliation breeds retaliation",
-     "t": "21일 이라크에서 이란군 지휘관들이 미국의 드론 공격으로 숨지자 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 바다에서는 14~20일 배가 13척 이상 공격받아 전쟁이 시작된 뒤 한 주 기준으로 가장 많았다.",
-     "t_en": "After a US drone strike in Iraq killed Iranian commanders on Dec 21, a pro-Iran militia said it hit a US base in Kuwait on Dec 24. At sea, at least 13 ships were attacked on Dec 14–20, the most in any week of the war.",
+     "t": "21일 이라크에서 이란군 지휘관들이 미국의 드론 공격으로 숨지자 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 바다에서는 14~20일 배가 13척 이상 공격받아 전쟁이 시작된 뒤 가장 많았고, 28~29일에도 유조선 피해가 이어졌다.",
+     "t_en": "After a US drone strike in Iraq killed Iranian commanders on Dec 21, a pro-Iran militia said it hit a US base in Kuwait on Dec 24. At sea, at least 13 ships were attacked on Dec 14–20, the most in any week of the war, and more tankers were hit on Dec 28–29.",
      "src": [
       4,
       5,
-      16
+      16,
+      18
      ]
     }
    ],
@@ -807,6 +833,22 @@
      "date": "2026-12-29",
      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
      "tier": "press"
+    },
+    {
+     "outlet": "Iran International(악시오스 인용)",
+     "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes",
+     "titleKo": "트럼프가 이란 공격 저울질하는 가운데 밴스, 이스라엘 안보보좌관 만난다",
+     "date": "2026-12-29",
+     "url": "https://www.iranintl.com/en/202612290787",
+     "tier": "press"
+    },
+    {
+     "outlet": "Gulf News(라이브)",
+     "title": "Strait of Hormuz Crisis: Tankers Hit as Trump Alleges Iran's Desperation for Peace",
+     "titleKo": "트럼프 \"호르무즈 완전 통제\" 주장 속 오만 앞바다 유조선 2척 피격",
+     "date": "2026-12-29",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+     "tier": "press"
     }
    ]
   },
@@ -821,8 +863,8 @@
    "status_en": "At war",
    "title": "휴전 끝난 우크라이나, 왜 못 멈추나",
    "title_en": "Ukraine's truce is over. Why can't it last?",
-   "line": "새해 휴전을 하루 앞둔 29일에도 러시아의 공격으로 자포리자에서 3명이 숨졌다. 우크라이나군은 러시아가 미사일을 70발까지 쏠 수 있다고 경고했다. 러시아는 영구 휴전에는 동의하지 않는다.",
-   "line_en": "A day before the New Year truce, Russian attacks killed three people in Zaporizhzhia on Dec 29. Ukraine's military warned that Russia could fire as many as 70 missiles. Moscow will not agree to a permanent ceasefire.",
+   "line": "러시아와 우크라이나는 30~31일 포로 1,400명을 맞바꾸고 30일 밤부터 48시간 싸움을 멈추기로 했다. 하지만 29일 자포리자에서 4명이 숨졌고, 젤렌스키 대통령은 휴전 전에 큰 공습이 올 수 있다고 경고했다.",
+   "line_en": "Russia and Ukraine are to swap 1,400 prisoners on Dec 30–31 and pause fighting for 48 hours from the night of Dec 30. But strikes killed four in Zaporizhzhia on Dec 29, and Zelensky warned of a massive attack before the truce.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
@@ -836,13 +878,13 @@
     {
      "h": "길게 멈추면 상대가 힘을 되찾는다",
      "h_en": "A longer pause would let the other side recover",
-     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 29일에도 자포리자에서 3명이 숨졌고, 우크라이나는 대규모 공습을 경고했다.",
-     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: three people were killed in Zaporizhzhia on Dec 29, and Ukraine warned of a massive strike.",
+     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 29일에도 자포리자에서 4명이 숨졌고, 우크라이나는 미사일 약 70발의 공습을 경고했다.",
+     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: four people were killed in Zaporizhzhia on Dec 29, and Ukraine warned of an attack with about 70 missiles.",
      "src": [
       0,
       8,
-      9,
-      10
+      12,
+      13
      ]
     },
     {
@@ -1001,6 +1043,30 @@
      "titleKo": "러시아 공습으로 4명 사망·키이우 정전",
      "date": "2026-12-28",
      "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Trump touts US-brokered Russia-Ukraine prisoner swap ahead of 48-hour ceasefire",
+     "titleKo": "트럼프, 48시간 휴전 앞두고 러·우 포로 교환 발표",
+     "date": "2026-12-29",
+     "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+     "tier": "press"
+    },
+    {
+     "outlet": "AFP(프랑스24 게재)",
+     "title": "Russian strikes kill four in battered southern Ukrainian city",
+     "titleKo": "러시아 공습으로 자포리자에서 4명 사망",
+     "date": "2026-12-29",
+     "url": "https://www.france24.com/en/live-news/20261229-russian-strikes-kill-four-in-battered-southern-ukrainian-city",
+     "tier": "press"
+    },
+    {
+     "outlet": "Kyiv Post",
+     "title": "Ukraine Braces for Massive Russian Attack Ahead of New Year Truce",
+     "titleKo": "새해 휴전 앞두고 러시아의 대규모 공격에 대비하는 우크라이나",
+     "date": "2026-12-29",
+     "url": "https://www.kyivpost.com/post/94190",
      "tier": "press"
     }
    ]
