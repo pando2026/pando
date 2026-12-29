@@ -13,8 +13,8 @@
    "status_en": "Ties cut",
    "title": "쿠바, 미국과 단교하다",
    "title_en": "Cuba cuts ties with the US",
-   "line": "28일 미군이 아바나항을 공습하자 쿠바가 몇 시간 만에 미국과 외교 관계를 끊었다. 트럼프 대통령은 \"1단계가 끝이 아니다\"라고 했다. 쿠바는 1명이 다쳤다고 했고, 유엔 안보리는 29일 긴급회의를 연다.",
-   "line_en": "Hours after US jets struck the Port of Havana on Dec 28, Cuba cut diplomatic ties. Trump said \"Phase 1 is not the end\". Cuba reported one person hurt, and the UN Security Council meets in emergency session on Dec 29.",
+   "line": "쿠바가 단교하자 미국은 아바나의 외교관을 내보내는 문제를 쿠바와 협의하고 있다. 미국 정부는 쿠바가 당장 공격하려던 것은 아니었다고 의회에 인정했다. 유엔 안보리는 29일 긴급회의를 연다.",
+   "line_en": "With ties cut, Washington is talking to Havana about getting its diplomats out. US officials told Congress that Cuba had not been planning an imminent attack. The UN Security Council meets in emergency session on Dec 29.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -29,12 +29,13 @@
     {
      "h": "대화가 있었는지조차 말이 다르다",
      "h_en": "The two sides cannot agree they were even talking",
-     "t": "미국은 제재를 풀어 주는 대신 국영 산업의 통제권을 요구했지만 쿠바가 거부했다(USA투데이, 익명 관계자들 인용). 트럼프 대통령은 루비오 국무장관이 쿠바 지도부와 협상해 왔다고 했다. 쿠바 외무장관은 공습 전에도 후에도 대화는 없었다고 부인했다.",
-     "t_en": "Washington offered to ease sanctions if Havana gave up control of state industries; Cuba refused (USA Today, citing unnamed sources). Trump says Secretary of State Rubio had been negotiating with Cuban leaders. Cuba's foreign minister denies any talks before or after the strike.",
+     "t": "트럼프 대통령은 루비오 국무장관이 쿠바 지도부와 협상해 왔다고 했지만 쿠바 외무장관은 대화가 없었다고 부인했다. 공습 뒤 미국 정부는 의회에 임박한 공격 계획은 없었지만 가까이에 드론을 둔 것만으로 먼저 칠 이유가 된다고 설명했다.",
+     "t_en": "Trump says Secretary of State Rubio had been negotiating with Cuban leaders; Cuba's foreign minister denies any talks. After the strike, US officials told Congress no attack was imminent but argued that having drones so close was reason enough to hit first.",
      "src": [
       2,
       19,
-      18
+      18,
+      22
      ]
     },
     {
@@ -106,7 +107,7 @@
    "next": [
     {
      "d": "2026-12-29",
-     "t": "유엔 안보리 쿠바 긴급회의(뉴욕 오전 10시)",
+     "t": "유엔 안보리 쿠바 긴급회의(뉴욕 오전 10시, 한국 시각 30일 0시)",
      "t_en": "UN Security Council emergency meeting on Cuba (10am New York)"
     },
     {
@@ -116,8 +117,8 @@
     },
     {
      "d": "",
-     "t": "쿠바가 미국 외교관의 출국 시한을 언제로 정하는지",
-     "t_en": "What deadline Cuba sets for US diplomats to leave"
+     "t": "쿠바가 미국 외교관의 출국 시한을 언제로 정하는지(29일까지 통보 없음)",
+     "t_en": "What deadline Cuba sets for US diplomats to leave (none given as of Dec 29)"
     }
    ],
    "risk": "cu-us-strike-again",
@@ -299,6 +300,30 @@
      "date": "2026-12-28",
      "url": "https://tass.com/world/2242491",
      "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'",
+     "titleKo": "쿠바 공습 실시간: 트럼프 \"먼 이론상의 위험 아니었다\"",
+     "date": "2026-12-29",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "tier": "press"
+    },
+    {
+     "outlet": "TASS",
+     "title": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
+     "titleKo": "미국과 쿠바, 아바나 외교관 출국 협의",
+     "date": "2026-12-29",
+     "url": "https://tass.com/world/2242665",
+     "tier": "press"
+    },
+    {
+     "outlet": "Security Council Report",
+     "title": "Emergency Meeting on US Military Strike in Cuba",
+     "titleKo": "미국의 쿠바 공습에 관한 안보리 긴급회의",
+     "date": "2026-12-29",
+     "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+     "tier": "research"
     }
    ]
   },
@@ -313,8 +338,8 @@
    "status_en": "Aggressor label",
    "title": "수단과 에티오피아, 전쟁으로 가나",
    "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "수단은 에티오피아를 \"침략국\"으로 선언하고 에티오피아 항공기도 공격에 가담했다고 주장한다. 에티오피아는 공격을 도왔다는 주장을 부인한다. 28일 유엔 사무총장과 아프리카연합은 두 나라에 직접 대화하라고 했다.",
-   "line_en": "Sudan has declared Ethiopia an \"aggressor state\" and claims Ethiopian aircraft joined the attack. Ethiopia denies helping it. On Dec 28 the UN chief and the African Union told the two countries to talk directly.",
+   "line": "28일 유엔 안보리가 수단과 에티오피아의 충돌을 비공개로 논의했지만 성명을 내지 못했다. 수단은 에티오피아를 \"침략국\"이라 부르며 규탄을 요구하고, 에티오피아는 이를 부인하며 직접 대화하자고 한다.",
+   "line_en": "The UN Security Council discussed the Sudan–Ethiopia clash behind closed doors on Dec 28 but issued no statement. Sudan calls Ethiopia an \"aggressor state\" and wants it condemned; Ethiopia denies the charge and proposes direct talks.",
    "why": [
     {
      "h": "내전이 국경까지 왔다",
@@ -343,13 +368,15 @@
     {
      "h": "대화 창구가 닫혔다",
      "h_en": "The channels for talking have closed",
-     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고, 두 나라를 잇는 주요 교역로인 갈라바트 통로도 무기한 막았다. 11월에는 서로 영사관을 닫았다. 유엔 사무총장이 아프리카연합과 함께 대화를 돕겠다고 나섰다.",
-     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing, the two countries' main trade route, indefinitely. They shut each other's consulates in November. The UN chief has offered to help broker talks with the African Union.",
+     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고 주요 교역로인 갈라바트 통로도 무기한 막았다. 유엔 안보리는 성명을 내지 못했다. 에티오피아 정보국장은 두 나라가 직접 안보 대화를 하자고 했지만 수단의 답은 아직 없다.",
+     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing, a main trade route, indefinitely. The Security Council produced no statement. Ethiopia's intelligence chief has proposed direct security talks, but Sudan has yet to reply.",
      "src": [
       9,
       2,
       10,
-      11
+      11,
+      13,
+      14
      ]
     }
    ],
@@ -402,13 +429,13 @@
    "next": [
     {
      "d": "",
-     "t": "28일 잡힌 유엔 안보리 긴급회의의 결과",
-     "t_en": "The outcome of the UN Security Council meeting set for Dec 28"
+     "t": "수단이 에티오피아의 직접 안보 대화 제안에 답하는지",
+     "t_en": "Whether Sudan answers Ethiopia's offer of direct security talks"
     },
     {
      "d": "",
-     "t": "두 나라가 유엔·아프리카연합의 직접 대화 제안을 받아들이는지",
-     "t_en": "Whether the two accept the UN and African Union call for direct talks"
+     "t": "아프리카연합 평화안보이사회가 수단의 요청대로 긴급회의를 여는지",
+     "t_en": "Whether the African Union Peace and Security Council holds the emergency meeting Sudan has asked for"
     }
    ],
    "risk": "sd-et-war",
@@ -517,6 +544,22 @@
      "date": "2026-12-27",
      "url": "https://aa.com.tr/en/world/sudan-recalls-ambassador-to-ethiopia-accuses-ethiopian-aircraft-of-attacking-its-territory/4172762",
      "tier": "press"
+    },
+    {
+     "outlet": "Radio Dabanga",
+     "title": "جلسة مغلقة لمجلس الأمن والسودان يطالب بإدانة إثيوبيا",
+     "titleKo": "안보리 비공개 회의…수단, 에티오피아 규탄 요구",
+     "date": "2026-12-29",
+     "url": "https://www.dabangasudan.org/ar/all-news/article/%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%BA%D9%84%D9%82%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A7%D9%85%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8",
+     "tier": "press"
+    },
+    {
+     "outlet": "Ethiopian News Agency",
+     "title": "Ethiopia Chooses Restraint Amid Sudanese Military Aggression and External Interference, Says Intelligence Chief",
+     "titleKo": "에티오피아 정보국장 \"도발에도 자제 택했다\"",
+     "date": "2026-12-29",
+     "url": "https://www.ena.et/web/eng/w/eng_10161090",
+     "tier": "official"
     }
    ]
   },
@@ -531,8 +574,8 @@
    "status_en": "Fighting",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "트럼프 대통령은 28일 이란이 \"마지막 시기\"에 있다며 핵 관련 시설로 의심받는 산을 공격할 수 있는 곳으로 꼽았다. 이란은 중재자 없이 직접 대화하자는 미국의 요구를 \"심리전\"이라며 받아들이지 않았다.",
-   "line_en": "Trump said on Dec 28 that Iran is \"in its final period\" and named a mountain suspected of housing nuclear work as a possible target. Iran dismissed a US demand for direct talks without mediators as \"psychological warfare\".",
+   "line": "트럼프 대통령이 호르무즈 해협을 완전히 통제한다고 한 28일, 카타르의 가스 운반선이 또 공격받고 드론에 맞은 화물선의 인도 선원 1명이 숨졌다. 이란은 직접 대화하자는 미국의 요구를 \"심리전\"이라며 받아들이지 않았다.",
+   "line_en": "On Dec 28, the day Trump claimed \"total control\" of the Strait of Hormuz, another Qatari gas carrier was hit and a drone attack on a cargo ship left an Indian sailor dead. Iran dismissed a US demand for direct talks as \"psychological warfare\".",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
@@ -548,22 +591,24 @@
     {
      "h": "서로 상대가 먼저 지친다고 본다",
      "h_en": "Each side thinks the other will tire first",
-     "t": "루비오 미국 국무장관은 경제 압박이 통하고 있다고 말한다. 이란은 배를 공격해 유가를 올리면 미국이 새 공격을 망설일 것으로 계산한다고 국제위기그룹은 분석했다.",
-     "t_en": "Secretary of State Rubio says economic pressure is working. Iran, the International Crisis Group reckons, is betting that attacks on shipping will push up oil prices and make Washington hesitate to strike again.",
+     "t": "루비오 미국 국무장관은 경제 압박이 통하고 있다고 말한다. 이란은 배를 공격해 유가를 올리면 미국이 새 공격을 망설일 것으로 계산한다고 국제위기그룹은 분석했다. 28일 잇따른 배 공격을 누가 했는지는 밝혀지지 않았다.",
+     "t_en": "Secretary of State Rubio says economic pressure is working. Iran, the International Crisis Group reckons, is betting that attacks on shipping will push up oil prices and make Washington hesitate to strike again. Who carried out the Dec 28 ship attacks is not established.",
      "src": [
       2,
-      3
+      3,
+      14,
+      15
      ]
     },
     {
      "h": "보복이 보복을 부른다",
      "h_en": "Retaliation breeds retaliation",
-     "t": "21일 이라크에서 이란군 지휘관들이 드론 공격으로 숨졌고, 미국 당국자는 미국이 한 일이라고 확인했다. 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔고, 26일에는 바그다드 미국 대사관 주변 주민에게 떨어지라고 경고했다.",
-     "t_en": "A Dec 21 drone strike in Iraq killed Iranian commanders, and a US official confirmed it was American. A pro-Iran militia says it attacked a US base in Kuwait on Dec 24, and on Dec 26 it told people near the US embassy in Baghdad to move away.",
+     "t": "21일 이라크에서 이란군 지휘관들이 미국의 드론 공격으로 숨지자 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 바다에서는 14~20일 배가 13척 이상 공격받아 전쟁이 시작된 뒤 한 주 기준으로 가장 많았다.",
+     "t_en": "After a US drone strike in Iraq killed Iranian commanders on Dec 21, a pro-Iran militia said it hit a US base in Kuwait on Dec 24. At sea, at least 13 ships were attacked on Dec 14–20, the most in any week of the war.",
      "src": [
       4,
       5,
-      10
+      16
      ]
     }
    ],
@@ -738,6 +783,30 @@
      "date": "2026-12-28",
      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
      "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+     "titleKo": "카타르 가스 운반선, 호르무즈 해협에서 정체불명 물체에 피격",
+     "date": "2026-12-29",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+     "tier": "press"
+    },
+    {
+     "outlet": "Onmanorama(PTI)",
+     "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
+     "titleKo": "호르무즈 해협 상선 공격으로 인도 선원 사망",
+     "date": "2026-12-29",
+     "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+     "titleKo": "트럼프 \"호르무즈 완전 통제\", 이란은 미국의 대화 진정성 의심",
+     "date": "2026-12-29",
+     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+     "tier": "press"
     }
    ]
   },
@@ -752,8 +821,8 @@
    "status_en": "At war",
    "title": "휴전 끝난 우크라이나, 왜 못 멈추나",
    "title_en": "Ukraine's truce is over. Why can't it last?",
-   "line": "러시아 외무장관이 28일 영구 휴전에 동의하지 않겠다고 했다. 러시아는 밤사이 드론 197대로 우크라이나를 공격했고 자포리자에서 3명이 숨졌다. 다음 휴전은 30일 밤에 시작된다.",
-   "line_en": "Russia's foreign minister said on Dec 28 that Moscow will not agree to a permanent ceasefire. Russia sent 197 drones overnight, killing three people in Zaporizhzhia. The next truce starts late on Dec 30.",
+   "line": "새해 휴전을 하루 앞둔 29일에도 러시아의 공격으로 자포리자에서 3명이 숨졌다. 우크라이나군은 러시아가 미사일을 70발까지 쏠 수 있다고 경고했다. 러시아는 영구 휴전에는 동의하지 않는다.",
+   "line_en": "A day before the New Year truce, Russian attacks killed three people in Zaporizhzhia on Dec 29. Ukraine's military warned that Russia could fire as many as 70 missiles. Moscow will not agree to a permanent ceasefire.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
@@ -767,11 +836,13 @@
     {
      "h": "길게 멈추면 상대가 힘을 되찾는다",
      "h_en": "A longer pause would let the other side recover",
-     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고치고 지뢰를 깔 시간을 줘서 양쪽 모두 원하지 않는다고 했다.",
-     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions and lay mines.",
+     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 29일에도 자포리자에서 3명이 숨졌고, 우크라이나는 대규모 공습을 경고했다.",
+     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: three people were killed in Zaporizhzhia on Dec 29, and Ukraine warned of a massive strike.",
      "src": [
       0,
-      8
+      8,
+      9,
+      10
      ]
     },
     {
@@ -914,6 +985,22 @@
      "titleKo": "라브로프 \"러시아는 영구 휴전에 동의하지 않을 것\"",
      "date": "2026-12-28",
      "url": "https://kelo.com/2026/12/27/russia-wont-agree-to-a-permanent-ceasefire-lavrov-tells-tass/",
+     "tier": "press"
+    },
+    {
+     "outlet": "NV",
+     "title": "Російський обстріл Запоріжжя — загинули жінка і двоє чоловіків, кілька поранених",
+     "titleKo": "러시아의 자포리자 공격…여성 1명·남성 2명 사망",
+     "date": "2026-12-29",
+     "url": "https://nv.ua/ukr/ukraine/events/rosiyskiy-obstril-zaporizhzhya-zaginuli-zhinka-i-dvoye-cholovikiv-kilka-poranenih-50671648.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "AP(ABC News 게재)",
+     "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+     "titleKo": "러시아 공습으로 4명 사망·키이우 정전",
+     "date": "2026-12-28",
+     "url": "https://abcnews.com/International/wireStory/russian-strikes-ukraine-kill-4-bring-new-blackouts-139205793",
      "tier": "press"
     }
    ]

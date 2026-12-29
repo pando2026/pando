@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-29",
- "updatedAt": "2026-12-28T22:03:11Z",
+ "updatedAt": "2026-12-29T10:12:36Z",
  "bands": [
   {
    "k": 1,
@@ -66,8 +66,8 @@
    "impact": 3,
    "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
    "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다. 26일 아라그치 외무장관은 미국과 진지한 휴전 협상이 없다고 했다. 27일 이란 원자력청장은 핵 활동을 전보다 강하게 계속하고 농축 우라늄도 내보내지 않겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다. 28일에는 미국이 5일 자 서한으로 중재자 없는 직접 대화를 요구했고 이란이 답하지 않은 사실이 드러났다. 같은 날 트럼프 대통령은 이란이 \"마지막 시기\"에 있다며 핵 관련 시설로 의심받는 픽액스산을 공격할 수 있는 곳으로 꼽았다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire. On Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations with the US. On Dec 27 Iran's atomic chief said nuclear work would go on \"stronger than before\" and enriched uranium would stay in the country, and Trump warned Iran was \"treading on very dangerous territory\". On Dec 28 it emerged that a Dec 5 US letter had asked for direct talks without mediators and that Iran had not replied. The same day Trump said Iran is \"in its final period\" and named Pickaxe Mountain, a site suspected of nuclear work, as a possible target.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명과 이라크인 1명이 숨졌는데, 악시오스는 미국 당국자를 인용해 미국이 한 공격이라고 보도했고 미군은 논평을 거부했다. 이튿날 이란 혁명수비대는 쿠웨이트 알리 알살렘 기지의 미군 패트리엇 시설을 공격했다고 주장했다. 다만 트럼프 대통령은 같은 날 아이젠코트 이스라엘 총리를 만난 뒤 새 공격에 \"당장의 계획은 없다\"고 했다. 하지만 23일에는 이란이 달라지지 않으면 \"끝내 버리겠다\"고 했다. 이란군은 24일 이틀 동안 배 11척이 호르무즈 해협 동쪽에서 기뢰에 걸려 불이 났다고 주장했다. 같은 날 오만 앞바다에서는 유조선이 공격받아 인도인 선원 2명이 실종됐고, 이라크에서는 친이란 무장단체 카타이브 헤즈볼라의 차량이 폭발해 최소 5명이 숨졌다고 보도됐다. 두 사건 모두 누가 했는지 밝혀지지 않았다. 25일에는 카타이브 헤즈볼라가 21일 공격에 보복하려고 전날 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 이 단체가 미국 표적을 공격했다고 나선 것은 4월 휴전 뒤 처음이다. 26일 아라그치 외무장관은 미국과 진지한 휴전 협상이 없다고 했다. 27일 이란 원자력청장은 핵 활동을 전보다 강하게 계속하고 농축 우라늄도 내보내지 않겠다고 했고, 트럼프 대통령은 이란이 \"매우 위험한 영역\"에 들어서고 있다고 경고했다. 28일에는 미국이 5일 자 서한으로 중재자 없는 직접 대화를 요구했고 이란이 답하지 않은 사실이 드러났다. 같은 날 트럼프 대통령은 이란이 \"마지막 시기\"에 있다며 핵 관련 시설로 의심받는 픽액스산을 공격할 수 있는 곳으로 꼽았다. 그날 호르무즈 해협에서는 카타르 가스 운반선이 정체불명의 물체에 맞았고, 화물선이 드론 공격을 받아 인도 선원 1명이 숨졌다. 바다 위의 공격은 판정에 넣지 않는다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians and one Iraqi; Axios, citing US officials, reported that the US carried it out, while the US military declined to comment. The next day Iran's Revolutionary Guards claimed to have hit US Patriot facilities at Ali Al Salem base in Kuwait. But the same day President Trump, after meeting Israeli Prime Minister Eisenkot, said there was \"no immediate plan\" for new strikes. On Dec 23, however, he said the US would “just finish it off” if Iran does not behave. On Dec 24 Iran's army claimed that 11 vessels had caught fire after hitting mines east of the Strait of Hormuz in two days. The same day a tanker was attacked off Oman, leaving two Indian crew missing, and vehicles of the pro-Iran armed group Kataib Hezbollah blew up in Iraq, reportedly killing at least five. Responsibility for neither has been established. On Dec 25 Kataib Hezbollah said it had attacked a US base in Kuwait the day before in retaliation for the Dec 21 strike, the first attack on a US target it has claimed since the April ceasefire. On Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations with the US. On Dec 27 Iran's atomic chief said nuclear work would go on \"stronger than before\" and enriched uranium would stay in the country, and Trump warned Iran was \"treading on very dangerous territory\". On Dec 28 it emerged that a Dec 5 US letter had asked for direct talks without mediators and that Iran had not replied. The same day Trump said Iran is \"in its final period\" and named Pickaxe Mountain, a site suspected of nuclear work, as a possible target. That day in the Strait of Hormuz a Qatari gas carrier was hit by unidentified objects and a drone attack on a cargo ship left an Indian sailor dead. Attacks at sea do not count toward the ruling.",
    "drivers": [
     {
      "t": "트럼프 대통령은 쿠바를 공습한 28일 이란도 더 공격할 수 있다며 픽액스산을 구체적인 표적으로 꼽았다.",
@@ -463,6 +463,22 @@
      "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
      "date": "2026-12-28",
      "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+     "titleKo": "카타르 가스 운반선, 호르무즈 해협에서 정체불명 물체에 피격",
+     "date": "2026-12-29",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+     "tier": "press"
+    },
+    {
+     "outlet": "Onmanorama(PTI)",
+     "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
+     "titleKo": "호르무즈 해협 상선 공격으로 인도 선원 사망",
+     "date": "2026-12-29",
+     "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html",
      "tier": "press"
     }
    ]
@@ -883,7 +899,7 @@
     "AF"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "until": "2027-05-31",
    "title": "파키스탄과 아프가니스탄의 교전이 다시 크게 번진다",
    "title_en": "Fighting between Pakistan and Afghanistan escalates again",
@@ -895,8 +911,8 @@
    "impact": 2,
    "impactWhy": "파키스탄은 핵무기를 가진 나라이고, 교전이 큰 도시로 번지면 피란민과 주변국 불안으로 이어진다. 한국 경제에 직접 닿는 영향은 작다.",
    "impactWhy_en": "Pakistan is a nuclear-armed state, and fighting that reaches major cities would mean displacement and instability for its neighbours. The direct effect on Korea's economy is small.",
-   "now": "두 나라의 교전은 12월에 다시 커졌다. 4~5일 무장세력이 파키스탄 발루치스탄의 레코디크 구리·금 광산을 습격하자 파키스탄은 8일 아프가니스탄 님로즈주를 공습해 36명을 사살했다고 했고, 아프간은 드론으로 보복했다고 주장했다. 23일 새벽에는 파크티카주도 공습했다. 파키스탄은 무장단체 조직원 19명을 사살했다고 했지만, 탈레반 정부는 어린이와 여성을 포함해 12명이 숨졌다고 했고, 유엔은 민간인이 최소 8명 숨졌다고 했다. 아프간은 같은 날 파키스탄 북와지리스탄을 보복 공습했다고 주장했지만 파키스탄은 부인했다. 24일에는 파키스탄 카이베르의 장례식에서 자살 폭탄이 터져 최소 27명이 숨졌고, 파키스탄 정보장관은 \"아프간 땅과 연결\"됐다고 했다. 배후로 지목된 파키스탄탈레반은 부인했다. 앞서 9월 말에 시작된 충돌에서는 10월 1일 쿠나르·헬만드 공습으로 민간인이 적어도 10명 숨졌다고 유엔이 확인했다. 국제위기그룹은 두 나라 상황을 9월에는 '악화', 10월에는 '변동 없음'으로 분류했다.",
-   "now_en": "Fighting between the two countries flared again in December. After militants raided the Reko Diq copper and gold mine in Pakistan's Balochistan on Dec 4–5, Pakistan struck Afghanistan's Nimroz province on Dec 8, claiming 36 killed, and Afghanistan said it retaliated with drones. Before dawn on Dec 23 Pakistan also struck Paktika province. It said 19 militants were killed; the Taliban government said 12 people died, including women and children, and the UN put civilian deaths at no fewer than eight. Afghanistan claimed a retaliatory air strike on Pakistan's North Waziristan the same day, which Pakistan denied. On Dec 24 a suicide bombing at a funeral in Pakistan's Khyber district killed at least 27; Pakistan's information minister said it was “linked to Afghan soil”. The Pakistani Taliban, blamed by police, denied involvement. In the round that began in late September, the UN confirmed at least ten civilian deaths in strikes on Kunar and Helmand on Oct 1. The International Crisis Group rated both countries 'deteriorated' in September and 'unchanged' in October.",
+   "now": "두 나라의 교전은 12월에 다시 커졌다. 4~5일 무장세력이 파키스탄 발루치스탄의 레코디크 구리·금 광산을 습격하자 파키스탄은 8일 아프가니스탄 님로즈주를 공습해 36명을 사살했다고 했고, 아프간은 드론으로 보복했다고 주장했다. 23일 새벽에는 파크티카주도 공습했다. 파키스탄은 무장단체 조직원 19명을 사살했다고 했지만, 탈레반 정부는 어린이와 여성을 포함해 12명이 숨졌다고 했고, 유엔은 민간인이 최소 8명 숨졌다고 했다. 아프간은 같은 날 파키스탄 북와지리스탄을 보복 공습했다고 주장했지만 파키스탄은 부인했다. 24일에는 파키스탄 카이베르의 장례식에서 자살 폭탄이 터져 최소 27명이 숨졌고, 파키스탄 정보장관은 \"아프간 땅과 연결\"됐다고 했다. 배후로 지목된 파키스탄탈레반은 부인했다. 27일 무타키 아프간 외무장관은 협상에서 물러나지 않았지만 파키스탄의 요구는 받아들일 수 없다고 했고, 다음 날 파키스탄 외교부는 검증 가능한 행동이 먼저라고 답했다. 앞서 9월 말에 시작된 충돌에서는 10월 1일 쿠나르·헬만드 공습으로 민간인이 적어도 10명 숨졌다고 유엔이 확인했다. 국제위기그룹은 두 나라 상황을 9월에는 '악화', 10월에는 '변동 없음'으로 분류했다.",
+   "now_en": "Fighting between the two countries flared again in December. After militants raided the Reko Diq copper and gold mine in Pakistan's Balochistan on Dec 4–5, Pakistan struck Afghanistan's Nimroz province on Dec 8, claiming 36 killed, and Afghanistan said it retaliated with drones. Before dawn on Dec 23 Pakistan also struck Paktika province. It said 19 militants were killed; the Taliban government said 12 people died, including women and children, and the UN put civilian deaths at no fewer than eight. Afghanistan claimed a retaliatory air strike on Pakistan's North Waziristan the same day, which Pakistan denied. On Dec 24 a suicide bombing at a funeral in Pakistan's Khyber district killed at least 27; Pakistan's information minister said it was “linked to Afghan soil”. The Pakistani Taliban, blamed by police, denied involvement. On Dec 27 Afghan Foreign Minister Muttaqi said Kabul had not left the talks but found Pakistan's demands unacceptable; the next day Pakistan's Foreign Office replied that verifiable action must come first. In the round that began in late September, the UN confirmed at least ten civilian deaths in strikes on Kunar and Helmand on Oct 1. The International Crisis Group rated both countries 'deteriorated' in September and 'unchanged' in October.",
    "drivers": [
     {
      "t": "파키스탄이 12월에만 8일과 23일 두 차례 아프간 영토를 공습했고, 탈레반 정부는 두 번째 공습 뒤 \"책임을 져야 한다\"고 했다. 아프간은 북와지리스탄을 보복 공습했다고 주장했다. 공습과 보복이 되풀이되고 있다.",
@@ -1054,6 +1070,14 @@
      "title": "Over 20 killed, 30 injured in suicide attack during funeral prayers in KP's Khyber",
      "titleKo": "카이베르 장례 기도 중 자살 공격, 20여 명 사망",
      "url": "https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
+    },
+    {
+     "outlet": "The Express Tribune",
+     "title": "Pakistan committed to Afghan dialogue but will not compromise on national security: FO",
+     "titleKo": "파키스탄 외교부 \"대화 원하지만 안보는 타협 못 해\"",
+     "date": "2026-12-28",
+     "url": "https://tribune.com.pk/story/2647843/pakistan-committed-to-dialogue-but-will-not-compromise-on-security-fo-says-in-response-to-afghan-fm",
+     "tier": "press"
     }
    ],
    "trail": [
@@ -1435,7 +1459,7 @@
     "RU"
    ],
    "added": "2026-12-02",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "until": "2027-05-31",
    "title": "러시아군과 나토 회원국 군이 직접 충돌해 사상자가 난다",
    "title_en": "Russian and NATO-member forces clash directly, with casualties",
@@ -1447,8 +1471,8 @@
    "impact": 3,
    "impactWhy": "나토 회원국이 공격받으면 집단방위 조항(한 나라에 대한 공격을 모두에 대한 공격으로 보는 북대서양조약 5조)이 걸린다. 유럽 전쟁이 세계 전쟁으로 넓어지는 문턱이다.",
    "impactWhy_en": "An attack on a NATO member engages the collective-defence clause (Article 5 of the North Atlantic Treaty, under which an attack on one is an attack on all): the threshold at which a European war becomes a wider one.",
-   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 물체를 격추했다. 이틀 뒤 스투브 대통령은 폭발물을 실은 러시아 Kh-101 순항미사일일 가능성이 매우 높다고 밝혔다. 다친 사람은 없고, 핀란드는 고의로 볼 이유가 아직 없다고 했다. 25일 저녁에는 포르보 앞바다 상공에서 러시아 군용기의 영공 침범이 또 의심된다고 발표했다. 26일에는 러시아 드론으로 보이는 무인기가 폴란드 영공에 들어와 국경 근처 밭에 떨어졌다. 다친 사람은 보도되지 않았고, 폴란드는 우크라이나군의 전파 방해로 경로를 벗어난 것으로 봤다. 27일 핀란드 경찰은 23일 격추한 물체가 러시아 Kh-101 순항미사일이라고 공식 확인했다.",
-   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an object that had crossed the border from the Russian side. Two days later President Stubb said it was “highly likely” a Russian Kh-101 cruise missile carrying explosives. No one was hurt, and Finland said it had no reason so far to believe the act was deliberate. On the evening of Dec 25 it reported another suspected violation, by a Russian military aircraft over the sea off Porvoo. On Dec 26 a suspected Russian drone entered Polish airspace and crashed in a field near the border. No injuries were reported, and Poland believes Ukrainian jamming threw it off course. On Dec 27 Finnish police confirmed that the object shot down on Dec 23 was a Russian Kh-101 cruise missile.",
+   "now": "에스토니아는 러시아와의 육로 국경 통과소를 최소 6개월 닫았다. 마르구스 차흐나 외무장관은 러시아의 파괴 공작과 위협이 늘어난 데 대한 대응이라고 했고, 에스토니아 당국은 자국 드론 제조업체 방화 시도를 러시아 군 정보기관이 지시했다고 본다(러시아는 부인). 러시아 외무부는 11월 23일 에스토니아 대사대리를 불러 항의하며 이 조치가 \"러시아와의 열린 전쟁을 일으키기 직전\"이라고 했다. 마르크 뤼터 나토 사무총장은 같은 날 상황을 지켜보고 있고 필요하면 대응할 선택지가 있다고 했다. 12월 23일에는 핀란드 공군이 러시아 쪽 국경을 넘어온 물체를 격추했다. 이틀 뒤 스투브 대통령은 폭발물을 실은 러시아 Kh-101 순항미사일일 가능성이 매우 높다고 밝혔다. 다친 사람은 없고, 핀란드는 고의로 볼 이유가 아직 없다고 했다. 25일 저녁에는 포르보 앞바다 상공에서 러시아 군용기의 영공 침범이 또 의심된다고 발표했다. 26일에는 러시아 드론으로 보이는 무인기가 폴란드 영공에 들어와 국경 근처 밭에 떨어졌다. 다친 사람은 보도되지 않았고, 폴란드는 우크라이나군의 전파 방해로 경로를 벗어난 것으로 봤다. 27일 핀란드 경찰은 23일 격추한 물체가 러시아 Kh-101 순항미사일이라고 공식 확인했다. 28일 푸틴 대통령은 스투브 대통령에게 먼저 전화해 미사일이 러시아 것이며 기술 결함으로 넘어갔다고 인정했고, 스투브는 푸틴이 사과했다고 전했다. 두 나라가 충돌로 키우지 않으려 한다는 신호로 볼 수 있지만, 핀란드는 조사를 계속한다.",
+   "now_en": "Estonia has closed its road crossings with Russia for at least six months. Foreign Minister Margus Tsahkna called it a response to a growing number of Russian acts of sabotage and intimidation, and Estonian authorities say Russian military intelligence ordered an attempted arson at an Estonian drone maker (Moscow denies it). On Nov 23 Russia's foreign ministry summoned Estonia's chargé d'affaires and said the move was “on the verge of triggering open war with Russia”. NATO Secretary General Mark Rutte said the same day that the alliance was monitoring the situation and had options to respond if needed. On Dec 23 Finland's air force shot down an object that had crossed the border from the Russian side. Two days later President Stubb said it was “highly likely” a Russian Kh-101 cruise missile carrying explosives. No one was hurt, and Finland said it had no reason so far to believe the act was deliberate. On the evening of Dec 25 it reported another suspected violation, by a Russian military aircraft over the sea off Porvoo. On Dec 26 a suspected Russian drone entered Polish airspace and crashed in a field near the border. No injuries were reported, and Poland believes Ukrainian jamming threw it off course. On Dec 27 Finnish police confirmed that the object shot down on Dec 23 was a Russian Kh-101 cruise missile. On Dec 28 Putin phoned Stubb and acknowledged that the missile was Russian, saying a technical fault had sent it over the border; Stubb said Putin apologised. That can be read as a sign neither side wants a clash, though Finland's investigation goes on.",
    "drivers": [
     {
      "t": "핀란드의 두 사건에 이어 폴란드에도 러시아 드론으로 보이는 무인기가 떨어졌다. 나흘 사이 나토 두 나라의 영공이 세 차례 뚫리거나 뚫린 것으로 의심됐다.",
@@ -1673,6 +1697,14 @@
      "date": "2026-12-27",
      "url": "https://kyivindependent.com/suspected-russian-drone-crashes-explodes-in-moldova-near-border-with-ukraine-amid-overnight-attack/",
      "tier": "press"
+    },
+    {
+     "outlet": "핀란드 대통령실",
+     "title": "Presidentti Stubb kävi puhelinkeskustelun presidentti Putinin kanssa",
+     "titleKo": "스투브 대통령, 푸틴 대통령과 통화",
+     "date": "2026-12-28",
+     "url": "https://www.presidentti.fi/presidentti-stubb-kavi-puhelinkeskustelun-presidentti-putinin-kanssa/",
+     "tier": "official"
     }
    ]
   },
@@ -1836,8 +1868,8 @@
    "impact": 2,
    "impactWhy": "아프리카의 뿔 전체가 흔들린다. 이집트는 수단 정부군 편이고 에리트레아와 에티오피아도 맞서 있어, 두 나라의 전쟁은 이웃 나라로 번지기 쉽다. 홍해 뱃길과도 가깝다.",
    "impactWhy_en": "It would shake the whole Horn of Africa. Egypt backs Sudan's army, and Eritrea and Ethiopia are already at odds, so a war between the two could easily draw in neighbours. The Red Sea shipping route is close by.",
-   "now": "25일 새벽 RSF가 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다며 국경 통로를 무기한 닫았고, 모히에딘 살렘 외무장관은 26일 이를 \"전쟁 선포\"라고 불렀다. 에티오피아 외무부는 RSF와 무관하다며 즉각 휴전을 요구했다. 수단 편인 이집트도 에티오피아가 침략을 꾸몄다고 비난했다. 갈라바트에서는 하루 새 4,975명이 피란했다. 27일에는 수단 안보국방위원회가 에티오피아를 \"침략국\"으로 공식 선언했고, 사우디와 이집트 등 6개국이 우려하는 공동성명을 냈다. 수단은 같은 날 에티오피아 주재 대사도 불러들였다. 카브룬 수단 국방장관은 에티오피아 항공기가 25일 공격에 가담했다고 주장했지만 증거는 내놓지 않았고, 두 나라 군대의 교전으로 확인한 보도는 없다. 28일 유엔 사무총장과 아프리카연합은 두 나라에 직접 대화하라고 했고, 유엔 안보리도 같은 날 긴급회의를 잡았다.",
-   "now_en": "At dawn on Dec 25 the RSF attacked the area around Gallabat on the Ethiopian border. Sudan says the fighters crossed from Ethiopia; it has closed the crossing indefinitely, and on Dec 26 Foreign Minister Mohieddin Salem called the attack a “declaration of war”. Ethiopia's foreign ministry denied any link to the RSF and called for an immediate ceasefire. Egypt, Sudan's ally, has accused Ethiopia of plotting the aggression, and 4,975 people fled Gallabat in a single day. On Dec 27 Sudan's Security and Defence Council formally declared Ethiopia an \"aggressor state\", and six countries including Saudi Arabia and Egypt issued a joint statement of concern. The same day Sudan also recalled its ambassador to Ethiopia. Sudan's defence minister, Hassan Daoud Kabroun, claimed that Ethiopian aircraft took part in the Dec 25 attack but offered no evidence, and no report has confirmed fighting between the two armies. On Dec 28 the UN chief and the African Union told the two countries to talk directly, and the Security Council scheduled an emergency meeting for the same day.",
+   "now": "25일 새벽 RSF가 에티오피아 국경의 갈라바트 일대를 공격했다. 수단은 RSF가 에티오피아에서 넘어왔다며 국경 통로를 무기한 닫았고, 모히에딘 살렘 외무장관은 26일 이를 \"전쟁 선포\"라고 불렀다. 에티오피아 외무부는 RSF와 무관하다며 즉각 휴전을 요구했다. 수단 편인 이집트도 에티오피아가 침략을 꾸몄다고 비난했다. 갈라바트에서는 하루 새 4,975명이 피란했다. 27일에는 수단 안보국방위원회가 에티오피아를 \"침략국\"으로 공식 선언했고, 사우디와 이집트 등 6개국이 우려하는 공동성명을 냈다. 수단은 같은 날 에티오피아 주재 대사도 불러들였다. 카브룬 수단 국방장관은 에티오피아 항공기가 25일 공격에 가담했다고 주장했지만 증거는 내놓지 않았고, 두 나라 군대의 교전으로 확인한 보도는 없다. 28일 유엔 사무총장과 아프리카연합은 두 나라에 직접 대화하라고 했고, 유엔 안보리는 같은 날 비공개로 모였지만 성명을 내지 못했다. 29일 공개된 인터뷰에서 레드완 후세인 에티오피아 정보국장은 보복 대신 자제를 택했다며 직접 안보 대화를 제안했다. 다만 수단군이 에티오피아를 드론으로 공격했다고도 주장했다. 이 주장은 확인되지 않았다.",
+   "now_en": "At dawn on Dec 25 the RSF attacked the area around Gallabat on the Ethiopian border. Sudan says the fighters crossed from Ethiopia; it has closed the crossing indefinitely, and on Dec 26 Foreign Minister Mohieddin Salem called the attack a “declaration of war”. Ethiopia's foreign ministry denied any link to the RSF and called for an immediate ceasefire. Egypt, Sudan's ally, has accused Ethiopia of plotting the aggression, and 4,975 people fled Gallabat in a single day. On Dec 27 Sudan's Security and Defence Council formally declared Ethiopia an \"aggressor state\", and six countries including Saudi Arabia and Egypt issued a joint statement of concern. The same day Sudan also recalled its ambassador to Ethiopia. Sudan's defence minister, Hassan Daoud Kabroun, claimed that Ethiopian aircraft took part in the Dec 25 attack but offered no evidence, and no report has confirmed fighting between the two armies. On Dec 28 the UN chief and the African Union told the two countries to talk directly, and the Security Council met behind closed doors the same day without issuing a statement. In an interview published on Dec 29, Ethiopia's intelligence chief Redwan Hussien said his country had chosen restraint over retaliation and proposed direct security talks, while also claiming that Sudan's army had carried out drone attacks on Ethiopia. That claim is unverified.",
    "drivers": [
     {
      "t": "수단 국방장관은 에티오피아 항공기가 국경 공격에 가담했다고 주장했다. 에티오피아군이 직접 나섰다는 주장이어서 수단이 맞대응할 명분이 될 수 있다.",
@@ -2088,6 +2120,22 @@
      "date": "2026-12-28",
      "url": "https://aa.com.tr/en/africa/african-union-calls-for-immediate-end-to-hostilities-along-ethiopia-sudan-border/4173103",
      "tier": "press"
+    },
+    {
+     "outlet": "Radio Dabanga",
+     "title": "جلسة مغلقة لمجلس الأمن والسودان يطالب بإدانة إثيوبيا",
+     "titleKo": "안보리 비공개 회의…수단, 에티오피아 규탄 요구",
+     "date": "2026-12-29",
+     "url": "https://www.dabangasudan.org/ar/all-news/article/%D8%AC%D9%84%D8%B3%D8%A9-%D9%85%D8%BA%D9%84%D9%82%D8%A9-%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A7%D9%85%D9%86-%D9%88%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8",
+     "tier": "press"
+    },
+    {
+     "outlet": "Ethiopian News Agency",
+     "title": "Ethiopia Chooses Restraint Amid Sudanese Military Aggression and External Interference, Says Intelligence Chief",
+     "titleKo": "에티오피아 정보국장 \"도발에도 자제 택했다\"",
+     "date": "2026-12-29",
+     "url": "https://www.ena.et/web/eng/w/eng_10161090",
+     "tier": "official"
     }
    ]
   },
@@ -2112,8 +2160,8 @@
    "impact": 2,
    "impactWhy": "공격이 되풀이되면 인명 피해와 난민이 늘고 중남미가 갈라설 수 있다. 다만 쿠바는 석유를 수입하는 나라라 세계 원유 공급이 직접 막히지는 않는다.",
    "impactWhy_en": "Repeated attacks could bring casualties and migration and split Latin America. But Cuba imports its oil, so world crude supply would not be cut directly.",
-   "now": "28일 새벽 2시쯤(미국 동부 시각) 미군 F-35 4대가 아바나항의 드론 창고 4동을 공습했다. 쿠바는 1명이 다쳤다고 했다. 트럼프 대통령은 처음에는 추가 공격 계획이 없다고 했지만 몇 시간 뒤 기자회견에서 \"1단계가 끝이 아니다\"라며, 쿠바가 올바른 답을 내놓지 않으면 끝난 게 아니라고 했다. 쿠바는 미국과 외교 관계를 끊고 협상이 있었다는 말을 부인했다. 유엔 안보리는 29일 긴급회의를 연다.",
-   "now_en": "At about 2 a.m. ET on Dec 28 four US F-35s struck four drone warehouses at the Port of Havana. Cuba said one person was hurt. Trump first said no more strikes were planned, but hours later told reporters \"Phase 1 is not the end\" and that \"we're not finished\" if Cuba does not come up with the right answers. Cuba cut diplomatic ties and denied there had been any talks. The UN Security Council holds an emergency meeting on Dec 29.",
+   "now": "28일 새벽 2시쯤(미국 동부 시각) 미군 F-35 4대가 아바나항의 드론 창고 4동을 공습했다. 쿠바는 1명이 다쳤다고 했다. 트럼프 대통령은 처음에는 추가 공격 계획이 없다고 했지만 몇 시간 뒤 기자회견에서 \"1단계가 끝이 아니다\"라며, 쿠바가 올바른 답을 내놓지 않으면 끝난 게 아니라고 했다. 쿠바는 미국과 외교 관계를 끊고 협상이 있었다는 말을 부인했다. 미국은 외교관들이 질서 있게 떠날 수 있도록 쿠바와 연락하고 있고, 의회에는 쿠바가 임박한 공격을 계획한 것은 아니었다고 설명했다. 유엔 안보리는 29일 긴급회의를 연다.",
+   "now_en": "At about 2 a.m. ET on Dec 28 four US F-35s struck four drone warehouses at the Port of Havana. Cuba said one person was hurt. Trump first said no more strikes were planned, but hours later told reporters \"Phase 1 is not the end\" and that \"we're not finished\" if Cuba does not come up with the right answers. Cuba cut diplomatic ties and denied there had been any talks. Washington says it is in contact with Havana about an orderly departure of its diplomats, and told Congress that Cuba had not been planning an imminent attack. The UN Security Council holds an emergency meeting on Dec 29.",
    "sources": [
     {
      "outlet": "CBS News",
@@ -2185,6 +2233,22 @@
      "titleKo": "전문가들 \"쿠바 공습은 국내법·국제법 위반\"",
      "date": "2026-12-28",
      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Cuba live updates: Trump says danger to homeland was not 'remote or theoretical'",
+     "titleKo": "쿠바 공습 실시간: 트럼프 \"먼 이론상의 위험 아니었다\"",
+     "date": "2026-12-29",
+     "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+     "tier": "press"
+    },
+    {
+     "outlet": "TASS",
+     "title": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
+     "titleKo": "미국과 쿠바, 아바나 외교관 출국 협의",
+     "date": "2026-12-29",
+     "url": "https://tass.com/world/2242665",
      "tier": "press"
     }
    ],
