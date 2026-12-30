@@ -1,7 +1,315 @@
 {
  "active": true,
- "asOf": "2026-12-30",
+ "asOf": "2026-12-31",
  "items": [
+  {
+   "id": "iran",
+   "codes": [
+    "IR",
+    "US"
+   ],
+   "level": "war",
+   "status": "공격 재개 검토",
+   "status_en": "Strikes weighed",
+   "title": "이란 전쟁, 다시 커지나",
+   "title_en": "Is the Iran war flaring up again?",
+   "line": "트럼프 대통령이 이란에 대한 대규모 공격을 며칠 안에 재개할지 저울질하며 30일 저녁 안보팀을 불러 모았다고 보도됐다. 아직 결정은 알려지지 않았다. 이스라엘군은 경계 태세에 들어갔고, 이란군은 \"즉각적이고 단호하게\" 대응하겠다고 했다.",
+   "line_en": "Trump is reported to be weighing whether to resume major strikes on Iran within days and called in his security team on the evening of Dec 30. No decision is known. Israel's military is on alert, and Iran's army promises an \"immediate and decisive\" response.",
+   "why": [
+    {
+     "h": "6월 합의가 깨졌다",
+     "h_en": "The June deal collapsed",
+     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란은 제재와 봉쇄를 먼저 풀어야 협상하겠다고 한다. 미국 당국자는 이란을 협상장으로 끌어내려고 새 공격을 검토한다고 했다.",
+     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran says sanctions and the blockade must be lifted before it negotiates. A US official says new strikes are being weighed to bring Tehran back to the table.",
+     "src": [
+      0,
+      16,
+      17,
+      22
+     ]
+    },
+    {
+     "h": "서로 상대가 먼저 지친다고 본다",
+     "h_en": "Each side thinks the other will tire first",
+     "t": "루비오 미국 국무장관은 경제 압박이 통하고 있다고 말한다. 이란은 배를 공격해 유가를 올리면 미국이 새 공격을 망설일 것으로 계산한다고 국제위기그룹은 분석했다. 28일 잇따른 배 공격을 누가 했는지는 밝혀지지 않았다.",
+     "t_en": "Secretary of State Rubio says economic pressure is working. Iran, the International Crisis Group reckons, is betting that attacks on shipping will push up oil prices and make Washington hesitate to strike again. Who carried out the Dec 28 ship attacks is not established.",
+     "src": [
+      2,
+      3,
+      14,
+      15
+     ]
+    },
+    {
+     "h": "보복이 보복을 부른다",
+     "h_en": "Retaliation breeds retaliation",
+     "t": "21일 이라크에서 이란군 지휘관들이 미국의 드론 공격으로 숨지자 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 바다에서는 14~20일 배가 13척 이상 공격받아 전쟁이 시작된 뒤 가장 많았고, 28~30일에도 배 피해가 이어졌다.",
+     "t_en": "After a US drone strike in Iraq killed Iranian commanders on Dec 21, a pro-Iran militia said it hit a US base in Kuwait on Dec 24. At sea, at least 13 ships were attacked on Dec 14–20, the most in any week of the war, and more tankers were hit on Dec 28–29.",
+     "src": [
+      4,
+      5,
+      16,
+      18,
+      20
+     ]
+    }
+   ],
+   "sides": [
+    {
+     "name": "미국",
+     "name_en": "United States",
+     "code": "US",
+     "pol": "이란이 핵무기를 갖지 못하게 하려 한다. 다만 전쟁으로 오른 기름값이 11월 선거 패배에 영향을 줬다고 트럼프 대통령도 인정해, 전면전은 부담스럽다.",
+     "pol_en": "Wants to keep Iran from getting a nuclear weapon. But Trump himself concedes that war-driven fuel prices hurt his party in November, which makes all-out war costly.",
+     "polSrc": [
+      6,
+      2
+     ],
+     "eco": "이란의 석유 판매를 막아 돈줄을 끊으려 한다. 대신 브렌트유가 배럴당 90달러 안팎까지 올라 미국 소비자도 값을 치른다. 1년 전에는 60달러쯤이었다.",
+     "eco_en": "Aims to cut off Iran's oil income. The price is Brent crude at around $90 a barrel, up from about $60 a year ago, which American consumers pay too.",
+     "ecoSrc": [
+      6
+     ],
+     "mil": "항구 봉쇄를 이어 가면서 쿠웨이트 등 걸프 지역의 미군 기지를 지켜야 한다. 사우디를 비롯한 걸프 동맹국은 새로운 대규모 공격을 미뤄 달라고 했다고 트럼프 대통령이 말했다.",
+     "mil_en": "Must keep up the port blockade while protecting its Gulf bases, including in Kuwait. Trump says Saudi Arabia and other Gulf allies asked him to hold off on new large strikes.",
+     "milSrc": [
+      2,
+      5
+     ]
+    },
+    {
+     "name": "이란",
+     "name_en": "Iran",
+     "code": "IR",
+     "pol": "항복처럼 보이는 합의는 받기 어렵다. 전쟁의 공식 종료를 포함한 7개 조건을 미국이 먼저 들어줘야 한다고 말한다.",
+     "pol_en": "It cannot easily accept a deal that looks like surrender. It says the US must first meet seven conditions, including a formal end to the war.",
+     "polSrc": [
+      7
+     ],
+     "eco": "바닷길 원유 수출이 사실상 멈췄고 물가는 1년 새 91% 올랐다. 그래서 봉쇄 해제와 묶인 돈의 반환이 가장 절실하다.",
+     "eco_en": "Seaborne crude exports have all but stopped and prices are up 91% in a year, so lifting the blockade and recovering frozen funds matter most.",
+     "ecoSrc": [
+      8,
+      9
+     ],
+     "mil": "해군과 공군에서 밀리는 대신 세계 원유 무역의 4분의 1이 지나던 호르무즈 해협을 쥐고 있다. 이 길목이 협상에서 쓸 수 있는 가장 큰 카드다.",
+     "mil_en": "Outmatched at sea and in the air, it holds the Strait of Hormuz, which carried about a quarter of the world's oil trade. That chokepoint is its strongest bargaining card.",
+     "milSrc": [
+      6
+     ]
+    }
+   ],
+   "next": [
+    {
+     "d": "",
+     "t": "트럼프 대통령이 대규모 공격을 재개할지 결정하는지",
+     "t_en": "Whether Trump decides to resume large-scale strikes"
+    },
+    {
+     "d": "2027-01-03",
+     "t": "민주당이 상·하원을 이끄는 새 미국 의회 시작, 이란 전쟁 종료 추진",
+     "t_en": "New US Congress convenes with Democrats leading both chambers and seeking to end the Iran war"
+    },
+    {
+     "d": "2027-02-28",
+     "t": "전쟁 1년",
+     "t_en": "One year since the war began"
+    },
+    {
+     "d": "",
+     "t": "이란이 미국의 직접 대화 요구에 답하는지",
+     "t_en": "Whether Iran answers the US demand for direct talks"
+    }
+   ],
+   "risk": "ir-strike-resume",
+   "story": "ir-us-strike-plan",
+   "sources": [
+    {
+     "outlet": "Al Jazeera",
+     "title": "US resumes Iran ports blockade as Gulf attacks continue: What’s the latest?",
+     "titleKo": "걸프 공격 속 미국, 이란 항구 봉쇄 재개",
+     "date": "2026-07-15",
+     "url": "https://www.aljazeera.com/news/2026/7/15/us-resumes-iran-ports-blockade-as-gulf-attacks-continue-whats-the-latest",
+     "tier": "press"
+    },
+    {
+     "outlet": "타스통신(러시아 국영)",
+     "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
+     "titleKo": "아라그치 \"미국과 진지한 휴전 협상 없다\"",
+     "date": "2026-12-26",
+     "url": "https://tass.com/world/2241437",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Why is Trump saying 'no deal necessary' with Iran as he sidelines JD Vance?",
+     "titleKo": "트럼프는 왜 \"이란과 합의 필요 없다\"고 말하나",
+     "date": "2026-11-13",
+     "url": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance",
+     "tier": "press"
+    },
+    {
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "date": "2026-10-30",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026",
+     "tier": "research"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
+     "titleKo": "이라크 공격에 5명 사망·쿠웨이트로 드론·오만 앞 유조선 피격",
+     "date": "2026-12-24",
+     "url": "https://jpost.com/middle-east/article-919326",
+     "tier": "press"
+    },
+    {
+     "outlet": "Anadolu",
+     "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
+     "titleKo": "이라크 카타이브 헤즈볼라 \"24일 쿠웨이트 미군 기지 공격\"",
+     "date": "2026-12-25",
+     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+     "titleKo": "트럼프가 다시 이란을 위협…2027년 전쟁의 앞날은",
+     "date": "2026-12-25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "‘No war, no peace’: Can Iran break the deadlock with the US?",
+     "titleKo": "'전쟁도 평화도 아닌' 교착, 이란은 깰 수 있나",
+     "date": "2026-11-12",
+     "url": "https://www.aljazeera.com/news/2026/11/12/no-war-no-peace-can-iran-break-the-deadlock-with-the-us",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "War and inflation define uncertain future prospects for Iranians",
+     "titleKo": "전쟁과 물가에 갇힌 이란인들의 불안한 앞날",
+     "date": "2026-12-26",
+     "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "How is Iran exporting oil despite the US naval blockade?",
+     "titleKo": "미국 해상봉쇄에도 이란은 어떻게 석유를 수출하나",
+     "date": "2026-12-25",
+     "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
+     "tier": "press"
+    },
+    {
+     "outlet": "로이터(CNA 전재)",
+     "title": "Iraq puts nationwide security forces on highest alert after militia threat",
+     "titleKo": "이라크, 민병대 위협에 전국 보안군 최고 경계",
+     "date": "2026-12-26",
+     "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
+     "tier": "press"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
+     "date": "2026-12-27",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+     "tier": "press"
+    },
+    {
+     "outlet": "Türkiye Today",
+     "title": "Vance, Bessent letter urged Iran to direct talks 'within days'",
+     "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
+     "date": "2026-12-28",
+     "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: Trump defends Iran war at Cuba news conference",
+     "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
+     "date": "2026-12-28",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+     "titleKo": "카타르 가스 운반선, 호르무즈 해협에서 정체불명 물체에 피격",
+     "date": "2026-12-29",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+     "tier": "press"
+    },
+    {
+     "outlet": "Onmanorama(PTI)",
+     "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
+     "titleKo": "호르무즈 해협 상선 공격으로 인도 선원 사망",
+     "date": "2026-12-29",
+     "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+     "titleKo": "트럼프 \"호르무즈 완전 통제\", 이란은 미국의 대화 진정성 의심",
+     "date": "2026-12-29",
+     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "Iran International(악시오스 인용)",
+     "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes",
+     "titleKo": "트럼프가 이란 공격 저울질하는 가운데 밴스, 이스라엘 안보보좌관 만난다",
+     "date": "2026-12-29",
+     "url": "https://www.iranintl.com/en/202612290787",
+     "tier": "press"
+    },
+    {
+     "outlet": "Gulf News(라이브)",
+     "title": "Strait of Hormuz Crisis: Tankers Hit as Trump Alleges Iran's Desperation for Peace",
+     "titleKo": "트럼프 \"호르무즈 완전 통제\" 주장 속 오만 앞바다 유조선 2척 피격",
+     "date": "2026-12-29",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
+     "tier": "press"
+    },
+    {
+     "outlet": "Gulf News",
+     "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move",
+     "titleKo": "미국·이스라엘, 비공개 회담…트럼프는 다음 수 저울질",
+     "date": "2026-12-30",
+     "url": "https://gulfnews.com/world/mena/iran-war-us-israel-hold-closed-door-talks-as-trump-weighs-next-move-1.500800437",
+     "tier": "press"
+    },
+    {
+     "outlet": "로이터(WBOW 게재)",
+     "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
+     "titleKo": "오만만에서 자동차 운반선 피격",
+     "date": "2026-12-30",
+     "url": "https://1027wbow.com/2026/12/30/projectile-hits-vehicle-carrier-in-gulf-of-oman-ukmto-says/",
+     "tier": "press"
+    },
+    {
+     "outlet": "예루살렘포스트",
+     "title": "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
+     "titleKo": "트럼프, 새 의회 앞두고 이란 고위급 회의 소집",
+     "date": "2026-12-30",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919873",
+     "tier": "press"
+    },
+    {
+     "outlet": "Iran International(라이브)",
+     "title": "Live - Trump convenes Iran meeting as Israel goes on alert for possible strikes",
+     "titleKo": "트럼프 이란 회의 소집, 이스라엘군은 공격 가능성에 경계",
+     "date": "2026-12-30",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "tier": "press"
+    }
+   ]
+  },
   {
    "id": "cuba",
    "codes": [
@@ -9,12 +317,12 @@
     "US"
    ],
    "level": "war",
-   "status": "대화 진실 공방",
-   "status_en": "Talks disputed",
+   "status": "\"소통은 있다\"",
+   "status_en": "Contact admitted",
    "title": "쿠바, 다시 공습받나",
    "title_en": "Will Cuba be struck again?",
-   "line": "트럼프 대통령은 29일 루비오 국무장관이 쿠바에 미국의 조건을 전하며 \"대단히 좋은 대화\"를 하고 있다고 했다. 쿠바는 대화가 없었다고 부인한다. 미국은 추가 공격 가능성을 거두지 않았고, 쿠바군은 완전 전투 태세에 있다.",
-   "line_en": "Trump said on Dec 29 that Secretary of State Rubio is delivering US terms to Cuba in \"extremely good talks\". Havana denies any talks. Washington has not ruled out more strikes, and Cuba's military is on full combat readiness.",
+   "line": "쿠바 외무차관은 30일 미국과 협상은 없지만 \"소통\"은 있다고 했다. 트럼프 대통령은 \"대단히 좋은 대화\"라고 부른다. 디아스카넬 대통령은 무릎 꿇지 않겠다고 했고, 스위스가 중재를 제안했다. 미국은 추가 공격 가능성을 거두지 않았다.",
+   "line_en": "Cuba's deputy foreign minister said on Dec 30 there are no negotiations with the US but there has been \"communication\". Trump calls it \"extremely good talks\". President Díaz-Canel says Cuba will not kneel, and Switzerland has offered to mediate. Washington has not ruled out more strikes.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -27,13 +335,14 @@
      ]
     },
     {
-     "h": "대화가 있었는지조차 말이 다르다",
-     "h_en": "The two sides cannot agree they were even talking",
-     "t": "트럼프 대통령은 루비오 국무장관이 쿠바와 시간마다 이야기한다고 했고, 블룸버그는 루비오가 라울 카스트로의 손자와 통화해 협조하지 않으면 다시 공격한다고 말했다고 전했다. 쿠바는 어떤 대화도 없었다고 한다.",
-     "t_en": "Trump says Secretary of State Rubio is talking to the Cubans \"hourly\", and Bloomberg reported that he told Raúl Castro's grandson the US would strike again if Havana did not cooperate. Cuba says there have been no talks at all.",
+     "h": "대화를 두고 말이 엇갈린다",
+     "h_en": "The two sides describe their contacts differently",
+     "t": "트럼프 대통령은 루비오 국무장관이 쿠바와 시간마다 이야기한다고 했고, 블룸버그는 루비오가 라울 카스트로의 손자와 통화해 협조하지 않으면 다시 공격한다고 말했다고 전했다. 쿠바는 소통은 있지만 협상은 아니라고 한다.",
+     "t_en": "Trump says Secretary of State Rubio is talking to the Cubans \"hourly\", and Bloomberg reported that he told Raúl Castro's grandson the US would strike again if Havana did not cooperate. Cuba says there is communication but no negotiation.",
      "src": [
       28,
-      29
+      29,
+      30
      ]
     },
     {
@@ -85,7 +394,8 @@
      "polSrc": [
       4,
       18,
-      21
+      21,
+      31
      ],
      "eco": "석유 봉쇄를 푸는 일이 가장 급하다. 정부는 올해 경제가 12% 줄 것으로 본다. 군이 거느린 기업집단 가에사(GAESA)는 최대 180억 달러를 쥔 것으로 추정된다. 그래서 경제 개방은 군의 돈줄을 건드리는 문제라는 것이 판도의 해석이다.",
      "eco_en": "Ending the oil blockade is the most urgent need: the government expects the economy to shrink 12% this year. The military-run conglomerate GAESA may hold up to $18bn, so in Pando's reading opening the economy means touching the army's own purse.",
@@ -108,6 +418,11 @@
      "d": "",
      "t": "미국이 쿠바에 전했다는 조건이 공개되는지",
      "t_en": "Whether the terms the US says it gave Cuba are made public"
+    },
+    {
+     "d": "",
+     "t": "두 나라가 스위스의 중재 제안을 받아들이는지",
+     "t_en": "Whether either side takes up Switzerland's offer to mediate"
     },
     {
      "d": "2027-01-03",
@@ -368,6 +683,22 @@
      "date": "2026-12-30",
      "url": "https://tass.com/world/2243203",
      "tier": "press"
+    },
+    {
+     "outlet": "CBS News(라이브)",
+     "title": "Cuba says \"no negotiation or structured dialogue\" with U.S., but there is \"communication\"",
+     "titleKo": "쿠바 \"협상은 없지만 소통은 있다\"",
+     "date": "2026-12-29",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+     "titleKo": "유럽 비판 커지는 가운데 스위스, 미국–쿠바 중재 제안",
+     "date": "2026-12-30",
+     "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows",
+     "tier": "press"
     }
    ]
   },
@@ -382,8 +713,8 @@
    "status_en": "Aggressor label",
    "title": "수단과 에티오피아, 전쟁으로 가나",
    "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "이집트가 다른 나라가 수단을 공격하면 이집트를 직접 공격한 것으로 보겠다고 경고했다. 수단은 에티오피아를 \"침략국\"이라 부르고, 에티오피아는 이를 부인하며 직접 대화하자고 한다. 유엔 안보리는 성명을 내지 못했다.",
-   "line_en": "Egypt warned that an attack on Sudan by any other country would be treated as a direct attack on Egypt. Sudan calls Ethiopia an \"aggressor state\"; Ethiopia denies the charge and proposes direct talks. The UN Security Council has issued no statement.",
+   "line": "아랍연맹이 29일 \"에티오피아의 공격\"을 규탄하고 수단의 자위권을 지지했다. 에티오피아는 수단을 공격한 적이 없다며 거부했다. 30일 새벽에는 가다리프시에 신속지원군의 드론 공격이 또 있었고, 이집트는 수단 편에 서 있다.",
+   "line_en": "On Dec 29 the Arab League condemned \"Ethiopian attacks\" and backed Sudan's right to defend itself. Ethiopia rejected the resolution, saying it has not attacked Sudan. RSF drones struck at Gedaref city again before dawn on Dec 30, and Egypt stands with Sudan.",
    "why": [
     {
      "h": "내전이 국경까지 왔다",
@@ -410,10 +741,10 @@
      ]
     },
     {
-     "h": "대화 창구가 닫혔다",
-     "h_en": "The channels for talking have closed",
-     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고 주요 교역로인 갈라바트 통로도 무기한 막았다. 수단과 공동방위협정을 맺은 이집트는 막을 조치를 하겠다고 했다. 에티오피아 정보국장은 직접 안보 대화를 제안했지만 수단의 답은 아직 없다.",
-     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing, a main trade route, indefinitely. Egypt, bound to Sudan by a mutual defence pact, said it would act to deter an attack. Ethiopia's intelligence chief has proposed direct security talks, but Sudan has yet to answer.",
+     "h": "대화 대신 편 가르기가 이어진다",
+     "h_en": "Sides are being taken instead of talks",
+     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고 갈라바트 통로도 막았다. 공동방위협정을 맺은 이집트에 이어 아랍연맹도 수단 편에 섰다. 에티오피아 정보국장은 직접 안보 대화를 제안했지만 수단의 답은 아직 없다.",
+     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing. After Egypt, its mutual defence partner, the Arab League has also taken Sudan's side. Ethiopia's intelligence chief has proposed direct security talks, but Sudan has yet to answer.",
      "src": [
       9,
       2,
@@ -421,7 +752,9 @@
       11,
       13,
       14,
-      15
+      15,
+      16,
+      17
      ]
     }
    ],
@@ -613,287 +946,21 @@
      "date": "2026-12-29",
      "url": "https://thedefensepost.com/2026/12/29/egypt-warns-attack-sudan/",
      "tier": "press"
-    }
-   ]
-  },
-  {
-   "id": "iran",
-   "codes": [
-    "IR",
-    "US"
-   ],
-   "level": "war",
-   "status": "교전 중",
-   "status_en": "Fighting",
-   "title": "이란 전쟁, 다시 커지나",
-   "title_en": "Is the Iran war flaring up again?",
-   "line": "29일 밴스 미국 부통령이 이스라엘 국가안보보좌관을 만나 이란 전쟁의 다음 단계를 3시간 동안 논의했다. 트럼프 대통령은 대규모 공격 재개를 검토하지만 결정하지 않았다. 30일에는 푸자이라 앞바다에서 자동차 운반선이 발사체에 맞았다.",
-   "line_en": "US Vice President Vance spent three hours with Israel's national security adviser on Dec 29 discussing the next stage of the Iran war. Trump is weighing a return to large-scale strikes but has not decided. On Dec 30 a vehicle carrier was hit by a projectile off Fujairah.",
-   "why": [
-    {
-     "h": "6월 합의가 깨졌다",
-     "h_en": "The June deal collapsed",
-     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란은 제재와 봉쇄를 먼저 풀어야 협상하겠다고 하고, 트럼프 대통령은 대규모 공격을 재개할지 저울질하고 있다고 보도됐다.",
-     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran says sanctions and the blockade must be lifted before it negotiates, while Trump is reported to be weighing a return to large-scale strikes.",
-     "src": [
-      0,
-      16,
-      17,
-      19
-     ]
     },
     {
-     "h": "서로 상대가 먼저 지친다고 본다",
-     "h_en": "Each side thinks the other will tire first",
-     "t": "루비오 미국 국무장관은 경제 압박이 통하고 있다고 말한다. 이란은 배를 공격해 유가를 올리면 미국이 새 공격을 망설일 것으로 계산한다고 국제위기그룹은 분석했다. 28일 잇따른 배 공격을 누가 했는지는 밝혀지지 않았다.",
-     "t_en": "Secretary of State Rubio says economic pressure is working. Iran, the International Crisis Group reckons, is betting that attacks on shipping will push up oil prices and make Washington hesitate to strike again. Who carried out the Dec 28 ship attacks is not established.",
-     "src": [
-      2,
-      3,
-      14,
-      15
-     ]
-    },
-    {
-     "h": "보복이 보복을 부른다",
-     "h_en": "Retaliation breeds retaliation",
-     "t": "21일 이라크에서 이란군 지휘관들이 미국의 드론 공격으로 숨지자 친이란 무장단체는 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 바다에서는 14~20일 배가 13척 이상 공격받아 전쟁이 시작된 뒤 가장 많았고, 28~30일에도 배 피해가 이어졌다.",
-     "t_en": "After a US drone strike in Iraq killed Iranian commanders on Dec 21, a pro-Iran militia said it hit a US base in Kuwait on Dec 24. At sea, at least 13 ships were attacked on Dec 14–20, the most in any week of the war, and more tankers were hit on Dec 28–29.",
-     "src": [
-      4,
-      5,
-      16,
-      18,
-      20
-     ]
-    }
-   ],
-   "sides": [
-    {
-     "name": "미국",
-     "name_en": "United States",
-     "code": "US",
-     "pol": "이란이 핵무기를 갖지 못하게 하려 한다. 다만 전쟁으로 오른 기름값이 11월 선거 패배에 영향을 줬다고 트럼프 대통령도 인정해, 전면전은 부담스럽다.",
-     "pol_en": "Wants to keep Iran from getting a nuclear weapon. But Trump himself concedes that war-driven fuel prices hurt his party in November, which makes all-out war costly.",
-     "polSrc": [
-      6,
-      2
-     ],
-     "eco": "이란의 석유 판매를 막아 돈줄을 끊으려 한다. 대신 브렌트유가 배럴당 90달러 안팎까지 올라 미국 소비자도 값을 치른다. 1년 전에는 60달러쯤이었다.",
-     "eco_en": "Aims to cut off Iran's oil income. The price is Brent crude at around $90 a barrel, up from about $60 a year ago, which American consumers pay too.",
-     "ecoSrc": [
-      6
-     ],
-     "mil": "항구 봉쇄를 이어 가면서 쿠웨이트 등 걸프 지역의 미군 기지를 지켜야 한다. 사우디를 비롯한 걸프 동맹국은 새로운 대규모 공격을 미뤄 달라고 했다고 트럼프 대통령이 말했다.",
-     "mil_en": "Must keep up the port blockade while protecting its Gulf bases, including in Kuwait. Trump says Saudi Arabia and other Gulf allies asked him to hold off on new large strikes.",
-     "milSrc": [
-      2,
-      5
-     ]
-    },
-    {
-     "name": "이란",
-     "name_en": "Iran",
-     "code": "IR",
-     "pol": "항복처럼 보이는 합의는 받기 어렵다. 전쟁의 공식 종료를 포함한 7개 조건을 미국이 먼저 들어줘야 한다고 말한다.",
-     "pol_en": "It cannot easily accept a deal that looks like surrender. It says the US must first meet seven conditions, including a formal end to the war.",
-     "polSrc": [
-      7
-     ],
-     "eco": "바닷길 원유 수출이 사실상 멈췄고 물가는 1년 새 91% 올랐다. 그래서 봉쇄 해제와 묶인 돈의 반환이 가장 절실하다.",
-     "eco_en": "Seaborne crude exports have all but stopped and prices are up 91% in a year, so lifting the blockade and recovering frozen funds matter most.",
-     "ecoSrc": [
-      8,
-      9
-     ],
-     "mil": "해군과 공군에서 밀리는 대신 세계 원유 무역의 4분의 1이 지나던 호르무즈 해협을 쥐고 있다. 이 길목이 협상에서 쓸 수 있는 가장 큰 카드다.",
-     "mil_en": "Outmatched at sea and in the air, it holds the Strait of Hormuz, which carried about a quarter of the world's oil trade. That chokepoint is its strongest bargaining card.",
-     "milSrc": [
-      6
-     ]
-    }
-   ],
-   "next": [
-    {
-     "d": "2027-02-28",
-     "t": "전쟁 1년",
-     "t_en": "One year since the war began"
-    },
-    {
-     "d": "",
-     "t": "이란이 미국의 직접 대화 요구에 답하는지",
-     "t_en": "Whether Iran answers the US demand for direct talks"
-    }
-   ],
-   "risk": "ir-strike-resume",
-   "story": "ir-us-strike-plan",
-   "sources": [
-    {
-     "outlet": "Al Jazeera",
-     "title": "US resumes Iran ports blockade as Gulf attacks continue: What’s the latest?",
-     "titleKo": "걸프 공격 속 미국, 이란 항구 봉쇄 재개",
-     "date": "2026-07-15",
-     "url": "https://www.aljazeera.com/news/2026/7/15/us-resumes-iran-ports-blockade-as-gulf-attacks-continue-whats-the-latest",
-     "tier": "press"
-    },
-    {
-     "outlet": "타스통신(러시아 국영)",
-     "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
-     "titleKo": "아라그치 \"미국과 진지한 휴전 협상 없다\"",
-     "date": "2026-12-26",
-     "url": "https://tass.com/world/2241437",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Why is Trump saying 'no deal necessary' with Iran as he sidelines JD Vance?",
-     "titleKo": "트럼프는 왜 \"이란과 합의 필요 없다\"고 말하나",
-     "date": "2026-11-13",
-     "url": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance",
-     "tier": "press"
-    },
-    {
-     "outlet": "국제위기그룹(International Crisis Group)",
-     "title": "CrisisWatch: October Trends and November Alerts 2026",
-     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
-     "date": "2026-10-30",
-     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026",
-     "tier": "research"
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
-     "titleKo": "이라크 공격에 5명 사망·쿠웨이트로 드론·오만 앞 유조선 피격",
-     "date": "2026-12-24",
-     "url": "https://jpost.com/middle-east/article-919326",
-     "tier": "press"
-    },
-    {
-     "outlet": "Anadolu",
-     "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
-     "titleKo": "이라크 카타이브 헤즈볼라 \"24일 쿠웨이트 미군 기지 공격\"",
-     "date": "2026-12-25",
-     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-     "titleKo": "트럼프가 다시 이란을 위협…2027년 전쟁의 앞날은",
-     "date": "2026-12-25",
-     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "‘No war, no peace’: Can Iran break the deadlock with the US?",
-     "titleKo": "'전쟁도 평화도 아닌' 교착, 이란은 깰 수 있나",
-     "date": "2026-11-12",
-     "url": "https://www.aljazeera.com/news/2026/11/12/no-war-no-peace-can-iran-break-the-deadlock-with-the-us",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "War and inflation define uncertain future prospects for Iranians",
-     "titleKo": "전쟁과 물가에 갇힌 이란인들의 불안한 앞날",
-     "date": "2026-12-26",
-     "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "How is Iran exporting oil despite the US naval blockade?",
-     "titleKo": "미국 해상봉쇄에도 이란은 어떻게 석유를 수출하나",
-     "date": "2026-12-25",
-     "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade",
-     "tier": "press"
-    },
-    {
-     "outlet": "로이터(CNA 전재)",
-     "title": "Iraq puts nationwide security forces on highest alert after militia threat",
-     "titleKo": "이라크, 민병대 위협에 전국 보안군 최고 경계",
-     "date": "2026-12-26",
-     "url": "https://www.channelnewsasia.com/world/iraq-nationwide-security-highest-alert-threat-6737711",
-     "tier": "press"
-    },
-    {
-     "outlet": "Fox News",
-     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
-     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
-     "date": "2026-12-27",
-     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
-     "tier": "press"
-    },
-    {
-     "outlet": "Türkiye Today",
-     "title": "Vance, Bessent letter urged Iran to direct talks 'within days'",
-     "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
-     "date": "2026-12-28",
-     "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
-     "tier": "press"
-    },
-    {
-     "outlet": "ABC News",
-     "title": "Iran live updates: Trump defends Iran war at Cuba news conference",
-     "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
-     "date": "2026-12-28",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-     "titleKo": "카타르 가스 운반선, 호르무즈 해협에서 정체불명 물체에 피격",
-     "date": "2026-12-29",
-     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
-     "tier": "press"
-    },
-    {
-     "outlet": "Onmanorama(PTI)",
-     "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
-     "titleKo": "호르무즈 해협 상선 공격으로 인도 선원 사망",
-     "date": "2026-12-29",
-     "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html",
-     "tier": "press"
-    },
-    {
-     "outlet": "CNBC",
-     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-     "titleKo": "트럼프 \"호르무즈 완전 통제\", 이란은 미국의 대화 진정성 의심",
-     "date": "2026-12-29",
-     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-     "tier": "press"
-    },
-    {
-     "outlet": "Iran International(악시오스 인용)",
-     "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes",
-     "titleKo": "트럼프가 이란 공격 저울질하는 가운데 밴스, 이스라엘 안보보좌관 만난다",
-     "date": "2026-12-29",
-     "url": "https://www.iranintl.com/en/202612290787",
-     "tier": "press"
-    },
-    {
-     "outlet": "Gulf News(라이브)",
-     "title": "Strait of Hormuz Crisis: Tankers Hit as Trump Alleges Iran's Desperation for Peace",
-     "titleKo": "트럼프 \"호르무즈 완전 통제\" 주장 속 오만 앞바다 유조선 2척 피격",
-     "date": "2026-12-29",
-     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954",
-     "tier": "press"
-    },
-    {
-     "outlet": "Gulf News",
-     "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move",
-     "titleKo": "미국·이스라엘, 비공개 회담…트럼프는 다음 수 저울질",
+     "outlet": "Radio Tamazuj",
+     "title": "Ethiopia rejects Arab League resolution over Sudan attacks",
+     "titleKo": "에티오피아, 아랍연맹의 수단 공격 규탄 결의 거부",
      "date": "2026-12-30",
-     "url": "https://gulfnews.com/world/mena/iran-war-us-israel-hold-closed-door-talks-as-trump-weighs-next-move-1.500800437",
+     "url": "https://www.radiotamazuj.org/en/news/article/ethiopia-rejects-arab-league-resolution-over-sudan-attacks",
      "tier": "press"
     },
     {
-     "outlet": "로이터(WBOW 게재)",
-     "title": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says",
-     "titleKo": "오만만에서 자동차 운반선 피격",
+     "outlet": "The Defense Post",
+     "title": "Arab League Backs Sudan Against Ethiopia as Addis Ababa Accuses Sudan's Army",
+     "titleKo": "아랍연맹, 에티오피아에 맞선 수단 지지",
      "date": "2026-12-30",
-     "url": "https://1027wbow.com/2026/12/30/projectile-hits-vehicle-carrier-in-gulf-of-oman-ukmto-says/",
+     "url": "https://thedefensepost.com/2026/12/30/arab-league-sudan-ethiopia/",
      "tier": "press"
     }
    ]
@@ -905,31 +972,33 @@
     "RU"
    ],
    "level": "war",
-   "status": "전쟁 중",
-   "status_en": "At war",
+   "status": "새해 휴전",
+   "status_en": "New Year truce",
    "title": "새해 휴전, 이번엔 지켜질까",
    "title_en": "Will the New Year truce hold?",
-   "line": "러시아가 새해 휴전을 몇 시간 앞둔 30일 미사일 55발과 드론 350대로 우크라이나 전력망을 공격했다. 광부 223명이 정전된 지하에 갇혔다. 같은 날 포로 교환이 시작됐고, 48시간 휴전은 30일 밤 11시 1분(키이우 시각)에 시작한다.",
-   "line_en": "Hours before the New Year truce, Russia hit Ukraine's power grid on Dec 30 with 55 missiles and 350 drones, leaving 223 miners stuck underground in a blackout. A prisoner exchange began the same day, and the 48-hour pause starts at 11:01 p.m. Kyiv time on Dec 30.",
+   "line": "48시간 새해 휴전이 키이우 시각 30일 밤 11시 1분에 시작됐다. 같은 날 트럼프와 푸틴이 통화했고, 크렘린은 1월 아부다비에서 새 협상을 여는 방안을 추진한다고 했다. 젤렌스키는 푸틴이 원하는 것은 고통을 주는 것뿐이라고 했다.",
+   "line_en": "The 48-hour New Year truce began at 11:01 p.m. Kyiv time on Dec 30. Trump and Putin spoke by phone the same day, and the Kremlin said work was under way on new talks in Abu Dhabi in January. Zelensky said all Putin wants is to inflict pain on Ukraine.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
      "h_en": "The short truce was for Washington's benefit",
-     "t": "이번 휴전은 트럼프 대통령이 두 정상과 따로 통화해 끌어냈다. 헝가리 국제문제연구소의 안드라스 라츠 부소장은 두 나라가 \"미국을 만족시키기 위해\" 응했다고 봤다.",
-     "t_en": "Trump secured the truce in separate calls with both leaders. András Rácz of the Hungarian Institute of International Affairs says both sides agreed in order \"to please the US\".",
+     "t": "이번 휴전은 트럼프 대통령이 두 정상과 따로 통화해 끌어냈다. 헝가리 국제문제연구소의 안드라스 라츠 부소장은 두 나라가 \"미국을 만족시키기 위해\" 응했다고 봤다. 푸틴은 30일 통화에서 단기 휴전이 아니라 포괄적인 평화 정착을 원한다고 했다.",
+     "t_en": "Trump secured the truce in separate calls with both leaders. András Rácz of the Hungarian Institute of International Affairs says both sides agreed in order \"to please the US\". In the Dec 30 call Putin said he wanted a comprehensive settlement, not a short-term ceasefire.",
      "src": [
-      0
+      0,
+      18
      ]
     },
     {
      "h": "길게 멈추면 상대가 힘을 되찾는다",
      "h_en": "A longer pause would let the other side recover",
-     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 30일에도 러시아의 공습으로 크리비리흐 전체가 정전되고 보리스필에서 1명이 숨졌다.",
-     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: on Dec 30 Russian strikes blacked out all of Kryvyi Rih and killed one person in Boryspil.",
+     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 30일에도 러시아의 공습으로 크리비리흐 전체가 정전됐고, 러시아 리고프에서는 우크라이나의 공격으로 18명이 숨졌다고 주지사가 밝혔다.",
+     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: on Dec 30 Russian strikes blacked out Kryvyi Rih, and a Ukrainian attack killed 18 people in Lgov, Russia, according to the regional governor.",
      "src": [
       0,
       14,
-      15
+      15,
+      16
      ]
     },
     {
@@ -1003,6 +1072,11 @@
      "d": "2027-01-05",
      "t": "정교회 성탄 휴전 시작",
      "t_en": "Orthodox Christmas truce begins"
+    },
+    {
+     "d": "",
+     "t": "1월 아부다비 협상의 날짜와 참석자가 정해지는지",
+     "t_en": "Whether a date and participants are set for January talks in Abu Dhabi"
     }
    ],
    "story": "ua-christmas-eve-strikes-1223",
@@ -1133,6 +1207,30 @@
      "titleKo": "우크라이나 공군, 30일 공습 규모와 격추 수 발표",
      "date": "2026-12-30",
      "url": "https://apostrophe.ua/society/38-iz-40-krilatikh-raket-2-balistichni-ta-310-droniv-povitrjani-sili-nazvali-kilkist-zbitikh-tsilej-.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+     "titleKo": "러시아–우크라이나 두 번째 48시간 휴전 발효",
+     "date": "2026-12-30",
+     "url": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Moscow Times",
+     "title": "Trump and Putin Discuss Ukraine War, Attack on Cuba in Latest Phone Call",
+     "titleKo": "트럼프·푸틴 통화…우크라이나 전쟁과 쿠바 공습 논의",
+     "date": "2026-12-30",
+     "url": "https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "New Ukraine peace talks possible in January, Kremlin says",
+     "titleKo": "크렘린 \"1월에 새 우크라이나 평화 협상 가능\"",
+     "date": "2026-12-30",
+     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says",
      "tier": "press"
     }
    ]
