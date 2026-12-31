@@ -1,6 +1,6 @@
 {
  "active": true,
- "asOf": "2026-12-31",
+ "asOf": "2027-01-01",
  "items": [
   {
    "id": "iran",
@@ -9,25 +9,27 @@
     "US"
    ],
    "level": "war",
-   "status": "결정 미발표",
-   "status_en": "No decision yet",
+   "status": "결정 임박?",
+   "status_en": "Decision near?",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "트럼프 대통령이 30일 저녁 안보팀과 이란 공격 재개를 논의했지만 결정은 발표되지 않았다. 이란 외무장관은 31일 군이 \"장전을 마치고 대기\"한다고 했고, 이스라엘은 안보내각을 소집했다. 브렌트유는 한때 배럴당 88달러를 넘었다.",
-   "line_en": "Trump and his security team discussed resuming strikes on Iran on the evening of Dec 30, but no decision was announced. Iran's foreign minister said on Dec 31 that its forces are \"loaded and locked\", and Israel called a security cabinet meeting. Brent crude briefly topped $88 a barrel.",
+   "line": "트럼프 대통령은 31일 이란 공격 재개를 \"아직 결정하지 않았다\"고 했다. 결정이 며칠 안에 나온다는 보도가 있다. 이란은 어느 때보다 전쟁 준비가 됐다고 맞섰고, 카타르가 중재에 나섰다. 브렌트유는 90달러를 넘겨 한 해를 마쳤다.",
+   "line_en": "Trump said on Dec 31 he has \"not made a decision\" on resuming strikes on Iran, though one is reported to be days away. Iran says it is readier for war than ever, and Qatar is trying to mediate. Brent crude ended the year above $90 a barrel.",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
      "h_en": "The June deal collapsed",
-     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란은 제재와 봉쇄를 먼저 풀어야 협상하겠다고 하고, 31일에는 새 공격이 지역 전체를 위험하게 한다고 경고했다. 미국 당국자는 이란을 협상장으로 끌어내려고 새 공격을 검토한다고 했다.",
-     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran says sanctions and the blockade must be lifted before it negotiates, and warned on Dec 31 that new strikes would endanger the whole region. A US official says strikes are being weighed to bring Tehran back to the table.",
+     "t": "두 나라는 6월 양해각서로 전쟁을 멈추려 했지만 미국이 7월 14일 이란 항구 봉쇄를 다시 시작했다. 이란은 제재와 봉쇄를 먼저 풀어야 협상하겠다고 한다. 미국 당국자는 이란을 협상장으로 끌어내려고 새 공격을 검토한다고 했고, 최근 늘어난 이란의 배 공격도 이유로 들었다.",
+     "t_en": "A June memorandum was meant to end the war, but the US resumed its blockade of Iranian ports on July 14. Iran says sanctions and the blockade must be lifted before it negotiates. US officials say strikes are being weighed to bring Tehran back to the table, and cite its stepped-up attacks on ships.",
      "src": [
       0,
       16,
       17,
       22,
       23,
-      24
+      24,
+      27,
+      28
      ]
     },
     {
@@ -106,8 +108,8 @@
    "next": [
     {
      "d": "",
-     "t": "트럼프 대통령이 대규모 공격을 재개할지 결정하는지",
-     "t_en": "Whether Trump decides to resume large-scale strikes"
+     "t": "트럼프 대통령이 며칠 안에 공격 재개를 결정하는지",
+     "t_en": "Whether Trump decides within days to resume strikes"
     },
     {
      "d": "2027-01-03",
@@ -343,6 +345,22 @@
      "date": "2026-12-31",
      "url": "https://kfgo.com/2026/12/31/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-hormuz/",
      "tier": "press"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프, 이란 대규모 폭격 재개 여부에 \"아직 결정 안해\"",
+     "titleKo": "트럼프, 이란 대규모 폭격 재개 여부에 \"아직 결정 안해\"",
+     "date": "2027-01-01",
+     "url": "https://www.yna.co.kr/view/AKR20270101005500071",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait",
+     "titleKo": "트럼프, 이란 공격 \"며칠 안에 결정\"",
+     "date": "2026-12-31",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920000",
+     "tier": "press"
     }
    ]
   },
@@ -353,12 +371,12 @@
     "US"
    ],
    "level": "war",
-   "status": "명분 논란",
-   "status_en": "Case in doubt",
+   "status": "방어 태세",
+   "status_en": "On alert",
    "title": "쿠바, 다시 공습받나",
    "title_en": "Will Cuba be struck again?",
-   "line": "트럼프 대통령이 공습 이유로 든 쿠바의 미사일 개발을 미국 정보기관이 확인하지 못했다고 보도됐다. 미국 대사관은 쿠바의 미국인에게 출국을 고려하라고 했다. 쿠바는 정치 체제는 협상하지 않겠다고 하고, 미국은 추가 공격 가능성을 거두지 않았다.",
-   "line_en": "US intelligence has reportedly not found the Cuban missile programme Trump cited as grounds for the strikes. The US embassy has told Americans in Cuba to consider leaving. Havana says its political system is not up for negotiation, and Washington has not ruled out more strikes.",
+   "line": "쿠바가 31일 아바나 곳곳에 병력과 대공포를 배치하고, 미국에는 서로 존중하는 대화를 하자고 했다. 미국 중앙정보국은 쿠바 드론이 미국 본토에 닿지 못한다고 평가한 것으로 보도됐다. 미국은 추가 공격 가능성을 거두지 않았다.",
+   "line_en": "On Dec 31 Cuba posted troops and anti-aircraft guns around Havana while offering Washington a dialogue based on mutual respect. The CIA reportedly assessed that Cuban drones cannot reach the US mainland. Washington has not ruled out more strikes.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -373,13 +391,15 @@
     {
      "h": "대화를 두고 말이 엇갈린다",
      "h_en": "The two sides describe their contacts differently",
-     "t": "트럼프 대통령은 루비오 국무장관이 쿠바와 시간마다 이야기한다고 했다. 쿠바는 소통은 있지만 협상은 없다고 한다. 유엔 주재 쿠바 대사는 마약 단속 협력은 이야기할 수 있어도 정치 체제는 안 된다고 했다. 미국이 바라는 정권 교체와는 거리가 멀다.",
-     "t_en": "Trump said Secretary of State Rubio talks to Cuba on an hourly basis. Havana says there is communication but no negotiation. Its UN ambassador says counternarcotics cooperation can be discussed but not the political system, which is far from the regime change Washington would like.",
+     "t": "트럼프 대통령은 루비오 국무장관이 쿠바와 시간마다 이야기한다고 했다. 쿠바는 소통은 있지만 협상은 없다고 하고, 디아스카넬 대통령은 서로 존중하는 대화라면 하겠다고 했다. 하지만 정치 체제는 이야기할 수 없다고 해 정권 교체를 바라는 미국과는 거리가 멀다.",
+     "t_en": "Trump says Secretary of State Rubio is talking to Cuba by the hour. Cuba says there are contacts but no negotiations, and President Díaz-Canel offers talks based on mutual respect. But Havana says its political system is off the table, which is far from the change of government Washington wants.",
      "src": [
       28,
       29,
       30,
-      33
+      33,
+      35,
+      36
      ]
     },
     {
@@ -756,6 +776,22 @@
      "date": "2026-12-30",
      "url": "https://srnnews.com/us-embassy-says-americans-in-cuba-should-consider-departing-the-island/",
      "tier": "press"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "쿠바 대통령 美에 \"상호존중\" 대화 촉구…아바나는 '방어태세'",
+     "titleKo": "쿠바 대통령 美에 \"상호존중\" 대화 촉구…아바나는 '방어태세'",
+     "date": "2027-01-01",
+     "url": "https://www.yna.co.kr/view/AKR20270101008800087",
+     "tier": "press"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Trump says US working to get stranded Americans out of Cuba",
+     "titleKo": "트럼프 \"쿠바에 발 묶인 미국인 빼내려 노력 중\"",
+     "date": "2026-12-31",
+     "url": "https://www.bbc.com/news/articles/c6d99l5721g3o",
+     "tier": "press"
     }
    ]
   },
@@ -1042,8 +1078,8 @@
    "status_en": "Truce in dispute",
    "title": "새해 휴전, 이번엔 지켜질까",
    "title_en": "Will the New Year truce hold?",
-   "line": "48시간 새해 휴전 첫날인 31일, 러시아는 우크라이나가 420번 어겼다고 주장했고 우크라이나에서는 드론 공격으로 1명이 숨졌다고 보도됐다. 그래도 포로 교환은 이틀째 이어졌다. 크렘린은 1월 아부다비에서 새 협상을 여는 방안을 추진한다.",
-   "line_en": "On Dec 31, the first day of the 48-hour New Year truce, Russia claimed 420 Ukrainian violations, and a drone attack was reported to have killed one person in Ukraine. The prisoner exchange went into a second day all the same. The Kremlin is working on new talks in Abu Dhabi in January.",
+   "line": "새해 휴전 첫날인 31일 큰 공습은 멈췄지만 하르키우에서 16세 소년이 드론 공격으로 숨졌다. 두 나라는 포로 350명씩을 더 교환했다. 휴전은 1월 1일 밤 끝나고, 정교회 성탄에 맞춘 세 번째 휴전이 6일 시작된다.",
+   "line_en": "On Dec 31, the first day of the New Year truce, large-scale strikes stopped but a drone killed a 16-year-old boy in Kharkiv. The two sides swapped another 350 prisoners each. The truce ends on the night of Jan 1, and a third one for Orthodox Christmas starts on Jan 6.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
@@ -1058,15 +1094,16 @@
     {
      "h": "길게 멈추면 상대가 힘을 되찾는다",
      "h_en": "A longer pause would let the other side recover",
-     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 30일에도 러시아의 공습으로 크리비리흐 전체가 정전됐고, 러시아 리고프에서는 우크라이나의 공격으로 18명이 숨졌다고 주지사가 밝혔다.",
-     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: on Dec 30 Russian strikes blacked out Kryvyi Rih, and a Ukrainian attack killed 18 people in Lgov, Russia, according to the regional governor.",
+     "t": "라츠 부소장은 2~3일보다 긴 휴전은 상대가 진지를 고칠 시간을 줘서 양쪽 모두 원하지 않는다고 했다. 그래서 휴전 직전까지 공격이 이어진다. 30일에도 러시아의 공습으로 크리비리흐 전체가 정전됐고, 러시아 리고프에서는 우크라이나의 공격으로 23명이 숨졌다고 주지사가 밝혔다.",
+     "t_en": "Rácz says neither side wants a truce longer than two or three days, because it would give the enemy time to repair positions. So attacks run right up to the pause: on Dec 30 Russian strikes blacked out Kryvyi Rih, and a Ukrainian attack killed 23 people in Lgov, Russia, according to the regional governor.",
      "src": [
       0,
       14,
       15,
       16,
       19,
-      20
+      20,
+      21
      ]
     },
     {
@@ -1137,7 +1174,7 @@
      "t_en": "Another exchange of 500 prisoners each (planned)"
     },
     {
-     "d": "2027-01-05",
+     "d": "2027-01-06",
      "t": "정교회 성탄 휴전 시작",
      "t_en": "Orthodox Christmas truce begins"
     },
@@ -1315,6 +1352,14 @@
      "titleKo": "30~31일 포로 교환 경과",
      "date": "2026-12-31",
      "url": "https://24tv.ua/masshtabniy-obmin-polonenimi-16-grudnya-2026-zayavi-podiyi-skilki_n3227303",
+     "tier": "press"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "titleKo": "새해 휴전, 위반 주장에도 대체로 지켜져…포로 추가 교환",
+     "date": "2026-12-31",
+     "url": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
      "tier": "press"
     }
    ]
