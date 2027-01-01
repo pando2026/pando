@@ -1,6 +1,6 @@
 {
  "active": true,
- "asOf": "2027-01-01",
+ "asOf": "2027-01-02",
  "items": [
   {
    "id": "iran",
@@ -9,12 +9,12 @@
     "US"
    ],
    "level": "war",
-   "status": "임박 부인",
-   "status_en": "\"Not imminent\"",
+   "status": "결정 보도",
+   "status_en": "Strike reported decided",
    "title": "이란 전쟁, 다시 커지나",
    "title_en": "Is the Iran war flaring up again?",
-   "line": "트럼프 대통령은 31일 밤 이란 공격이 \"임박한 것은 없다\"고 했지만 배제하지는 않았다. 이란은 사우디·튀르키예 등 5개국 외무장관을 테헤란으로 불러 안보 회의를 열겠다고 했다. 31일 밤 이란 남부에서 폭발음이 들렸다는 보도에 미군은 공격하지 않았다고 했고, 이란 지방정부는 확인되지 않은 보도라고 했다.",
-   "line_en": "Trump said on the evening of Dec 31 that \"nothing imminent\" was planned against Iran, but did not rule out a strike. Iran says it will host five foreign ministers, including Saudi Arabia's and Türkiye's, for security talks in Tehran. After blasts were reported in southern Iran that night, the US military said it had not struck and the provincial government called the reports unconfirmed.",
+   "line": "뉴욕포스트는 1일 트럼프 대통령이 이란 공격을 다시 시작하기로 결정했다고 보도했다. 백악관은 확인하지 않았고 시기도 알려지지 않았다. 영국은 이란에서 외교관을 모두 철수시켰고, 3일에는 5개국 외무장관이 테헤란에 모인다.",
+   "line_en": "The New York Post reported on Jan 1 that Trump has decided to resume strikes on Iran. The White House has not confirmed it and the timing is unknown. Britain has withdrawn all its diplomats from Iran, and five foreign ministers meet in Tehran on Jan 3.",
    "why": [
     {
      "h": "6월 합의가 깨졌다",
@@ -29,20 +29,24 @@
       23,
       24,
       27,
-      28
+      28,
+      32
      ]
     },
     {
      "h": "서로 상대가 먼저 지친다고 본다",
      "h_en": "Each side thinks the other will tire first",
-     "t": "루비오 미국 국무장관은 경제 압박이 통하고 있다고 말한다. 이란은 배를 공격해 유가를 올리면 미국이 새 공격을 망설일 것으로 계산한다고 국제위기그룹은 분석했다. 이란은 전쟁 준비를 말하면서 이웃 나라 장관들을 불러 외교도 벌인다.",
-     "t_en": "Secretary of State Rubio says economic pressure is working. Iran, the International Crisis Group reckons, is betting that attacks on shipping will push up oil prices and make Washington hesitate to strike again. While talking up its readiness for war, Tehran is also courting its neighbours.",
+     "t": "루비오 미국 국무장관은 경제 압박이 통하고 있다고 말하고, 새 공격도 지지한다고 보도됐다. 이란은 배를 공격해 유가를 올리면 미국이 망설일 것으로 계산한다고 국제위기그룹은 분석했다. 이란은 새 공격이 \"전례 없는 세계 경제 위기\"를 부를 것이라고 경고하면서 이웃 나라 장관들을 불러 외교도 벌인다.",
+     "t_en": "Secretary of State Rubio says economic pressure is working and is reported to back new strikes. Iran, the International Crisis Group reckons, is betting that attacks on shipping will push up oil prices and make Washington hesitate. Tehran warns that a new attack would bring an \"unprecedented global economic crisis\" while also courting its neighbours.",
      "src": [
       2,
       3,
       14,
+      22,
       29,
-      30
+      30,
+      31,
+      33
      ]
     },
     {
@@ -109,13 +113,13 @@
    "next": [
     {
      "d": "",
-     "t": "트럼프 대통령이 공격 재개를 결정하는지",
-     "t_en": "Whether Trump decides to resume strikes"
+     "t": "트럼프 대통령이 공격 재개를 공식 발표하거나 실제로 공격하는지",
+     "t_en": "Whether Trump announces, or launches, renewed strikes"
     },
     {
      "d": "2027-01-03",
-     "t": "5개국 외무장관 테헤란 방문(악시오스 보도, 이란은 날짜 미확인)",
-     "t_en": "Five foreign ministers visit Tehran (per Axios; date not confirmed by Iran)"
+     "t": "사우디·튀르키예·카타르·이집트·파키스탄 외무장관 테헤란 회의",
+     "t_en": "Foreign ministers of Saudi Arabia, Türkiye, Qatar, Egypt and Pakistan meet in Tehran"
     },
     {
      "d": "2027-01-03",
@@ -126,11 +130,6 @@
      "d": "2027-02-28",
      "t": "전쟁 1년",
      "t_en": "One year since the war began"
-    },
-    {
-     "d": "",
-     "t": "이란이 미국의 직접 대화 요구에 답하는지",
-     "t_en": "Whether Iran answers the US demand for direct talks"
     }
    ],
    "risk": "ir-strike-resume",
@@ -383,6 +382,30 @@
      "date": "2027-01-01",
      "url": "https://www.trtworld.com/article/877e840ca715",
      "tier": "press"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Donald Trump to renew strikes on Iran with backing from Marco Rubio, Miller",
+     "titleKo": "트럼프, 루비오·밀러 지지 속 이란 공격 재개하기로",
+     "date": "2027-01-01",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920066",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+     "titleKo": "미국의 공격 재개 검토 보도 속 이란 둘러싼 외교 분주",
+     "date": "2027-01-01",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "tier": "press"
+    },
+    {
+     "outlet": "Gulf News",
+     "title": "Middle East war: Iran prepares for regional talks as Trump weighs fresh military strikes",
+     "titleKo": "중동 전쟁: 트럼프 새 공격 저울질 속 이란은 역내 회담 준비",
+     "date": "2027-01-01",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+     "tier": "press"
     }
    ]
   },
@@ -393,12 +416,12 @@
     "US"
    ],
    "level": "war",
-   "status": "퇴진 압박",
-   "status_en": "Told to go",
+   "status": "재공습 대비",
+   "status_en": "Strike prep",
    "title": "쿠바, 다시 공습받나",
    "title_en": "Will Cuba be struck again?",
-   "line": "트럼프 대통령은 31일 밤 카스트로 일가가 쿠바를 떠날 것으로 본다고 했고, 지상군 투입도 배제하지 않았다. 라울 카스트로 전 대통령은 공습 뒤 첫 메시지에서 모든 장애물을 이겨 내겠다고 했다. 아바나에는 대공포가 배치돼 있다.",
-   "line_en": "Trump said on the evening of Dec 31 that he expects the Castros to leave Cuba and did not rule out ground troops. In his first message since the strike, former president Raúl Castro vowed to overcome all obstacles. Anti-aircraft guns are stationed in Havana.",
+   "line": "미국이 2차 공습에 대비해 공격용 장비를 배치하고 있다고 월스트리트저널이 1일 보도했다. 트럼프 대통령은 아직 결정하지 않았다고 한다. 쿠바는 폭격당한 시설을 공개하며 드론 공장이 있었지만 방어용이었다고 했다.",
+   "line_en": "The Wall Street Journal reported on Jan 1 that the US is positioning strike assets for a possible second attack. Trump is said not to have decided. Cuba showed the bombed site and said it had housed a drone plant, but for defence.",
    "why": [
     {
      "h": "쿠바를 받쳐 주던 석유가 끊겼다",
@@ -413,8 +436,8 @@
     {
      "h": "대화를 두고 말이 엇갈린다",
      "h_en": "The two sides describe their contacts differently",
-     "t": "트럼프 대통령은 쿠바와 대화하고 있다고 하면서도 무엇을 요구하는지는 밝히지 않고, 카스트로 일가가 떠날 것이라고 했다. 쿠바는 협상은 없다고 하고, 서로 존중하는 대화라면 하겠다고 한다. 하지만 정치 체제는 이야기할 수 없다고 해 정권 교체를 바라는 미국과는 거리가 멀다.",
-     "t_en": "Trump says the US is in talks with Cuba but will not say what it is demanding, and predicts the Castros will leave. Cuba says there are no negotiations and offers talks based on mutual respect. But Havana says its political system is off the table, which is far from the change of government Washington wants.",
+     "t": "트럼프 대통령은 쿠바와 대화하고 있다고 하면서도 무엇을 요구하는지는 밝히지 않고, 카스트로 일가가 떠날 것이라고 했다. 쿠바 외무차관은 미국이 쿠바를 존중한다면 \"진지하고 책임 있는 대화\"가 가능하다고 했다. 하지만 정치 체제는 이야기할 수 없다고 해 정권 교체를 바라는 미국과는 거리가 멀다.",
+     "t_en": "Trump says the US is in talks with Cuba but will not say what it is demanding, and predicts the Castros will leave. Cuba's deputy foreign minister says \"serious and responsible dialogue\" is possible if Washington respects Cuba. But Havana says its political system is off the table, which is far from the change of government Washington wants.",
      "src": [
       28,
       29,
@@ -424,7 +447,9 @@
       36,
       37,
       38,
-      39
+      39,
+      42,
+      43
      ]
     },
     {
@@ -492,7 +517,9 @@
      "milSrc": [
       10,
       11,
-      15
+      15,
+      40,
+      41
      ]
     }
    ],
@@ -841,6 +868,38 @@
      "date": "2027-01-01",
      "url": "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/",
      "tier": "press"
+    },
+    {
+     "outlet": "BBC",
+     "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+     "titleKo": "쿠바 \"미국이 공습한 드론은 방어용\"",
+     "date": "2027-01-01",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+     "tier": "press"
+    },
+    {
+     "outlet": "자유유럽방송(RFE/RL)",
+     "title": "US Intel Chiefs Detail Cuba's Drone Ties To China, Russia, Iran Amid Debate Over Threat",
+     "titleKo": "미국 정보기관장들, 쿠바 드론과 중국·러시아·이란의 관계 공개",
+     "date": "2027-01-01",
+     "url": "https://www.rferl.org/a/cuba-attack-russia-iran-china-drone-intelligence/33931807.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Cuba ready for 'serious' US talks after attack: What do Havana, Trump want?",
+     "titleKo": "쿠바 \"진지한\" 대미 대화 가능…아바나와 트럼프가 원하는 것",
+     "date": "2027-01-01",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+     "tier": "press"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "\"美, 쿠바 2차 공습 대비 군사장비 배치…정권 붕괴 비상계획도\"",
+     "titleKo": "월스트리트저널 \"미국, 쿠바 2차 공습 대비해 장비 배치\"",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102009600072",
+     "tier": "press"
     }
    ]
   },
@@ -855,8 +914,8 @@
    "status_en": "Aggressor label",
    "title": "수단과 에티오피아, 전쟁으로 가나",
    "title_en": "Are Sudan and Ethiopia heading for war?",
-   "line": "수단군의 부르한 총사령관은 31일 동부 공격이 에티오피아에서 시작됐다는 증거가 있다면서도, 두 나라의 전쟁은 누구에게도 이롭지 않다고 했다. 같은 날 가다리프시의 호텔이 드론 공격을 받아 알자지라 촬영기자 등 3명이 숨졌다. 에티오피아는 공격을 도운 적이 없다고 한다.",
-   "line_en": "Sudanese army chief Burhan said on Dec 31 he has evidence that attacks in the east came from Ethiopia, but that war between the two countries would serve no one. The same day a drone attack on a hotel in Gedaref killed three people, including an Al Jazeera cameraman. Ethiopia denies helping the attackers.",
+   "line": "아비 에티오피아 총리는 1일 수단과의 전쟁에는 승자가 없다며 대화를 제안했다. 하루 전 수단의 부르한 총사령관도 전쟁은 누구에게도 이롭지 않다고 했다. 하지만 에티오피아는 수단군의 포격으로 국경 도시 메테마에서 민간인 수십 명이 숨졌다고 하고, 수단은 근거 없는 주장이라고 한다.",
+   "line_en": "Ethiopian Prime Minister Abiy said on Jan 1 that a war with Sudan would have no winner and offered talks. A day earlier Sudan's army chief Burhan also said war would benefit no one. But Ethiopia says Sudanese shelling killed scores of civilians in the border town of Metema, a claim Sudan calls baseless.",
    "why": [
     {
      "h": "내전이 국경까지 왔다",
@@ -868,7 +927,8 @@
       1,
       7,
       9,
-      18
+      18,
+      21
      ]
     },
     {
@@ -886,11 +946,11 @@
     {
      "h": "대화 대신 편 가르기가 이어진다",
      "h_en": "Sides are being taken instead of talks",
-     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고 갈라바트 통로도 막았다. 공동방위협정을 맺은 이집트에 이어 아랍연맹도 수단 편에 섰다. 에티오피아 정보국장은 직접 안보 대화를 제안했지만 수단의 답은 아직 없다.",
-     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing. After Egypt, its mutual defence partner, the Arab League has also taken Sudan's side. Ethiopia's intelligence chief has proposed direct security talks, but Sudan has yet to answer.",
+     "t": "수단은 27일 에티오피아 주재 대사를 불러들였고 갈라바트 통로도 막았다. 공동방위협정을 맺은 이집트에 이어 아랍연맹도 수단 편에 섰다. 아비 총리는 대화를 제안하면서도 이집트와 아랍연맹을 비난했다.",
+     "t_en": "Sudan recalled its ambassador on Dec 27 and closed the Gallabat crossing. After Egypt, its mutual defence partner, the Arab League has also taken Sudan's side. Abiy has offered talks while criticising both Egypt and the Arab League.",
      "src": [
-      9,
       2,
+      9,
       10,
       11,
       13,
@@ -898,7 +958,8 @@
       15,
       16,
       17,
-      19
+      19,
+      20
      ]
     }
    ],
@@ -951,8 +1012,8 @@
    "next": [
     {
      "d": "",
-     "t": "수단이 에티오피아의 직접 안보 대화 제안에 답하는지",
-     "t_en": "Whether Sudan answers Ethiopia's offer of direct security talks"
+     "t": "수단이 아비 총리의 대화 제안에 답하는지",
+     "t_en": "Whether Sudan answers Abiy's offer of dialogue"
     },
     {
      "d": "",
@@ -1122,6 +1183,22 @@
      "date": "2027-01-01",
      "url": "https://www.usmuslims.com/sudans-burhan-says-attacks-on-eastern-border-launched-from-ethiopian-territory-390460h.htm",
      "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Ethiopia's PM accuses unnamed 'external parties' of exploiting Sudan war",
+     "titleKo": "에티오피아 총리, 이름 밝히지 않은 '외부 세력'이 수단 내전 이용한다고 비난",
+     "date": "2027-01-01",
+     "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
+     "tier": "press"
+    },
+    {
+     "outlet": "로이터(Arab News 게재)",
+     "title": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
+     "titleKo": "수단, 국경 마을 포격해 민간인 죽였다는 에티오피아 주장 부인",
+     "date": "2026-12-31",
+     "url": "https://www.arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393",
+     "tier": "press"
     }
    ]
   },
@@ -1132,12 +1209,12 @@
     "RU"
    ],
    "level": "war",
-   "status": "휴전 공방",
-   "status_en": "Truce in dispute",
-   "title": "새해 휴전, 이번엔 지켜질까",
-   "title_en": "Will the New Year truce hold?",
-   "line": "새해 휴전 마지막 날인 1월 1일 우크라이나는 휴전 뒤 민간인 6명이 숨졌다고 했고, 러시아는 우크라이나가 420번 위반했다고 했다. 큰 장거리 공습은 멈췄다. 휴전은 이날 밤 11시 1분(키이우 시각)에 끝나고, 정교회 성탄 휴전이 6일 시작된다.",
-   "line_en": "On Jan 1, the last day of the New Year truce, Ukraine said six civilians had been killed since it began, while Russia accused Ukraine of 420 violations. Large long-range strikes have stopped. The truce ends at 11:01 p.m. Kyiv time, and an Orthodox Christmas truce begins on Jan 6.",
+   "status": "휴전 종료",
+   "status_en": "Truce over",
+   "title": "휴전 끝, 다시 공습 오나",
+   "title_en": "Truce over: will the strikes return?",
+   "line": "새해 휴전이 1일 밤 11시 1분(키이우 시각) 끝났고, 몇 분 만에 키이우 등에 미사일 경보가 울렸다. 48시간 동안 장거리 공습은 멈췄지만 민간인 6명이 숨졌다고 우크라이나는 밝혔다. 정교회 성탄 휴전은 6일 시작된다.",
+   "line_en": "The New Year truce ended at 11:01 p.m. Kyiv time on Jan 1, and within minutes missile alerts sounded in Kyiv and elsewhere. Long-range strikes paused for the 48 hours, but Ukraine says six civilians were killed. An Orthodox Christmas truce begins on Jan 6.",
    "why": [
     {
      "h": "짧은 휴전은 미국을 의식한 것이었다",
@@ -1147,7 +1224,8 @@
      "src": [
       0,
       18,
-      22
+      22,
+      23
      ]
     },
     {
@@ -1223,24 +1301,19 @@
    ],
    "next": [
     {
-     "d": "2027-01-01",
-     "t": "새해 휴전 종료(밤 11시 1분, 키이우 시각)",
-     "t_en": "New Year truce ends (11:01 p.m. Kyiv time)"
-    },
-    {
-     "d": "2027-01-07",
-     "t": "포로 500명씩 추가 교환(예정)",
-     "t_en": "Another exchange of 500 prisoners each (planned)"
-    },
-    {
      "d": "2027-01-06",
      "t": "정교회 성탄 휴전 시작",
      "t_en": "Orthodox Christmas truce begins"
     },
     {
+     "d": "2027-01-07",
+     "t": "포로 500명씩 추가 교환(예정)",
+     "t_en": "Another 500-for-500 prisoner exchange planned"
+    },
+    {
      "d": "",
      "t": "1월 아부다비 협상의 날짜와 참석자가 정해지는지",
-     "t_en": "Whether a date and participants are set for January talks in Abu Dhabi"
+     "t_en": "Whether a date and participants are set for the January talks in Abu Dhabi"
     }
    ],
    "story": "ua-christmas-eve-strikes-1223",
@@ -1427,6 +1500,14 @@
      "titleKo": "우크라이나·러시아, 새해 맞으며 서로 휴전 위반 주장",
      "date": "2027-01-01",
      "url": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "NBC News",
+     "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+     "titleKo": "미국 중재 새해 휴전 끝나고 몇 분 만에 우크라이나 전역 미사일 경보",
+     "date": "2027-01-01",
+     "url": "https://nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
      "tier": "press"
     }
    ]
