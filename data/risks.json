@@ -1,6 +1,6 @@
 {
  "asOf": "2027-01-02",
- "updatedAt": "2027-01-01T22:28:00Z",
+ "updatedAt": "2027-01-02T10:30:00Z",
  "bands": [
   {
    "k": 1,
@@ -45,652 +45,186 @@
  ],
  "risks": [
   {
-   "id": "ir-strike-resume",
-   "cat": "war",
-   "region": "중동",
+   "id": "brent-110",
+   "cat": "supply",
+   "region": "세계",
    "codes": [
     "IR",
     "US",
-    "IL"
+    "SA",
+    "QA",
+    "KR"
    ],
-   "added": "2026-12-02",
+   "added": "2027-01-02",
    "asOf": "2027-01-02",
-   "until": "2027-02-28",
-   "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
-   "title_en": "The US or Israel resumes air strikes on Iranian territory",
-   "hook": "뉴욕포스트는 트럼프 대통령이 이란 공격 재개를 결정했다고 보도했다. 백악관은 확인하지 않았고, 영국은 이란에서 외교관을 모두 철수시켰다.",
-   "hook_en": "The New York Post reports that Trump has decided to resume strikes on Iran. The White House has not confirmed it, and Britain has pulled all its diplomats out of Iran.",
-   "like": 4,
-   "likeWhy": "대통령이 공격 재개를 결정했다는 보도가 나왔고, 영국은 2월 개전 하루 전과 같은 조치로 외교관을 모두 뺐으며, 이스라엘군은 높은 경계 태세에 들어갔다. 7월 합의가 깨진 뒤 여섯 달 동안 큰 교전이 이미 두 번 있었던 점까지 더해, 두 달 안에 공습이 있을 가능성을 5번에 4번 정도로 봤다. 다만 보도는 익명의 소식통에 기댔고 트럼프는 10월부터 공격을 여러 번 예고했다가 미뤘다. 3일 테헤란에서 열리는 외무장관 회의와 새 의회의 반대도 공격을 늦출 수 있어 확실하다고 보지는 않는다.",
-   "likeWhy_en": "A report says the president has decided to resume strikes; Britain has withdrawn all its diplomats, the same step it took the day before the war began in February; and the Israeli military is on high alert. Adding the two major exchanges in the six months since the memorandum collapsed in July, we put the chance of a strike within two months at about four in five. But the report rests on unnamed sources, and Trump has announced and postponed strikes several times since October. The Jan 3 meeting of foreign ministers in Tehran and opposition in the new Congress could also delay action, so this is not a certainty.",
+   "until": "2027-03-31",
+   "title": "국제유가(브렌트유)가 다시 배럴당 110달러를 넘는다",
+   "title_en": "Brent crude climbs back above $110 a barrel",
+   "hook": "이란은 걸프의 원유 터미널을 공격하겠다고 하고, 트럼프 대통령은 그러면 이란의 에너지 시설을 파괴하겠다고 한다.",
+   "hook_en": "Iran threatens to attack Gulf oil terminals. President Trump says he would destroy Iran's energy facilities if it does.",
+   "like": 2,
+   "likeWhy": "판도는 약 35%로 본다. 마지막 거래일 값이 90.33달러라 20% 넘게 더 올라야 한다. 지난해 전쟁이 시작됐을 때는 한 달 만에 72달러에서 118달러로 뛴 적이 있어 충분히 가능하다. 다만 올해는 원유가 남아돌 것이라는 전망이 많고, 이 글을 쓸 때까지 실제로 공격받은 터미널은 없어 절반 넘게 보지는 않는다. 공습 뒤 첫 거래가 아직 열리지 않아 근거가 얇다.",
+   "likeWhy_en": "Pando puts it at about 35%. Brent last closed at $90.33, so it would have to rise more than 20%. That is quite possible: when the war began last year it leapt from $72 to $118 in a month. But many forecasters expect an oil surplus this year and no terminal has actually been hit as of writing, so Pando does not put it above even odds. Markets have yet to trade since the strikes, so the evidence is thin.",
    "impact": 3,
-   "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
-   "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
-   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명이 숨졌고, 악시오스는 미국이 한 공격이라고 보도했다. 친이란 무장단체 카타이브 헤즈볼라는 보복으로 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 트럼프 대통령은 22일 \"당장의 계획은 없다\"고 했다가, 28일에는 이란이 \"마지막 시기\"에 있다며 픽액스산을 공격할 수 있는 곳으로 꼽았다. 미국이 5일 자 서한으로 요구한 직접 대화에 이란은 답하지 않았다. 30일 저녁에는 마러라고에서 안보팀과 며칠 안에 대규모 공격을 재개할지 논의했지만 결정은 발표되지 않았다. 정부 안에서는 방어 공격만 하자는 쪽과 대규모 작전으로 돌아가자는 쪽이 갈린다. 31일 아라그치 이란 외무장관은 군이 \"장전을 마치고 대기\"한다고 했고, 이스라엘은 안보내각을 소집했다. 이란군은 호르무즈 해협에서 이틀 밤 사이 13척이 기뢰에 걸렸다고 주장했다. 바다 위의 공격은 판정에 넣지 않는다. 같은 날 밤 트럼프는 \"임박한 것은 없다\"면서도 공격하더라도 미리 말하지 않겠다고 했다. 1월 1일 뉴욕포스트는 그가 군사작전 재개를 결정했다고 익명의 소식통 2명을 인용해 보도했고, 백악관은 확인하지 않았다. 트럼프는 같은 날 안보팀 회의를 다시 열 예정이었다. 영국은 이란에서 외교부 직원을 모두 철수시켰다. 이란은 전례 없는 대응을 경고했고, 3일에는 5개국 외무장관과 테헤란에서 만난다.",
-   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians; Axios reported that the US carried it out. The pro-Iran armed group Kataib Hezbollah said it hit a US base in Kuwait on Dec 24 in retaliation. Trump said on Dec 22 there was \"no immediate plan\", but on Dec 28 said Iran is \"in its final period\" and named Pickaxe Mountain as a possible target. Iran has not answered a Dec 5 US letter asking for direct talks. On the evening of Dec 30 he and his security team discussed at Mar-a-Lago whether to resume major strikes within days, but no decision was announced. The administration is split between those who want only defensive strikes and those who want to return to major combat operations. On Dec 31 Foreign Minister Araghchi said Iran's forces are \"loaded and locked\", and Israel called a security cabinet meeting. Iran's army claimed 13 ships struck mines near the Strait of Hormuz over two nights. Attacks at sea do not count toward the ruling. That evening Trump said \"nothing imminent\" was planned but that he would not say in advance if he were going to strike. On Jan 1 the New York Post reported, citing two unnamed sources, that he had decided to resume military operations; the White House has not confirmed it. He was due to convene his security team again that day. Britain withdrew all Foreign Office staff from Iran. Iran warned of an unprecedented response and is to host five foreign ministers in Tehran on Jan 3.",
+   "impactWhy": "기름값은 거의 모든 물건값에 스며든다. 지난해에도 유가가 뛰자 여러 나라 중앙은행이 금리를 올렸고, 한국은 휘발유 값에 상한을 뒀다.",
+   "impactWhy_en": "Oil costs feed into the price of almost everything. When prices jumped last year, central banks in several countries raised rates and South Korea capped petrol prices.",
+   "now": "1월 2일 미국과 이스라엘이 이란 공습을 재개하자 혁명수비대는 걸프와 오만만의 원유 터미널에 유조선이 배를 대면 공격하겠다고 했다. 카타르는 LNG 수출항 라스라판을 비웠고, 미군은 호르무즈 해협을 지나는 상선 지원을 멈췄다. 브렌트유는 공격 전인 12월 31일 이미 7.13% 올라 90.33달러에 마감했다. 원유시장은 휴일이 끝나는 1월 4일(한국 시각) 다시 열린다.",
+   "now_en": "After the US and Israel resumed strikes on Iran on Jan 2, the Revolutionary Guards threatened to attack any Gulf or Gulf of Oman oil terminal that lets tankers dock. Qatar has cleared its LNG export port at Ras Laffan, and the US military has suspended support for merchant ships crossing Hormuz. Brent had already risen 7.13% to close at $90.33 on Dec 31, before the attack. Oil markets reopen after the holiday on Jan 4, Korea time.",
    "drivers": [
     {
-     "t": "1월 1일 뉴욕포스트는 트럼프 대통령이 공격 재개를 결정했고 루비오 국무장관과 밀러 비서실장이 이를 지지한다고 보도했다. 같은 날 영국은 이란에서 외교관을 모두 철수시켰다.",
-     "t_en": "On Jan 1 the New York Post reported that Trump had decided to resume strikes, with the backing of Secretary of State Rubio and chief of staff Miller. Britain withdrew all its diplomats from Iran the same day.",
+     "t": "혁명수비대가 바다 위의 배를 넘어 원유 터미널까지 표적으로 선언했고, 카타르와 오만은 공격받기도 전에 항구의 배를 내보냈다.",
+     "t_en": "The Guards have declared oil terminals, not just ships at sea, to be targets, and Qatar and Oman cleared ports before any attack.",
      "s": [
-      40,
-      43,
-      41
+      1,
+      2
      ]
     },
     {
-     "t": "30일 회의를 아는 소식통은 트럼프 대통령이 군사행동 재개를 \"진지하게 고려\"하고 있다고 했다. 미국 중부사령부는 호르무즈 해협 근처 공격을 허가해 달라고 요구하고 있다고 보도됐다.",
-     "t_en": "A source familiar with the Dec 30 meeting said Trump is \"seriously considering\" resuming military action. US Central Command is reported to be pressing for approval to strike near the Strait of Hormuz.",
-     "s": [
-      31,
-      34
-     ]
-    },
-    {
-     "t": "30일 트럼프 대통령이 며칠 안에 대규모 공격을 재개할지 놓고 안보팀을 불러 모았다고 보도됐다. 이스라엘 육군라디오는 미국 중부사령부와 함께 짠 공동 공격 계획이 있고 이스라엘군이 경계 중이라고 전했다.",
-     "t_en": "On Dec 30 Trump was reported to have convened his security team as he weighed resuming major strikes within days. Israel's Army Radio said joint plans had been drawn up with US Central Command and the Israeli military was on alert.",
-     "s": [
-      29,
-      30
-     ]
-    },
-    {
-     "t": "29일 밴스 부통령과 알론 이스라엘 국가안보보좌관이 군·정보 관계자와 함께 3시간 동안 이란 전쟁의 다음 단계를 논의했다. 미국 당국자는 새 정부와 늘 하는 조율이라고 했다.",
-     "t_en": "On Dec 29 Vice President Vance and Israeli national security adviser Nitzan Alon, joined by military and intelligence officials, spent three hours on the next stage of the Iran war. A US official called it routine coordination with Israel's new government.",
-     "s": [
-      28
-     ]
-    },
-    {
-     "t": "트럼프 대통령이 앞으로 몇 주 안에 이란에 대한 대규모 군사작전을 재개하는 방안을 아직 검토하고 있다고 악시오스가 29일 미국 소식통 2명을 인용해 보도했다.",
-     "t_en": "Axios reported on Dec 29, citing two US sources, that Trump is still considering resuming large-scale military operations against Iran in the coming weeks.",
-     "s": [
-      27
-     ]
-    },
-    {
-     "t": "트럼프 대통령은 쿠바를 공습한 28일 이란도 더 공격할 수 있다며 픽액스산을 구체적인 표적으로 꼽았다.",
-     "t_en": "On Dec 28, the day of the Cuba strike, Trump said he was open to hitting Iran again and named Pickaxe Mountain as a specific target.",
-     "s": [
-      24
-     ]
-    },
-    {
-     "t": "이란은 27일 핵 활동의 속도도 규모도 줄지 않았고 사찰도 받지 않겠다고 했다. 트럼프 대통령은 \"조심하는 게 좋을 것\"이라고 했다.",
-     "t_en": "Iran said on Dec 27 that its nuclear work has not slowed and that it will not accept inspections for now. Trump replied: \"They better be careful.\"",
-     "s": [
-      21,
-      22
-     ]
-    },
-    {
-     "t": "아라그치 외무장관은 26일 공개된 인터뷰에서 미국과 진지한 휴전 협상이 없고 미국 중간선거 뒤에도 진지한 움직임을 보지 못했다고 했다.",
-     "t_en": "In an interview published on Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations and that Tehran had seen no serious moves from Washington since the US midterms.",
-     "s": [
-      20
-     ]
-    },
-    {
-     "t": "미국 당국자는 12월 21일 이라크에서 쿠드스군 지휘관들을 숨지게 한 공격을 미국이 했다고 확인했고, 카타이브 헤즈볼라는 24일 쿠웨이트의 미군 기지를 공격했다고 스스로 밝혔다. 보복이 보복을 부르는 흐름이 뚜렷해졌다.",
-     "t_en": "A US official confirmed that Washington carried out the Dec 21 strike in Iraq that killed Quds Force commanders, and Kataib Hezbollah has claimed a Dec 24 attack on a US base in Kuwait. A cycle of retaliation is taking shape.",
-     "s": [
-      17,
-      18
-     ]
-    },
-    {
-     "t": "12월 21일 이라크 드론 공격에 이란이 \"고통스러운 보복\"을 다짐했고, 22일 혁명수비대가 쿠웨이트의 미군 시설을 공격했다고 주장했다. 충돌이 바다를 벗어나 미군 기지로 번지고 있다.",
-     "t_en": "Iran vowed \"painful revenge\" for the Dec 21 drone attack in Iraq, and on Dec 22 the Revolutionary Guards claimed to have hit US facilities in Kuwait. The clashes are moving beyond the sea to US bases.",
-     "s": [
-      10,
-      11
-     ]
-    },
-    {
-     "t": "카타르는 12월 23일 이란이 LNG 운반선 알샤말호를 공격했다고 규탄하며 \"모든 필요한 조치\"를 할 권리가 있다고 했다. 공격이 에너지 수출국의 배로 번지면 미국이 군사 대응에 나설 명분이 커진다.",
-     "t_en": "On Dec 23 Qatar condemned what it said was an Iranian attack on the LNG carrier Al Shamal and reserved the right to take “all necessary measures”. Attacks on energy exporters' ships strengthen the case for a US military response.",
-     "s": [
-      14,
-      12
-     ]
-    },
-    {
-     "t": "국제위기그룹은 이란이 10월에 호르무즈 해협 안팎에서 공격한 배가 2월 개전 뒤 어느 달보다 많았다고 집계했다. 늘어나는 원유 수송을 막고 유가를 올려 미국의 새 공격을 억제하려는 계산이라고 봤다.",
-     "t_en": "The International Crisis Group counts more Iranian attacks on ships in or around Hormuz in October than in any month since the war began in February, reading it as a bid to counter rising oil shipments and deter another US campaign through higher energy prices.",
-     "s": [
-      5
-     ]
-    },
-    {
-     "t": "ABC뉴스는 10월 22일 소식통을 인용해 미국과 이스라엘이 미국 중간선거 뒤 이란 공격을 재개할 계획을 짜고 있다고 보도했다.",
-     "t_en": "ABC News reported on Oct 22, citing sources, that the US and Israel were drawing up plans to resume attacks on Iran after the US midterms.",
+     "t": "값이 뛸 때 풀 비축유가 줄었다. 미국 전략비축유는 지난해 10월 2억 8,270만 배럴로 1982년 이후 가장 적었다.",
+     "t_en": "There is less stored oil to release. The US strategic reserve fell to 282.7 million barrels last October, the lowest since 1982.",
      "s": [
       0
      ]
     },
     {
-     "t": "트럼프 대통령은 12월 1일 이란과의 합의를 찾지 않는다고 했고, 이란 지도부가 바뀌어도 \"괜찮다\"고 했다.",
-     "t_en": "On Dec 1 Trump said he was not seeking a deal with Iran and that a change of Iranian leadership would be fine with him.",
+     "t": "지난해 전쟁 초기 브렌트유 선물은 2월 27일 72.48달러에서 3월 31일 118.35달러로 올랐다.",
+     "t_en": "Early in the war last year Brent futures rose from $72.48 on Feb 27 to $118.35 on March 31.",
      "s": [
-      1
-     ]
-    },
-    {
-     "t": "테헤란대 나세르 하디안 교수는 봉쇄가 조여지면 이란이 미 군함·선박·기지를 공격할 수 있어 전쟁 가능성이 커진다고 봤다.",
-     "t_en": "Nasser Hadian of the University of Tehran said a tighter blockade could push Iran to hit US warships, vessels or bases, raising the odds of war.",
-     "s": [
-      3
+      0
      ]
     }
    ],
    "brakes": [
     {
-     "t": "31일 밤 트럼프 대통령은 이란 공격이 임박하지 않았다고 했고, 뉴욕포스트도 그가 위협한 뒤 방향을 바꾼 일이 많다고 짚었다. 3일에는 사우디·튀르키예·카타르 등 5개국 외무장관이 테헤란에서 이란과 만난다.",
-     "t_en": "On the evening of Dec 31 Trump said no strike on Iran was imminent, and the New York Post itself noted that he has often changed course after making threats. On Jan 3 five foreign ministers, including those of Saudi Arabia, Türkiye and Qatar, meet Iran's in Tehran.",
+     "t": "올해 세계 석유가 하루 250만~500만 배럴 남아돌 것이라고 국제에너지기구와 리스타드에너지는 내다봤다. 충돌이 빨리 가라앉으면 값이 내려갈 힘이 크다.",
+     "t_en": "The International Energy Agency and Rystad Energy projected a surplus of 2.5–5 million barrels a day this year, so prices could fall quickly if the fighting eases.",
      "s": [
-      37,
-      38,
-      42,
-      43
+      0
      ]
     },
     {
-     "t": "정부 안에서도 폭격이 이란을 협상장으로 데려올지 의심하는 사람이 있고, 베선트 재무장관은 기름값과 물가가 오를까 걱정한다. 트럼프 대통령은 최근 몇 달 사이 여러 번 마지막 순간에 공격을 취소했다.",
-     "t_en": "Some officials doubt that bombing would bring Iran back to talks, and Treasury Secretary Bessent worries about energy prices and inflation. Trump has called off strikes at the last minute several times in recent months.",
+     "t": "호르무즈 해협을 지나는 석유는 12월 말 하루 1,090만 배럴로 전쟁 전의 3분의 2 가까이 회복돼 있었다.",
+     "t_en": "Oil flows through Hormuz had recovered to 10.9 million barrels a day in late December, nearly two-thirds of the pre-war level.",
      "s": [
-      35,
-      31
+      3
      ]
     },
     {
-     "t": "미국 당국자는 대통령이 아직 결정하지 않았다고 했다. 1월 3일부터 민주당이 상·하원을 이끌며 이란 전쟁을 끝내는 일을 우선 과제로 삼겠다고 해, 의회의 견제가 세질 수 있다.",
-     "t_en": "A US official said the president has not made a decision. Democrats take over both chambers of Congress on Jan 3 and have made ending the Iran war a priority, so pressure from lawmakers may grow.",
-     "s": [
-      30,
-      29
-     ]
-    },
-    {
-     "t": "미국은 5일 자 서한에서 확전을 피하자며 직접 대화를 요구했다. 트럼프 대통령은 전쟁의 다음 단계를 새해에 정하겠다고 했다.",
-     "t_en": "In a Dec 5 letter the US sought direct talks to avoid escalation, and Trump says he will decide on the next steps in the war in the new year.",
-     "s": [
-      23
-     ]
-    },
-    {
-     "t": "트럼프 대통령은 12월 22일 이란에 \"당장의 계획은 없다\"고 했다. 이튿날 경고 수위를 높였지만 공격을 예고하지는 않았다. 이스라엘의 새 총리 아이젠코트도 전임자와 달리 정권 교체를 군사 목표로 삼지 않는다.",
-     "t_en": "President Trump said on Dec 22 there was \"no immediate plan\" on Iran; his sharper warning the next day set out no plan either. Israel's new prime minister, Eisenkot, unlike his predecessor, does not make regime change a military goal.",
-     "s": [
-      9,
-      13
-     ]
-    },
-    {
-     "t": "아바스 아락치 이란 외무장관은 11월 30일, 미국이 이란의 요구를 받아들이면 이틀 안에 호르무즈 해협을 다시 열겠다는 제안이 아직 유효하다고 했다.",
-     "t_en": "Iranian Foreign Minister Abbas Araghchi said on Nov 30 that the offer to reopen Hormuz within two days if the US meets Iran's demands still stands.",
-     "s": [
-      4
-     ]
-    },
-    {
-     "t": "카타르 외교부는 협상 경로를 되살리려 애쓰고 있다고 했고, 파키스탄은 양쪽에 4월 양해각서 약속을 지키라고 촉구했다.",
-     "t_en": "Qatar's foreign ministry says it is trying to revive the negotiating channel, and Pakistan has urged both sides to honour their April commitments.",
-     "s": [
-      1
-     ]
-    },
-    {
-     "t": "10월 26일 튀르키예·사우디·파키스탄 고위 인사들이 새 전쟁을 막으려고 테헤란에 모였다. 미국과 이란은 공개적으로 위협을 주고받으면서도 중재국을 통해 전쟁을 끝낼 제안을 계속 교환해 왔다.",
-     "t_en": "Senior officials from Türkiye, Saudi Arabia and Pakistan met in Tehran on Oct 26 to avert a new war, and Washington and Tehran, while trading public threats, have kept exchanging proposals to end the war through mediators.",
+     "t": "트럼프 대통령은 걸프 에너지 시설이 공격받으면 이란의 에너지와 경제를 파괴하겠다고 경고했다. 이란도 잃을 것이 크다.",
+     "t_en": "Trump has warned that Iran's energy sector and economy would be destroyed if Gulf energy sites are hit, so Tehran has a lot to lose too.",
      "s": [
       5
-     ]
-    },
-    {
-     "t": "트럼프 대통령은 27일 이란과 간접 대화가 이어지고 있다고 했다.",
-     "t_en": "Trump said on Dec 27 that indirect talks with Iran were continuing.",
-     "s": [
-      21
      ]
     }
    ],
    "views": [
     {
-     "who": "국제위기그룹(International Crisis Group)",
-     "who_en": "International Crisis Group",
-     "kind": "월간 분쟁 추적 보고서의 11월 '분쟁 위험 경보'",
-     "kind_en": "Conflict Risk Alert for November, monthly conflict tracker",
-     "date": "2026-10-30",
-     "t": "외교 돌파구가 보이지 않고 이란의 해협 공격이 거세지는 만큼, 미국이 11월 3일 중간선거 뒤 이스라엘의 지원을 받아 이란을 다시 크게 공격하거나 기습을 두려워한 이란이 먼저 공격할 수 있다고 경고했다. 이란이 걸프 국가들을 폭격하는 일까지 포함해 전쟁이 다시 지역 전체로 번질 수 있다고 봤다.",
-     "t_en": "Warned that, with a breakthrough elusive and Iran's maritime attacks intensifying, the US might launch another major offensive with Israeli support after the Nov 3 midterms, or Tehran, fearing a surprise attack, might strike first; renewed conflict could again engulf the region, including Iranian bombardment of Gulf states.",
+     "who": "미국 에너지정보청(EIA)",
+     "who_en": "US Energy Information Administration (EIA)",
+     "kind": "정부 전망",
+     "kind_en": "Government forecast",
+     "date": "2026-12",
+     "t": "12월 전망에서 올해 브렌트유 현물 평균을 배럴당 85달러로 봤다. 공습이 재개되기 전의 숫자다.",
+     "t_en": "Its December outlook put the average Brent spot price for this year at $85 a barrel, a figure from before the strikes resumed.",
      "s": [
-      5
+      0
      ]
     },
     {
-     "who": "아니세 바시리 타브리지(채텀하우스 연구위원)",
-     "who_en": "Aniseh Bassiri Tabrizi (Chatham House)",
-     "kind": "연구기관 분석(알자지라 인용)",
-     "kind_en": "Think-tank analysis (via Al Jazeera)",
-     "date": "2026-11-13",
-     "t": "가까운 며칠 안에 대규모 공습은 없겠지만 \"앞으로 몇 주 안에\" 바뀔 수 있다고 봤다.",
-     "t_en": "Saw no large-scale strikes in the coming days, but said that could change within weeks.",
+     "who": "클리어뷰 에너지 파트너스",
+     "who_en": "ClearView Energy Partners",
+     "kind": "연구업체",
+     "kind_en": "Research firm",
+     "date": "2027-01-01",
+     "t": "호르무즈 해협의 유조선 통항이 느려지거나 멈출 수 있고, 홍해 우회로도 추가로 막힐 수 있다고 고객에게 경고했다.",
+     "t_en": "Warned clients that tanker traffic through Hormuz could slow or stop and that the Red Sea bypass could face further disruption.",
      "s": [
-      2
-     ]
-    },
-    {
-     "who": "국제위기그룹(International Crisis Group)",
-     "who_en": "International Crisis Group",
-     "kind": "조기경보 보고서(앞으로 3~6개월)",
-     "kind_en": "Early-warning report (next three to six months)",
-     "date": "2026-12-01",
-     "t": "트럼프 대통령이 중간선거에서 소속 정당이 진 뒤 추가 공격을 삼가고 외교를 앞세운다면 휴전으로 돌아갈 전망이 나아진다고 봤다. 그러나 외교 돌파구가 없으면 호르무즈 해협 통제권을 둘러싼 대치가 새 확전을 부를 수 있다고 했다.",
-     "t_en": "Said prospects for a return to a ceasefire will improve if Trump refrains from further strikes after his party's midterm defeat and prioritises diplomacy; but without a diplomatic breakthrough, continued confrontation over control of the Strait of Hormuz could trigger a new escalation.",
-     "s": [
-      7
-     ]
-    },
-    {
-     "who": "알람 살레(호주국립대 교수)",
-     "who_en": "Alam Saleh (Australian National University)",
-     "kind": "언론 인용(알자지라)",
-     "kind_en": "Quoted by Al Jazeera",
-     "date": "2026-12-25",
-     "t": "교착이 양쪽 모두에게 비싸기 때문에 2027년 2월 28일까지 같은 상황이 이어지면 놀라울 것이라며, 외교 돌파구가 열릴 가능성이 높다고 봤다.",
-     "t_en": "Said a continued stalemate is costly for both sides, that he would be surprised if the situation were unchanged by Feb 28, and that a diplomatic breakthrough is likely.",
-     "s": [
-      19
+      0
      ]
     }
    ],
    "signals": [
-    "미 중부사령부나 이스라엘군이 이란 영토 안 표적 공격을 발표하는지",
-    "카타르·파키스탄 중재로 미국과 이란 대표가 다시 마주 앉는 날짜가 잡히는지",
-    "이스라엘 새 정부 구성(시한 12월 6일, 연장 가능)이 끝나는지",
-    "호르무즈 통항 사건 수(영국 해사무역작전 UKMTO 집계)가 다시 늘어나는지"
+    "1월 4일 다시 열리는 원유시장에서 브렌트유가 100달러를 넘는지",
+    "걸프의 원유 터미널이 실제로 공격받는지",
+    "카타르 라스라판항이 다시 문을 여는지",
+    "미군이 호르무즈 해협의 상선 지원을 다시 시작하는지"
    ],
    "signals_en": [
-    "Whether US Central Command or the Israeli military announces strikes on targets inside Iran",
-    "Whether a date is set for US and Iranian envoys to meet again under Qatari or Pakistani mediation",
-    "Whether Israel's new government is formed (deadline Dec 6, extendable)",
-    "Whether incidents in Hormuz counted by UKMTO rise again"
+    "Whether Brent passes $100 when oil markets reopen on Jan 4",
+    "Whether a Gulf oil terminal is actually attacked",
+    "Whether Qatar's Ras Laffan port reopens",
+    "Whether the US military resumes support for merchant ships in Hormuz"
    ],
-   "korea": "한국은 원유와 LNG의 큰 몫을 걸프에서 들여온다. 공습이 재개되면 해협 통항이 더 줄고 운임·보험료가 올라 기름값과 전기·가스 요금에 시차를 두고 닿는다.",
-   "korea_en": "Korea buys a large share of its crude and LNG from the Gulf. Renewed strikes would cut transits further and raise freight and insurance costs, feeding into fuel, power and gas prices with a lag.",
+   "korea": "정부는 1월에 들어올 원유가 대부분 이미 중동 바다를 벗어났다고 밝혀 당장 모자라지는 않는다. 그래도 값은 바로 오를 수 있어, 1월 1일 끝낸 휘발유 최고가격제를 되살리는 방안을 검토하고 있다.",
+   "korea_en": "The government says most crude due in January has already left Middle Eastern waters, so there is no immediate shortage. But prices could rise at once, and it is considering reviving the petrol price cap it ended on Jan 1.",
    "resolve": {
-    "q": "2027년 2월 28일까지 미국이나 이스라엘이 이란 영토 안의 표적을 공습하는가?",
-    "q_en": "Will the US or Israel strike targets inside Iranian territory by Feb 28, 2027?",
-    "yes": "미국 정부·이스라엘 정부가 공습을 공식 발표하거나, 국제 통신사 두 곳 이상이 이란 영토 안 표적 공습을 확인해 보도하면 '일어남'. 바다 위 선박·무인정 공격은 세지 않는다.",
-    "yes_en": "Counts as 'happened' if the US or Israeli government announces a strike, or at least two international wire services confirm a strike on targets inside Iran. Attacks on ships or unmanned boats at sea do not count."
+    "q": "2027년 3월 31일까지 브렌트유 선물 종가가 한 번이라도 배럴당 110달러를 넘는가?",
+    "q_en": "Will Brent crude futures settle above $110 a barrel on any day by March 31, 2027?",
+    "yes": "런던 선물시장의 브렌트유 근월물 정산가가 하루라도 110달러를 넘었다고 통신사가 보도하면 '일어남'으로 친다. 장중에 잠깐 넘은 것과 현물 가격은 세지 않는다.",
+    "yes_en": "Counts as having happened if a news agency reports that the front-month Brent futures contract in London settled above $110 on any day. Intraday spikes and spot prices do not count."
    },
    "links": {
-    "story": "ir-us-strike-plan",
-    "ripple": "energy:hormuz",
-    "arms": "IR"
+    "story": "gulf-oil-terminal-ban-0102",
+    "ripple": "energy:crude",
+    "country": "IR"
    },
    "sources": [
     {
-     "tier": "press",
-     "outlet": "ABC News",
-     "date": "2026-10-22",
-     "title": "US and Israel drawing up plans to resume attacks on Iran post-election, sources say",
-     "titleKo": "미·이스라엘, 선거 뒤 대이란 공격 재개 계획 수립",
-     "url": "https://abcnews.com/Politics/us-israel-drawing-plans-resume-attacks-iran-post/story?id=137479897"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera(라이브)",
-     "date": "2026-12-01",
-     "title": "Iran war live: IRGC says two tankers struck by naval mines off Oman's coast",
-     "titleKo": "이란 전쟁 라이브: 혁명수비대 \"오만 앞바다 선박 2척 기뢰 피격\"",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-11-13",
-     "title": "Why is Trump saying 'no deal necessary' with Iran as he sidelines JD Vance?",
-     "titleKo": "트럼프는 왜 밴스를 제쳐 두고 \"이란과 합의 필요 없다\"고 말하나",
-     "url": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-11-14",
-     "title": "How does Iran view shift in US approach after JD Vance ordered away?",
-     "titleKo": "밴스가 이란 담당에서 밀려난 뒤 이란은 미국 접근법 변화를 어떻게 보나",
-     "url": "https://www.aljazeera.com/news/2026/11/14/how-does-iran-view-shift-in-us-approach-after-vance-ordered-away"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-11-30",
-     "title": "Iran's two-day proposal to open Strait of Hormuz on table, Araghchi says",
-     "titleKo": "이란, \"이틀 안에 호르무즈 재개방\" 제안 유효…아락치",
-     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
-    },
-    {
-     "tier": "research",
-     "outlet": "국제위기그룹(International Crisis Group)",
-     "date": "2026-10-30",
-     "title": "CrisisWatch: October Trends and November Alerts 2026",
-     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
-     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
-    },
-    {
-     "tier": "research",
-     "outlet": "국제위기그룹(International Crisis Group)",
-     "date": "2026-10",
-     "title": "CrisisWatch: September Trends and October Alerts 2026",
-     "titleKo": "크라이시스워치: 2026년 9월 동향과 10월 경보",
-     "url": "https://www.crisisgroup.org/crisiswatch/september-trends-and-october-alerts-2026"
-    },
-    {
-     "tier": "research",
-     "outlet": "국제위기그룹(International Crisis Group)",
-     "date": "2026-12-01",
-     "title": "On the Horizon: December 2026-May 2027",
-     "titleKo": "다가오는 위험: 2026년 12월~2027년 5월",
-     "url": "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027"
-    },
-    {
-     "tier": "research",
-     "outlet": "국제통화기금(IMF)",
-     "date": "2026-10-13",
-     "title": "Press Briefing Transcript: World Economic Outlook, Annual Meetings 2026",
-     "titleKo": "기자회견 녹취록: 세계경제전망, 2026년 연차총회",
-     "url": "https://www.imf.org/en/news/articles/2026/10/13/tr-101326-press-briefing-transcript-world-economic-outlook-annual-meetings-2026"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-12-23",
-     "title": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
-     "titleKo": "트럼프, 아이젠코트 만나 이란에 \"당장 계획 없다\"",
-     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-12-22",
-     "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-     "titleKo": "쿠웨이트, 혁명수비대가 미 패트리엇 기지를 타격했다고 주장한 뒤 이란 공격 규탄",
-     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-12-22",
-     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-     "titleKo": "이라크 남부 정체불명 드론 공격에 이라크인 1명·이란인 3명 사망: 무엇이 알려졌나",
-     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
-    },
-    {
-     "tier": "press",
-     "outlet": "The Express Tribune",
-     "date": "2026-12-24",
-     "title": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
-     "titleKo": "이란 \"호르무즈 인근서 유조선 4척 또 기뢰에 걸려 화재\"",
-     "url": "https://tribune.com.pk/story/2647201/iran-says-4-more-oil-tankers-caught-fire-after-striking-sea-mines-near-strait-of-hormuz"
-    },
-    {
-     "tier": "press",
-     "outlet": "Anadolu",
-     "date": "2026-12-24",
-     "title": "Morning Briefing: Dec. 24, 2026",
-     "titleKo": "아침 브리핑: 12월 24일",
-     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
-    },
-    {
-     "tier": "press",
-     "outlet": "Anadolu",
-     "date": "2026-12-23",
-     "title": "Qatar accuses Iran of attacking LNG tanker in Gulf",
-     "titleKo": "카타르, 이란이 걸프에서 LNG 운반선 공격했다고 비난",
-     "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-12-24",
-     "title": "Two Indian crew missing after tankers struck off Oman coast",
-     "titleKo": "오만 앞바다 유조선 피격 뒤 인도 선원 2명 실종",
-     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-12-24",
-     "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
-     "titleKo": "이라크 옛 카타이브 헤즈볼라 거점서 차량 폭발",
-     "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
-    },
-    {
-     "tier": "press",
-     "outlet": "Anadolu",
-     "date": "2026-12-25",
-     "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
-     "titleKo": "이라크 카타이브 헤즈볼라 \"24일 쿠웨이트 미군 기지 공격\"",
-     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
-    },
-    {
-     "tier": "press",
-     "outlet": "The Jerusalem Post",
-     "date": "2026-12-24",
-     "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
-     "titleKo": "이라크 공격에 5명 사망·쿠웨이트로 드론·오만 앞 유조선 피격",
-     "url": "https://jpost.com/middle-east/article-919326"
-    },
-    {
-     "tier": "press",
-     "outlet": "Al Jazeera",
-     "date": "2026-12-25",
-     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-     "titleKo": "트럼프가 다시 이란을 위협…2027년 전쟁의 앞날은",
-     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
-    },
-    {
-     "tier": "press",
-     "outlet": "타스통신",
-     "date": "2026-12-26",
-     "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
-     "titleKo": "아라그치 \"미국과 진지한 휴전 협상 없다\"",
-     "url": "https://tass.com/world/2241437"
-    },
-    {
-     "outlet": "Fox News",
-     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
-     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
-     "date": "2026-12-27",
-     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+     "outlet": "연합뉴스",
+     "title": "국제유가 재급등 우려…\"해운·인프라 장기차질 위험\"(종합)",
+     "titleKo": "국제유가 재급등 우려…\"해운·인프라 장기차질 위험\"(종합)",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102036051009",
      "tier": "press"
     },
     {
-     "outlet": "The Jerusalem Post",
-     "title": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says",
-     "titleKo": "이란 원자력청장 \"핵 활동 전보다 강하게 계속\"",
-     "date": "2026-12-27",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-919469",
+     "outlet": "연합뉴스",
+     "title": "이란 혁수대 \"페르시아만·오만해 유조선 접안 전면 금지\"",
+     "titleKo": "이란 혁수대 \"페르시아만·오만해 유조선 접안 전면 금지\"",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102047500079",
      "tier": "press"
     },
     {
-     "outlet": "Türkiye Today",
-     "title": "Vance, Bessent letter urged Iran to direct talks 'within days'",
-     "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
-     "date": "2026-12-28",
-     "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
+     "outlet": "연합뉴스",
+     "title": "이란 공격 예고에 오만·카타르 항구서 상선들 긴급 대피",
+     "titleKo": "이란 공격 예고에 오만·카타르 항구서 상선들 긴급 대피",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102065600009",
      "tier": "press"
     },
     {
-     "outlet": "ABC News",
-     "title": "Iran live updates: Trump defends Iran war at Cuba news conference",
-     "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
-     "date": "2026-12-28",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "outlet": "The National",
+     "title": "Iran says it will 'ban' oil tankers from docking at Arabian Gulf and Gulf of Oman terminals",
+     "titleKo": "이란, 걸프·오만만 터미널에 유조선 접안 금지 선언",
+     "date": "2027-01-02",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/iran-says-it-will-ban-oil-tankers-from-docking-at-arabian-gulf-and-gulf-of-oman-terminals/",
+     "tier": "press"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"(종합)",
+     "titleKo": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"(종합)",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102058252003",
      "tier": "press"
     },
     {
      "outlet": "Al Jazeera",
-     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-     "titleKo": "카타르 가스 운반선, 호르무즈 해협에서 정체불명 물체에 피격",
-     "date": "2026-12-29",
-     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+     "title": "US and Israel attack Iran again: What we know so far",
+     "titleKo": "미국·이스라엘의 이란 재공격, 지금까지 알려진 것",
+     "date": "2027-01-02",
+     "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
      "tier": "press"
     },
     {
-     "outlet": "Onmanorama(PTI)",
-     "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
-     "titleKo": "호르무즈 해협 상선 공격으로 인도 선원 사망",
-     "date": "2026-12-29",
-     "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html",
-     "tier": "press"
-    },
-    {
-     "outlet": "Iran International(악시오스 인용)",
-     "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes",
-     "titleKo": "트럼프가 이란 공격 저울질하는 가운데 밴스, 이스라엘 안보보좌관 만난다",
-     "date": "2026-12-29",
-     "url": "https://www.iranintl.com/en/202612290787",
-     "tier": "press"
-    },
-    {
-     "outlet": "Gulf News",
-     "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move",
-     "titleKo": "미국·이스라엘, 비공개 회담…트럼프는 다음 수 저울질",
-     "date": "2026-12-30",
-     "url": "https://gulfnews.com/world/mena/iran-war-us-israel-hold-closed-door-talks-as-trump-weighs-next-move-1.500800437",
-     "tier": "press"
-    },
-    {
-     "outlet": "예루살렘포스트",
-     "title": "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
-     "titleKo": "트럼프, 새 의회 앞두고 이란 고위급 회의 소집",
-     "date": "2026-12-30",
-     "url": "https://www.jpost.com/israel-news/defense-news/article-919873",
-     "tier": "press"
-    },
-    {
-     "outlet": "Iran International(라이브)",
-     "title": "Live - Trump convenes Iran meeting as Israel goes on alert for possible strikes",
-     "titleKo": "트럼프 이란 회의 소집, 이스라엘군은 공격 가능성에 경계",
-     "date": "2026-12-30",
-     "url": "https://www.iranintl.com/en/liveblog/202612267802",
-     "tier": "press"
-    },
-    {
-     "outlet": "예루살렘포스트",
-     "title": "Donald Trump weighs renewed military action against Iran amid White House divisions",
-     "titleKo": "트럼프, 백악관 안의 이견 속에 이란 군사행동 재개 저울질",
-     "date": "2026-12-31",
-     "url": "https://www.jpost.com/international/article-919889",
-     "tier": "press"
-    },
-    {
-     "outlet": "로이터(SRN News 게재)",
-     "title": "Iran says new US attack would threaten the whole region",
-     "titleKo": "이란 \"미국이 새로 공격하면 지역 전체가 위험\"",
-     "date": "2026-12-31",
-     "url": "https://srnnews.com/iran-says-new-us-attack-would-threaten-the-whole-region/",
-     "tier": "press"
-    },
-    {
-     "outlet": "Al Jazeera",
-     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-     "titleKo": "트럼프의 이란 공격 검토 보도에 유가 급등",
-     "date": "2026-12-31",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
-     "tier": "press"
-    },
-    {
-     "outlet": "예루살렘포스트",
-     "title": "Gadi Eisenkot convenes security cabinet as Donald Trump considers striking Iran",
-     "titleKo": "아이젠코트, 트럼프의 이란 공격 검토에 안보내각 소집",
-     "date": "2026-12-31",
-     "url": "https://www.jpost.com/israel-news/defense-news/article-919912",
-     "tier": "press"
-    },
-    {
-     "outlet": "Iran International",
-     "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
-     "titleKo": "트럼프, 이란 공격 재개 저울질…이스라엘군은 최고 경계",
-     "date": "2026-12-31",
-     "url": "https://www.iranintl.com/en/202612311624",
-     "tier": "press"
-    },
-    {
-     "tier": "press",
-     "outlet": "The Jerusalem Post",
-     "date": "2026-12-31",
-     "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait",
-     "titleKo": "트럼프, 이란 공격 \"며칠 안에 결정\"",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-920000"
-    },
-    {
-     "outlet": "로이터(코리아타임스 게재)",
-     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-     "titleKo": "트럼프, 이란 공격 \"임박한 것 없다\"…이란은 역내 회담 추진",
-     "date": "2027-01-01",
-     "url": "https://www.koreatimes.co.kr/world/20270101/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks",
-     "tier": "press"
-    },
-    {
-     "outlet": "TRT World",
-     "title": "Iran to host six-nation foreign ministers' meeting on regional security",
-     "titleKo": "이란, 지역 안보 논의할 6개국 외무장관 회의 개최",
-     "date": "2027-01-01",
-     "url": "https://www.trtworld.com/article/877e840ca715",
-     "tier": "press"
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "title": "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions",
-     "titleKo": "미 중부사령부 \"오늘 밤 이란에서 미국의 공격은 없다\"",
-     "date": "2027-01-01",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
-     "tier": "press"
-    },
-    {
-     "outlet": "The Jerusalem Post",
-     "title": "Donald Trump to renew strikes on Iran with backing from Marco Rubio, Miller",
-     "titleKo": "트럼프, 루비오·밀러 지지 속 이란 공격 재개하기로",
-     "date": "2027-01-01",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-920066",
-     "tier": "press"
-    },
-    {
-     "outlet": "The Guardian",
-     "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-     "titleKo": "미국의 공격 재개 검토 보도 속 이란 둘러싼 외교 분주",
-     "date": "2027-01-01",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-     "tier": "press"
-    },
-    {
-     "outlet": "Gulf News",
-     "title": "Middle East war: Iran prepares for regional talks as Trump weighs fresh military strikes",
-     "titleKo": "중동 전쟁: 트럼프 새 공격 저울질 속 이란은 역내 회담 준비",
-     "date": "2027-01-01",
-     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
-     "tier": "press"
-    },
-    {
-     "outlet": "Israel National News",
-     "title": "Trump expected to authorize aggressive new airstrikes on Iran, sources say",
-     "titleKo": "트럼프, 이란에 공격적인 새 공습 승인할 듯",
-     "date": "2027-01-01",
-     "url": "https://www.israelnationalnews.com/news/440222",
+     "outlet": "연합뉴스",
+     "title": "\"美, 호르무즈 통항 지원 중단…선박 안전 보장못해\"",
+     "titleKo": "\"美, 호르무즈 통항 지원 중단…선박 안전 보장못해\"",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102061400009",
      "tier": "press"
     }
-   ],
-   "trail": [
-    [
-     "2027-01-02",
-     3,
-     4,
-     "대통령이 공격 재개를 결정했다는 보도가 나오고 영국이 외교관을 모두 철수시켜, 두 달 안에 공습이 있을 가능성이 커졌다.",
-     "A report that the president has decided to resume strikes, and Britain's withdrawal of all its diplomats, raise the chance of a strike within two months."
-    ]
    ]
   },
   {
@@ -3290,6 +2824,681 @@
     "sources": [
      21,
      22
+    ]
+   }
+  },
+  {
+   "id": "ir-strike-resume",
+   "cat": "war",
+   "region": "중동",
+   "codes": [
+    "IR",
+    "US",
+    "IL"
+   ],
+   "added": "2026-12-02",
+   "asOf": "2027-01-02",
+   "until": "2027-02-28",
+   "title": "미국·이스라엘이 이란 본토 공습을 다시 시작한다",
+   "title_en": "The US or Israel resumes air strikes on Iranian territory",
+   "hook": "뉴욕포스트는 트럼프 대통령이 이란 공격 재개를 결정했다고 보도했다. 백악관은 확인하지 않았고, 영국은 이란에서 외교관을 모두 철수시켰다.",
+   "hook_en": "The New York Post reports that Trump has decided to resume strikes on Iran. The White House has not confirmed it, and Britain has pulled all its diplomats out of Iran.",
+   "like": 4,
+   "likeWhy": "대통령이 공격 재개를 결정했다는 보도가 나왔고, 영국은 2월 개전 하루 전과 같은 조치로 외교관을 모두 뺐으며, 이스라엘군은 높은 경계 태세에 들어갔다. 7월 합의가 깨진 뒤 여섯 달 동안 큰 교전이 이미 두 번 있었던 점까지 더해, 두 달 안에 공습이 있을 가능성을 5번에 4번 정도로 봤다. 다만 보도는 익명의 소식통에 기댔고 트럼프는 10월부터 공격을 여러 번 예고했다가 미뤘다. 3일 테헤란에서 열리는 외무장관 회의와 새 의회의 반대도 공격을 늦출 수 있어 확실하다고 보지는 않는다.",
+   "likeWhy_en": "A report says the president has decided to resume strikes; Britain has withdrawn all its diplomats, the same step it took the day before the war began in February; and the Israeli military is on high alert. Adding the two major exchanges in the six months since the memorandum collapsed in July, we put the chance of a strike within two months at about four in five. But the report rests on unnamed sources, and Trump has announced and postponed strikes several times since October. The Jan 3 meeting of foreign ministers in Tehran and opposition in the new Congress could also delay action, so this is not a certainty.",
+   "impact": 3,
+   "impactWhy": "호르무즈 해협이 더 오래 막히고 걸프 산유 시설이 보복 표적이 되면 유가와 LNG 값이 다시 뛴다. 국제통화기금(IMF)은 10월 전망에서 원자재 값이 여섯 달쯤 더 높게 이어지는 경우를 따로 계산했는데, 이때 가격은 기본 전망보다 2026년 17%, 2027년 40% 높고 선진국과 신흥국의 성장률이 함께 낮아진다.",
+   "impactWhy_en": "A longer closure of Hormuz and retaliation against Gulf oil facilities would send oil and LNG prices up again. In its October outlook the IMF modelled commodity prices staying high for roughly six more months: prices would be 17% above the baseline in 2026 and 40% above it in 2027, with growth lower in both advanced and emerging economies.",
+   "now": "2월 28일 미국과 이스라엘의 공습으로 시작된 전쟁은 6월 양해각서가 7월에 깨진 뒤 미국의 이란 항구 봉쇄와 이란의 해협 통제로 이어지고 있다. 12월 들어 충돌은 이웃 나라로 번졌다. 21일 이라크 남부에서 드론 공격으로 이란인 3명이 숨졌고, 악시오스는 미국이 한 공격이라고 보도했다. 친이란 무장단체 카타이브 헤즈볼라는 보복으로 24일 쿠웨이트의 미군 기지를 공격했다고 밝혔다. 트럼프 대통령은 22일 \"당장의 계획은 없다\"고 했다가, 28일에는 이란이 \"마지막 시기\"에 있다며 픽액스산을 공격할 수 있는 곳으로 꼽았다. 미국이 5일 자 서한으로 요구한 직접 대화에 이란은 답하지 않았다. 30일 저녁에는 마러라고에서 안보팀과 며칠 안에 대규모 공격을 재개할지 논의했지만 결정은 발표되지 않았다. 정부 안에서는 방어 공격만 하자는 쪽과 대규모 작전으로 돌아가자는 쪽이 갈린다. 31일 아라그치 이란 외무장관은 군이 \"장전을 마치고 대기\"한다고 했고, 이스라엘은 안보내각을 소집했다. 이란군은 호르무즈 해협에서 이틀 밤 사이 13척이 기뢰에 걸렸다고 주장했다. 바다 위의 공격은 판정에 넣지 않는다. 같은 날 밤 트럼프는 \"임박한 것은 없다\"면서도 공격하더라도 미리 말하지 않겠다고 했다. 1월 1일 뉴욕포스트는 그가 군사작전 재개를 결정했다고 익명의 소식통 2명을 인용해 보도했고, 백악관은 확인하지 않았다. 트럼프는 같은 날 안보팀 회의를 다시 열 예정이었다. 영국은 이란에서 외교부 직원을 모두 철수시켰다. 이란은 전례 없는 대응을 경고했고, 3일에는 5개국 외무장관과 테헤란에서 만난다.",
+   "now_en": "The war that began with US and Israeli strikes on Feb 28 has, since the June memorandum collapsed in July, taken the form of a US blockade of Iranian ports and Iranian control of the strait. In December the clashes spread to neighbouring countries. On Dec 21 a drone attack in southern Iraq killed three Iranians; Axios reported that the US carried it out. The pro-Iran armed group Kataib Hezbollah said it hit a US base in Kuwait on Dec 24 in retaliation. Trump said on Dec 22 there was \"no immediate plan\", but on Dec 28 said Iran is \"in its final period\" and named Pickaxe Mountain as a possible target. Iran has not answered a Dec 5 US letter asking for direct talks. On the evening of Dec 30 he and his security team discussed at Mar-a-Lago whether to resume major strikes within days, but no decision was announced. The administration is split between those who want only defensive strikes and those who want to return to major combat operations. On Dec 31 Foreign Minister Araghchi said Iran's forces are \"loaded and locked\", and Israel called a security cabinet meeting. Iran's army claimed 13 ships struck mines near the Strait of Hormuz over two nights. Attacks at sea do not count toward the ruling. That evening Trump said \"nothing imminent\" was planned but that he would not say in advance if he were going to strike. On Jan 1 the New York Post reported, citing two unnamed sources, that he had decided to resume military operations; the White House has not confirmed it. He was due to convene his security team again that day. Britain withdrew all Foreign Office staff from Iran. Iran warned of an unprecedented response and is to host five foreign ministers in Tehran on Jan 3.",
+   "drivers": [
+    {
+     "t": "1월 1일 뉴욕포스트는 트럼프 대통령이 공격 재개를 결정했고 루비오 국무장관과 밀러 비서실장이 이를 지지한다고 보도했다. 같은 날 영국은 이란에서 외교관을 모두 철수시켰다.",
+     "t_en": "On Jan 1 the New York Post reported that Trump had decided to resume strikes, with the backing of Secretary of State Rubio and chief of staff Miller. Britain withdrew all its diplomats from Iran the same day.",
+     "s": [
+      40,
+      43,
+      41
+     ]
+    },
+    {
+     "t": "30일 회의를 아는 소식통은 트럼프 대통령이 군사행동 재개를 \"진지하게 고려\"하고 있다고 했다. 미국 중부사령부는 호르무즈 해협 근처 공격을 허가해 달라고 요구하고 있다고 보도됐다.",
+     "t_en": "A source familiar with the Dec 30 meeting said Trump is \"seriously considering\" resuming military action. US Central Command is reported to be pressing for approval to strike near the Strait of Hormuz.",
+     "s": [
+      31,
+      34
+     ]
+    },
+    {
+     "t": "30일 트럼프 대통령이 며칠 안에 대규모 공격을 재개할지 놓고 안보팀을 불러 모았다고 보도됐다. 이스라엘 육군라디오는 미국 중부사령부와 함께 짠 공동 공격 계획이 있고 이스라엘군이 경계 중이라고 전했다.",
+     "t_en": "On Dec 30 Trump was reported to have convened his security team as he weighed resuming major strikes within days. Israel's Army Radio said joint plans had been drawn up with US Central Command and the Israeli military was on alert.",
+     "s": [
+      29,
+      30
+     ]
+    },
+    {
+     "t": "29일 밴스 부통령과 알론 이스라엘 국가안보보좌관이 군·정보 관계자와 함께 3시간 동안 이란 전쟁의 다음 단계를 논의했다. 미국 당국자는 새 정부와 늘 하는 조율이라고 했다.",
+     "t_en": "On Dec 29 Vice President Vance and Israeli national security adviser Nitzan Alon, joined by military and intelligence officials, spent three hours on the next stage of the Iran war. A US official called it routine coordination with Israel's new government.",
+     "s": [
+      28
+     ]
+    },
+    {
+     "t": "트럼프 대통령이 앞으로 몇 주 안에 이란에 대한 대규모 군사작전을 재개하는 방안을 아직 검토하고 있다고 악시오스가 29일 미국 소식통 2명을 인용해 보도했다.",
+     "t_en": "Axios reported on Dec 29, citing two US sources, that Trump is still considering resuming large-scale military operations against Iran in the coming weeks.",
+     "s": [
+      27
+     ]
+    },
+    {
+     "t": "트럼프 대통령은 쿠바를 공습한 28일 이란도 더 공격할 수 있다며 픽액스산을 구체적인 표적으로 꼽았다.",
+     "t_en": "On Dec 28, the day of the Cuba strike, Trump said he was open to hitting Iran again and named Pickaxe Mountain as a specific target.",
+     "s": [
+      24
+     ]
+    },
+    {
+     "t": "이란은 27일 핵 활동의 속도도 규모도 줄지 않았고 사찰도 받지 않겠다고 했다. 트럼프 대통령은 \"조심하는 게 좋을 것\"이라고 했다.",
+     "t_en": "Iran said on Dec 27 that its nuclear work has not slowed and that it will not accept inspections for now. Trump replied: \"They better be careful.\"",
+     "s": [
+      21,
+      22
+     ]
+    },
+    {
+     "t": "아라그치 외무장관은 26일 공개된 인터뷰에서 미국과 진지한 휴전 협상이 없고 미국 중간선거 뒤에도 진지한 움직임을 보지 못했다고 했다.",
+     "t_en": "In an interview published on Dec 26 Foreign Minister Araghchi said there were no serious ceasefire negotiations and that Tehran had seen no serious moves from Washington since the US midterms.",
+     "s": [
+      20
+     ]
+    },
+    {
+     "t": "미국 당국자는 12월 21일 이라크에서 쿠드스군 지휘관들을 숨지게 한 공격을 미국이 했다고 확인했고, 카타이브 헤즈볼라는 24일 쿠웨이트의 미군 기지를 공격했다고 스스로 밝혔다. 보복이 보복을 부르는 흐름이 뚜렷해졌다.",
+     "t_en": "A US official confirmed that Washington carried out the Dec 21 strike in Iraq that killed Quds Force commanders, and Kataib Hezbollah has claimed a Dec 24 attack on a US base in Kuwait. A cycle of retaliation is taking shape.",
+     "s": [
+      17,
+      18
+     ]
+    },
+    {
+     "t": "12월 21일 이라크 드론 공격에 이란이 \"고통스러운 보복\"을 다짐했고, 22일 혁명수비대가 쿠웨이트의 미군 시설을 공격했다고 주장했다. 충돌이 바다를 벗어나 미군 기지로 번지고 있다.",
+     "t_en": "Iran vowed \"painful revenge\" for the Dec 21 drone attack in Iraq, and on Dec 22 the Revolutionary Guards claimed to have hit US facilities in Kuwait. The clashes are moving beyond the sea to US bases.",
+     "s": [
+      10,
+      11
+     ]
+    },
+    {
+     "t": "카타르는 12월 23일 이란이 LNG 운반선 알샤말호를 공격했다고 규탄하며 \"모든 필요한 조치\"를 할 권리가 있다고 했다. 공격이 에너지 수출국의 배로 번지면 미국이 군사 대응에 나설 명분이 커진다.",
+     "t_en": "On Dec 23 Qatar condemned what it said was an Iranian attack on the LNG carrier Al Shamal and reserved the right to take “all necessary measures”. Attacks on energy exporters' ships strengthen the case for a US military response.",
+     "s": [
+      14,
+      12
+     ]
+    },
+    {
+     "t": "국제위기그룹은 이란이 10월에 호르무즈 해협 안팎에서 공격한 배가 2월 개전 뒤 어느 달보다 많았다고 집계했다. 늘어나는 원유 수송을 막고 유가를 올려 미국의 새 공격을 억제하려는 계산이라고 봤다.",
+     "t_en": "The International Crisis Group counts more Iranian attacks on ships in or around Hormuz in October than in any month since the war began in February, reading it as a bid to counter rising oil shipments and deter another US campaign through higher energy prices.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "t": "ABC뉴스는 10월 22일 소식통을 인용해 미국과 이스라엘이 미국 중간선거 뒤 이란 공격을 재개할 계획을 짜고 있다고 보도했다.",
+     "t_en": "ABC News reported on Oct 22, citing sources, that the US and Israel were drawing up plans to resume attacks on Iran after the US midterms.",
+     "s": [
+      0
+     ]
+    },
+    {
+     "t": "트럼프 대통령은 12월 1일 이란과의 합의를 찾지 않는다고 했고, 이란 지도부가 바뀌어도 \"괜찮다\"고 했다.",
+     "t_en": "On Dec 1 Trump said he was not seeking a deal with Iran and that a change of Iranian leadership would be fine with him.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "t": "테헤란대 나세르 하디안 교수는 봉쇄가 조여지면 이란이 미 군함·선박·기지를 공격할 수 있어 전쟁 가능성이 커진다고 봤다.",
+     "t_en": "Nasser Hadian of the University of Tehran said a tighter blockade could push Iran to hit US warships, vessels or bases, raising the odds of war.",
+     "s": [
+      3
+     ]
+    }
+   ],
+   "brakes": [
+    {
+     "t": "31일 밤 트럼프 대통령은 이란 공격이 임박하지 않았다고 했고, 뉴욕포스트도 그가 위협한 뒤 방향을 바꾼 일이 많다고 짚었다. 3일에는 사우디·튀르키예·카타르 등 5개국 외무장관이 테헤란에서 이란과 만난다.",
+     "t_en": "On the evening of Dec 31 Trump said no strike on Iran was imminent, and the New York Post itself noted that he has often changed course after making threats. On Jan 3 five foreign ministers, including those of Saudi Arabia, Türkiye and Qatar, meet Iran's in Tehran.",
+     "s": [
+      37,
+      38,
+      42,
+      43
+     ]
+    },
+    {
+     "t": "정부 안에서도 폭격이 이란을 협상장으로 데려올지 의심하는 사람이 있고, 베선트 재무장관은 기름값과 물가가 오를까 걱정한다. 트럼프 대통령은 최근 몇 달 사이 여러 번 마지막 순간에 공격을 취소했다.",
+     "t_en": "Some officials doubt that bombing would bring Iran back to talks, and Treasury Secretary Bessent worries about energy prices and inflation. Trump has called off strikes at the last minute several times in recent months.",
+     "s": [
+      35,
+      31
+     ]
+    },
+    {
+     "t": "미국 당국자는 대통령이 아직 결정하지 않았다고 했다. 1월 3일부터 민주당이 상·하원을 이끌며 이란 전쟁을 끝내는 일을 우선 과제로 삼겠다고 해, 의회의 견제가 세질 수 있다.",
+     "t_en": "A US official said the president has not made a decision. Democrats take over both chambers of Congress on Jan 3 and have made ending the Iran war a priority, so pressure from lawmakers may grow.",
+     "s": [
+      30,
+      29
+     ]
+    },
+    {
+     "t": "미국은 5일 자 서한에서 확전을 피하자며 직접 대화를 요구했다. 트럼프 대통령은 전쟁의 다음 단계를 새해에 정하겠다고 했다.",
+     "t_en": "In a Dec 5 letter the US sought direct talks to avoid escalation, and Trump says he will decide on the next steps in the war in the new year.",
+     "s": [
+      23
+     ]
+    },
+    {
+     "t": "트럼프 대통령은 12월 22일 이란에 \"당장의 계획은 없다\"고 했다. 이튿날 경고 수위를 높였지만 공격을 예고하지는 않았다. 이스라엘의 새 총리 아이젠코트도 전임자와 달리 정권 교체를 군사 목표로 삼지 않는다.",
+     "t_en": "President Trump said on Dec 22 there was \"no immediate plan\" on Iran; his sharper warning the next day set out no plan either. Israel's new prime minister, Eisenkot, unlike his predecessor, does not make regime change a military goal.",
+     "s": [
+      9,
+      13
+     ]
+    },
+    {
+     "t": "아바스 아락치 이란 외무장관은 11월 30일, 미국이 이란의 요구를 받아들이면 이틀 안에 호르무즈 해협을 다시 열겠다는 제안이 아직 유효하다고 했다.",
+     "t_en": "Iranian Foreign Minister Abbas Araghchi said on Nov 30 that the offer to reopen Hormuz within two days if the US meets Iran's demands still stands.",
+     "s": [
+      4
+     ]
+    },
+    {
+     "t": "카타르 외교부는 협상 경로를 되살리려 애쓰고 있다고 했고, 파키스탄은 양쪽에 4월 양해각서 약속을 지키라고 촉구했다.",
+     "t_en": "Qatar's foreign ministry says it is trying to revive the negotiating channel, and Pakistan has urged both sides to honour their April commitments.",
+     "s": [
+      1
+     ]
+    },
+    {
+     "t": "10월 26일 튀르키예·사우디·파키스탄 고위 인사들이 새 전쟁을 막으려고 테헤란에 모였다. 미국과 이란은 공개적으로 위협을 주고받으면서도 중재국을 통해 전쟁을 끝낼 제안을 계속 교환해 왔다.",
+     "t_en": "Senior officials from Türkiye, Saudi Arabia and Pakistan met in Tehran on Oct 26 to avert a new war, and Washington and Tehran, while trading public threats, have kept exchanging proposals to end the war through mediators.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "t": "트럼프 대통령은 27일 이란과 간접 대화가 이어지고 있다고 했다.",
+     "t_en": "Trump said on Dec 27 that indirect talks with Iran were continuing.",
+     "s": [
+      21
+     ]
+    }
+   ],
+   "views": [
+    {
+     "who": "국제위기그룹(International Crisis Group)",
+     "who_en": "International Crisis Group",
+     "kind": "월간 분쟁 추적 보고서의 11월 '분쟁 위험 경보'",
+     "kind_en": "Conflict Risk Alert for November, monthly conflict tracker",
+     "date": "2026-10-30",
+     "t": "외교 돌파구가 보이지 않고 이란의 해협 공격이 거세지는 만큼, 미국이 11월 3일 중간선거 뒤 이스라엘의 지원을 받아 이란을 다시 크게 공격하거나 기습을 두려워한 이란이 먼저 공격할 수 있다고 경고했다. 이란이 걸프 국가들을 폭격하는 일까지 포함해 전쟁이 다시 지역 전체로 번질 수 있다고 봤다.",
+     "t_en": "Warned that, with a breakthrough elusive and Iran's maritime attacks intensifying, the US might launch another major offensive with Israeli support after the Nov 3 midterms, or Tehran, fearing a surprise attack, might strike first; renewed conflict could again engulf the region, including Iranian bombardment of Gulf states.",
+     "s": [
+      5
+     ]
+    },
+    {
+     "who": "아니세 바시리 타브리지(채텀하우스 연구위원)",
+     "who_en": "Aniseh Bassiri Tabrizi (Chatham House)",
+     "kind": "연구기관 분석(알자지라 인용)",
+     "kind_en": "Think-tank analysis (via Al Jazeera)",
+     "date": "2026-11-13",
+     "t": "가까운 며칠 안에 대규모 공습은 없겠지만 \"앞으로 몇 주 안에\" 바뀔 수 있다고 봤다.",
+     "t_en": "Saw no large-scale strikes in the coming days, but said that could change within weeks.",
+     "s": [
+      2
+     ]
+    },
+    {
+     "who": "국제위기그룹(International Crisis Group)",
+     "who_en": "International Crisis Group",
+     "kind": "조기경보 보고서(앞으로 3~6개월)",
+     "kind_en": "Early-warning report (next three to six months)",
+     "date": "2026-12-01",
+     "t": "트럼프 대통령이 중간선거에서 소속 정당이 진 뒤 추가 공격을 삼가고 외교를 앞세운다면 휴전으로 돌아갈 전망이 나아진다고 봤다. 그러나 외교 돌파구가 없으면 호르무즈 해협 통제권을 둘러싼 대치가 새 확전을 부를 수 있다고 했다.",
+     "t_en": "Said prospects for a return to a ceasefire will improve if Trump refrains from further strikes after his party's midterm defeat and prioritises diplomacy; but without a diplomatic breakthrough, continued confrontation over control of the Strait of Hormuz could trigger a new escalation.",
+     "s": [
+      7
+     ]
+    },
+    {
+     "who": "알람 살레(호주국립대 교수)",
+     "who_en": "Alam Saleh (Australian National University)",
+     "kind": "언론 인용(알자지라)",
+     "kind_en": "Quoted by Al Jazeera",
+     "date": "2026-12-25",
+     "t": "교착이 양쪽 모두에게 비싸기 때문에 2027년 2월 28일까지 같은 상황이 이어지면 놀라울 것이라며, 외교 돌파구가 열릴 가능성이 높다고 봤다.",
+     "t_en": "Said a continued stalemate is costly for both sides, that he would be surprised if the situation were unchanged by Feb 28, and that a diplomatic breakthrough is likely.",
+     "s": [
+      19
+     ]
+    }
+   ],
+   "signals": [
+    "미 중부사령부나 이스라엘군이 이란 영토 안 표적 공격을 발표하는지",
+    "카타르·파키스탄 중재로 미국과 이란 대표가 다시 마주 앉는 날짜가 잡히는지",
+    "이스라엘 새 정부 구성(시한 12월 6일, 연장 가능)이 끝나는지",
+    "호르무즈 통항 사건 수(영국 해사무역작전 UKMTO 집계)가 다시 늘어나는지"
+   ],
+   "signals_en": [
+    "Whether US Central Command or the Israeli military announces strikes on targets inside Iran",
+    "Whether a date is set for US and Iranian envoys to meet again under Qatari or Pakistani mediation",
+    "Whether Israel's new government is formed (deadline Dec 6, extendable)",
+    "Whether incidents in Hormuz counted by UKMTO rise again"
+   ],
+   "korea": "한국은 원유와 LNG의 큰 몫을 걸프에서 들여온다. 공습이 재개되면 해협 통항이 더 줄고 운임·보험료가 올라 기름값과 전기·가스 요금에 시차를 두고 닿는다.",
+   "korea_en": "Korea buys a large share of its crude and LNG from the Gulf. Renewed strikes would cut transits further and raise freight and insurance costs, feeding into fuel, power and gas prices with a lag.",
+   "resolve": {
+    "q": "2027년 2월 28일까지 미국이나 이스라엘이 이란 영토 안의 표적을 공습하는가?",
+    "q_en": "Will the US or Israel strike targets inside Iranian territory by Feb 28, 2027?",
+    "yes": "미국 정부·이스라엘 정부가 공습을 공식 발표하거나, 국제 통신사 두 곳 이상이 이란 영토 안 표적 공습을 확인해 보도하면 '일어남'. 바다 위 선박·무인정 공격은 세지 않는다.",
+    "yes_en": "Counts as 'happened' if the US or Israeli government announces a strike, or at least two international wire services confirm a strike on targets inside Iran. Attacks on ships or unmanned boats at sea do not count."
+   },
+   "links": {
+    "story": "ir-us-strike-plan",
+    "ripple": "energy:hormuz",
+    "arms": "IR"
+   },
+   "sources": [
+    {
+     "tier": "press",
+     "outlet": "ABC News",
+     "date": "2026-10-22",
+     "title": "US and Israel drawing up plans to resume attacks on Iran post-election, sources say",
+     "titleKo": "미·이스라엘, 선거 뒤 대이란 공격 재개 계획 수립",
+     "url": "https://abcnews.com/Politics/us-israel-drawing-plans-resume-attacks-iran-post/story?id=137479897"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera(라이브)",
+     "date": "2026-12-01",
+     "title": "Iran war live: IRGC says two tankers struck by naval mines off Oman's coast",
+     "titleKo": "이란 전쟁 라이브: 혁명수비대 \"오만 앞바다 선박 2척 기뢰 피격\"",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-11-13",
+     "title": "Why is Trump saying 'no deal necessary' with Iran as he sidelines JD Vance?",
+     "titleKo": "트럼프는 왜 밴스를 제쳐 두고 \"이란과 합의 필요 없다\"고 말하나",
+     "url": "https://www.aljazeera.com/features/2026/11/13/why-is-trump-saying-no-deal-necessary-with-iran-as-he-sidelines-jd-vance"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-11-14",
+     "title": "How does Iran view shift in US approach after JD Vance ordered away?",
+     "titleKo": "밴스가 이란 담당에서 밀려난 뒤 이란은 미국 접근법 변화를 어떻게 보나",
+     "url": "https://www.aljazeera.com/news/2026/11/14/how-does-iran-view-shift-in-us-approach-after-vance-ordered-away"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-11-30",
+     "title": "Iran's two-day proposal to open Strait of Hormuz on table, Araghchi says",
+     "titleKo": "이란, \"이틀 안에 호르무즈 재개방\" 제안 유효…아락치",
+     "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10-30",
+     "title": "CrisisWatch: October Trends and November Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 10월 동향과 11월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/october-trends-and-november-alerts-2026"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-10",
+     "title": "CrisisWatch: September Trends and October Alerts 2026",
+     "titleKo": "크라이시스워치: 2026년 9월 동향과 10월 경보",
+     "url": "https://www.crisisgroup.org/crisiswatch/september-trends-and-october-alerts-2026"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제위기그룹(International Crisis Group)",
+     "date": "2026-12-01",
+     "title": "On the Horizon: December 2026-May 2027",
+     "titleKo": "다가오는 위험: 2026년 12월~2027년 5월",
+     "url": "https://www.crisisgroup.org/oth/afghanistan-egypt-western-sahara/horizon-december-2026-may-2027"
+    },
+    {
+     "tier": "research",
+     "outlet": "국제통화기금(IMF)",
+     "date": "2026-10-13",
+     "title": "Press Briefing Transcript: World Economic Outlook, Annual Meetings 2026",
+     "titleKo": "기자회견 녹취록: 세계경제전망, 2026년 연차총회",
+     "url": "https://www.imf.org/en/news/articles/2026/10/13/tr-101326-press-briefing-transcript-world-economic-outlook-annual-meetings-2026"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-23",
+     "title": "Trump meets Israel's Eisenkot, says he has 'no immediate plan' on Iran",
+     "titleKo": "트럼프, 아이젠코트 만나 이란에 \"당장 계획 없다\"",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-22",
+     "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+     "titleKo": "쿠웨이트, 혁명수비대가 미 패트리엇 기지를 타격했다고 주장한 뒤 이란 공격 규탄",
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-22",
+     "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+     "titleKo": "이라크 남부 정체불명 드론 공격에 이라크인 1명·이란인 3명 사망: 무엇이 알려졌나",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+    },
+    {
+     "tier": "press",
+     "outlet": "The Express Tribune",
+     "date": "2026-12-24",
+     "title": "Iran says 4 more oil tankers caught fire after striking sea mines near Strait of Hormuz",
+     "titleKo": "이란 \"호르무즈 인근서 유조선 4척 또 기뢰에 걸려 화재\"",
+     "url": "https://tribune.com.pk/story/2647201/iran-says-4-more-oil-tankers-caught-fire-after-striking-sea-mines-near-strait-of-hormuz"
+    },
+    {
+     "tier": "press",
+     "outlet": "Anadolu",
+     "date": "2026-12-24",
+     "title": "Morning Briefing: Dec. 24, 2026",
+     "titleKo": "아침 브리핑: 12월 24일",
+     "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-24-2026/4169327"
+    },
+    {
+     "tier": "press",
+     "outlet": "Anadolu",
+     "date": "2026-12-23",
+     "title": "Qatar accuses Iran of attacking LNG tanker in Gulf",
+     "titleKo": "카타르, 이란이 걸프에서 LNG 운반선 공격했다고 비난",
+     "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-24",
+     "title": "Two Indian crew missing after tankers struck off Oman coast",
+     "titleKo": "오만 앞바다 유조선 피격 뒤 인도 선원 2명 실종",
+     "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-24",
+     "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+     "titleKo": "이라크 옛 카타이브 헤즈볼라 거점서 차량 폭발",
+     "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+    },
+    {
+     "tier": "press",
+     "outlet": "Anadolu",
+     "date": "2026-12-25",
+     "title": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
+     "titleKo": "이라크 카타이브 헤즈볼라 \"24일 쿠웨이트 미군 기지 공격\"",
+     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+    },
+    {
+     "tier": "press",
+     "outlet": "The Jerusalem Post",
+     "date": "2026-12-24",
+     "title": "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
+     "titleKo": "이라크 공격에 5명 사망·쿠웨이트로 드론·오만 앞 유조선 피격",
+     "url": "https://jpost.com/middle-east/article-919326"
+    },
+    {
+     "tier": "press",
+     "outlet": "Al Jazeera",
+     "date": "2026-12-25",
+     "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+     "titleKo": "트럼프가 다시 이란을 위협…2027년 전쟁의 앞날은",
+     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+    },
+    {
+     "tier": "press",
+     "outlet": "타스통신",
+     "date": "2026-12-26",
+     "title": "No serious US-Iran ceasefire talks currently under way — top Iranian diplomat",
+     "titleKo": "아라그치 \"미국과 진지한 휴전 협상 없다\"",
+     "url": "https://tass.com/world/2241437"
+    },
+    {
+     "outlet": "Fox News",
+     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+     "titleKo": "트럼프 \"쿠바 해방시킬 기회\"…이란엔 \"매우 위험한 영역에 들어서\"",
+     "date": "2026-12-27",
+     "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Iran to continue nuclear activities 'stronger than before,' nuclear chief says",
+     "titleKo": "이란 원자력청장 \"핵 활동 전보다 강하게 계속\"",
+     "date": "2026-12-27",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919469",
+     "tier": "press"
+    },
+    {
+     "outlet": "Türkiye Today",
+     "title": "Vance, Bessent letter urged Iran to direct talks 'within days'",
+     "titleKo": "밴스·베선트 서한, 이란에 \"며칠 안에\" 직접 대화 요구",
+     "date": "2026-12-28",
+     "url": "https://www.turkiyetoday.com/region/vance-bessent-letter-urged-iran-to-direct-talks-within-days-3235408",
+     "tier": "press"
+    },
+    {
+     "outlet": "ABC News",
+     "title": "Iran live updates: Trump defends Iran war at Cuba news conference",
+     "titleKo": "트럼프, 쿠바 회견에서 이란전 옹호…\"이란은 마지막 시기\"",
+     "date": "2026-12-28",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+     "titleKo": "카타르 가스 운반선, 호르무즈 해협에서 정체불명 물체에 피격",
+     "date": "2026-12-29",
+     "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz",
+     "tier": "press"
+    },
+    {
+     "outlet": "Onmanorama(PTI)",
+     "title": "Indian sailor killed in attack on commercial vessel in Strait of Hormuz",
+     "titleKo": "호르무즈 해협 상선 공격으로 인도 선원 사망",
+     "date": "2026-12-29",
+     "url": "https://www.onmanorama.com/news/india/2026/12/29/indian-seafarer-killed-drone-attack-strait-of-hormuz.html",
+     "tier": "press"
+    },
+    {
+     "outlet": "Iran International(악시오스 인용)",
+     "title": "Vance to meet Israeli security chief as Trump weighs Iran strikes",
+     "titleKo": "트럼프가 이란 공격 저울질하는 가운데 밴스, 이스라엘 안보보좌관 만난다",
+     "date": "2026-12-29",
+     "url": "https://www.iranintl.com/en/202612290787",
+     "tier": "press"
+    },
+    {
+     "outlet": "Gulf News",
+     "title": "Iran war: US, Israel hold closed-door talks as Trump weighs next move",
+     "titleKo": "미국·이스라엘, 비공개 회담…트럼프는 다음 수 저울질",
+     "date": "2026-12-30",
+     "url": "https://gulfnews.com/world/mena/iran-war-us-israel-hold-closed-door-talks-as-trump-weighs-next-move-1.500800437",
+     "tier": "press"
+    },
+    {
+     "outlet": "예루살렘포스트",
+     "title": "Trump convenes high-level meeting on Iran as clock ticks toward new Congress, sources confirm",
+     "titleKo": "트럼프, 새 의회 앞두고 이란 고위급 회의 소집",
+     "date": "2026-12-30",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919873",
+     "tier": "press"
+    },
+    {
+     "outlet": "Iran International(라이브)",
+     "title": "Live - Trump convenes Iran meeting as Israel goes on alert for possible strikes",
+     "titleKo": "트럼프 이란 회의 소집, 이스라엘군은 공격 가능성에 경계",
+     "date": "2026-12-30",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "tier": "press"
+    },
+    {
+     "outlet": "예루살렘포스트",
+     "title": "Donald Trump weighs renewed military action against Iran amid White House divisions",
+     "titleKo": "트럼프, 백악관 안의 이견 속에 이란 군사행동 재개 저울질",
+     "date": "2026-12-31",
+     "url": "https://www.jpost.com/international/article-919889",
+     "tier": "press"
+    },
+    {
+     "outlet": "로이터(SRN News 게재)",
+     "title": "Iran says new US attack would threaten the whole region",
+     "titleKo": "이란 \"미국이 새로 공격하면 지역 전체가 위험\"",
+     "date": "2026-12-31",
+     "url": "https://srnnews.com/iran-says-new-us-attack-would-threaten-the-whole-region/",
+     "tier": "press"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+     "titleKo": "트럼프의 이란 공격 검토 보도에 유가 급등",
+     "date": "2026-12-31",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+     "tier": "press"
+    },
+    {
+     "outlet": "예루살렘포스트",
+     "title": "Gadi Eisenkot convenes security cabinet as Donald Trump considers striking Iran",
+     "titleKo": "아이젠코트, 트럼프의 이란 공격 검토에 안보내각 소집",
+     "date": "2026-12-31",
+     "url": "https://www.jpost.com/israel-news/defense-news/article-919912",
+     "tier": "press"
+    },
+    {
+     "outlet": "Iran International",
+     "title": "Trump weighs renewed strikes on Iran, Israel puts military on high alert",
+     "titleKo": "트럼프, 이란 공격 재개 저울질…이스라엘군은 최고 경계",
+     "date": "2026-12-31",
+     "url": "https://www.iranintl.com/en/202612311624",
+     "tier": "press"
+    },
+    {
+     "tier": "press",
+     "outlet": "The Jerusalem Post",
+     "date": "2026-12-31",
+     "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait",
+     "titleKo": "트럼프, 이란 공격 \"며칠 안에 결정\"",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920000"
+    },
+    {
+     "outlet": "로이터(코리아타임스 게재)",
+     "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+     "titleKo": "트럼프, 이란 공격 \"임박한 것 없다\"…이란은 역내 회담 추진",
+     "date": "2027-01-01",
+     "url": "https://www.koreatimes.co.kr/world/20270101/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks",
+     "tier": "press"
+    },
+    {
+     "outlet": "TRT World",
+     "title": "Iran to host six-nation foreign ministers' meeting on regional security",
+     "titleKo": "이란, 지역 안보 논의할 6개국 외무장관 회의 개최",
+     "date": "2027-01-01",
+     "url": "https://www.trtworld.com/article/877e840ca715",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "'No American strikes in Iran tonight,' CENTCOM officials tell 'Post' amid reports of explosions",
+     "titleKo": "미 중부사령부 \"오늘 밤 이란에서 미국의 공격은 없다\"",
+     "date": "2027-01-01",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920017",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Jerusalem Post",
+     "title": "Donald Trump to renew strikes on Iran with backing from Marco Rubio, Miller",
+     "titleKo": "트럼프, 루비오·밀러 지지 속 이란 공격 재개하기로",
+     "date": "2027-01-01",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920066",
+     "tier": "press"
+    },
+    {
+     "outlet": "The Guardian",
+     "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+     "titleKo": "미국의 공격 재개 검토 보도 속 이란 둘러싼 외교 분주",
+     "date": "2027-01-01",
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+     "tier": "press"
+    },
+    {
+     "outlet": "Gulf News",
+     "title": "Middle East war: Iran prepares for regional talks as Trump weighs fresh military strikes",
+     "titleKo": "중동 전쟁: 트럼프 새 공격 저울질 속 이란은 역내 회담 준비",
+     "date": "2027-01-01",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-trump-says-iran-misbehaving-as-tehran-turns-locked-and-loaded-threat-on-us-tanker-explosion-off-oman-1.500802199",
+     "tier": "press"
+    },
+    {
+     "outlet": "Israel National News",
+     "title": "Trump expected to authorize aggressive new airstrikes on Iran, sources say",
+     "titleKo": "트럼프, 이란에 공격적인 새 공습 승인할 듯",
+     "date": "2027-01-01",
+     "url": "https://www.israelnationalnews.com/news/440222",
+     "tier": "press"
+    },
+    {
+     "outlet": "연합뉴스",
+     "title": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도(종합3보)",
+     "titleKo": "트럼프, 새해 첫날 이란 대규모 공격…최고지도자 참수 시도(종합3보)",
+     "date": "2027-01-02",
+     "url": "https://www.yna.co.kr/view/AKR20270102013253071",
+     "tier": "press"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "U.S., Israel launch renewed airstrikes on Iran targeting Iranian supreme leader",
+     "titleKo": "미국·이스라엘, 이란 최고지도자 겨눠 공습 재개",
+     "date": "2027-01-02",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "tier": "press"
+    }
+   ],
+   "trail": [
+    [
+     "2027-01-02",
+     3,
+     4,
+     "대통령이 공격 재개를 결정했다는 보도가 나오고 영국이 외교관을 모두 철수시켜, 두 달 안에 공습이 있을 가능성이 커졌다.",
+     "A report that the president has decided to resume strikes, and Britain's withdrawal of all its diplomats, raise the chance of a strike within two months."
+    ]
+   ],
+   "outcome": "yes",
+   "resolved": {
+    "date": "2027-01-02",
+    "text": "1월 2일 새벽(이란 시각) 미국과 이스라엘이 테헤란과 마슈하드 등 이란 전역을 공습했다. 트럼프 대통령과 미국 중부사령부, 이스라엘군이 직접 발표했고 연합뉴스와 CBS 등이 보도해 판정 기준을 채웠다. 판도는 12월 2일 이 일의 가능성을 '높음'(절반 넘게)으로 매겼고, 공격 재개 결정이 보도된 1월 2일 아침 '매우 높음'으로 올렸다. 성적표에는 처음 매긴 '높음'으로 기록한다.",
+    "text_en": "Early on Jan 2, Iran time, the US and Israel struck Tehran, Mashhad and targets across Iran. President Trump, US Central Command and the Israeli military announced it themselves and Yonhap, CBS and others reported it, meeting the criteria. Pando rated this 'high' (more likely than not) on Dec 2 and raised it to 'very high' on the morning of Jan 2 after reports that a decision had been made. It goes on the scorecard under the original 'high' rating.",
+    "sources": [
+     44,
+     45
     ]
    }
   }
